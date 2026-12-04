@@ -1,5 +1,5 @@
 {
- "made": "2026-11-25",
+ "made": "2026-12-04",
  "by": "tools/bake.cjs",
  "units": "Единицы рисунка. Картинка плотности ×D — D точек на единицу; в листах PixiJS это meta.scale. Опорная точка картинки (anchor) стоит в точке рисунка предмета или в точке вращения части.",
  "densities": [
@@ -350,6 +350,114 @@
      "at": [
       13.5,
       -27.25
+     ]
+    }
+   ]
+  },
+  "woodpecker": {
+   "title": "Дятлы-строители, куклы из частей (art/crew.js): тень, тело, голова",
+   "origin": [
+    0,
+    0
+   ],
+   "scale": 0.44,
+   "note": "Точка рисунка — лапы на настиле, смотрит вправо (влево — зеркально). at — точка вращения части от точки рисунка; голова поворачивается вокруг шеи, knock — наклон головы в позе «стучит», градусы.",
+   "knock": 24,
+   "crew": [
+    {
+     "name": "Тук, бригадир",
+     "parts": [
+      {
+       "name": "shadow",
+       "frame": "wp/shadow",
+       "z": 0,
+       "at": [
+        0,
+        0
+       ]
+      },
+      {
+       "name": "body",
+       "frame": "wp/0/body",
+       "z": 1,
+       "at": [
+        0,
+        0
+       ]
+      },
+      {
+       "name": "head",
+       "frame": "wp/0/head",
+       "z": 2,
+       "at": [
+        0.88,
+        -19.36
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Щепка, подручный",
+     "parts": [
+      {
+       "name": "shadow",
+       "frame": "wp/shadow",
+       "z": 0,
+       "at": [
+        0,
+        0
+       ]
+      },
+      {
+       "name": "body",
+       "frame": "wp/1/body",
+       "z": 1,
+       "at": [
+        0,
+        0
+       ]
+      },
+      {
+       "name": "head",
+       "frame": "wp/1/head",
+       "z": 2,
+       "at": [
+        0.88,
+        -19.36
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Гвоздик, подручный",
+     "parts": [
+      {
+       "name": "shadow",
+       "frame": "wp/shadow",
+       "z": 0,
+       "at": [
+        0,
+        0
+       ]
+      },
+      {
+       "name": "body",
+       "frame": "wp/2/body",
+       "z": 1,
+       "at": [
+        0,
+        0
+       ]
+      },
+      {
+       "name": "head",
+       "frame": "wp/2/head",
+       "z": 2,
+       "at": [
+        0.88,
+        -19.36
+       ]
+      }
      ]
     }
    ]
@@ -1378,14 +1486,14 @@
     {
      "file": "sheet-0.json",
      "image": "sheet-0.webp",
-     "w": 2024,
-     "h": 916,
-     "kb": 288,
-     "memMB": 7.07
+     "w": 2004,
+     "h": 920,
+     "kb": 298,
+     "memMB": 7.03
     }
    ],
-   "sheetsKB": 288,
-   "sheetsMemMB": 7.1,
+   "sheetsKB": 298,
+   "sheetsMemMB": 7,
    "groundTiles": 88,
    "groundKB": 1057,
    "groundTileKB": 12,
@@ -1401,13 +1509,13 @@
      "file": "sheet-0.json",
      "image": "sheet-0.webp",
      "w": 2044,
-     "h": 1764,
-     "kb": 514,
-     "memMB": 13.75
+     "h": 1780,
+     "kb": 534,
+     "memMB": 13.88
     }
    ],
-   "sheetsKB": 514,
-   "sheetsMemMB": 13.8,
+   "sheetsKB": 534,
+   "sheetsMemMB": 13.9,
    "groundTiles": 88,
    "groundKB": 1689,
    "groundTileKB": 19,
