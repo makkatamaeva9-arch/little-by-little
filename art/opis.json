@@ -1,5 +1,5 @@
 {
- "made": "2026-12-04",
+ "made": "2026-12-11",
  "by": "tools/bake.cjs",
  "units": "Единицы рисунка. Картинка плотности ×D — D точек на единицу; в листах PixiJS это meta.scale. Опорная точка картинки (anchor) стоит в точке рисунка предмета или в точке вращения части.",
  "densities": [
@@ -11,8 +11,27 @@
    "sheet-0.json"
   ],
   "3": [
-   "sheet-0.json"
+   "sheet-0.json",
+   "sheet-1.json"
   ]
+ },
+ "sheetGroups": {
+  "poljana": {
+   "title": "Рисунки этапа 1 «Поляна»: торговец, тележка, таблички, состояния участка, лужайка делянки, рынок — по журналу",
+   "sheets": {
+    "2": [
+     "poljana-0.json"
+    ],
+    "3": [
+     "poljana-0.json",
+     "poljana-1.json"
+    ]
+   },
+   "memMB": {
+    "2": 5.5,
+    "3": 12.2
+   }
+  }
  },
  "objects": {
   "bakery": {
@@ -475,6 +494,586 @@
     -29
    ]
   },
+  "trader": {
+   "title": "Торговец-бурундук, кукла из частей, три масти",
+   "origin": [
+    40,
+    75.75
+   ],
+   "scale": 0.5,
+   "note": "Как кот: части в порядке рисования, at — точка вращения от точки рисунка (середина между ступнями, на земле); parent — часть, вместе с которой поворачивается. Тень общая для мастей. Правая лапа поднята к щеке («здравствуй»), точка — локоть.",
+   "coats": [
+    {
+     "name": "рыжий",
+     "parts": [
+      {
+       "name": "shadow",
+       "frame": "trader/shadow",
+       "z": 0,
+       "at": [
+        0,
+        0
+       ]
+      },
+      {
+       "name": "tail",
+       "frame": "trader/0/tail",
+       "z": 1,
+       "at": [
+        10,
+        -11.75
+       ]
+      },
+      {
+       "name": "footL",
+       "frame": "trader/0/footL",
+       "z": 2,
+       "at": [
+        -6,
+        -3.25
+       ]
+      },
+      {
+       "name": "footR",
+       "frame": "trader/0/footR",
+       "z": 3,
+       "at": [
+        6,
+        -3.25
+       ]
+      },
+      {
+       "name": "body",
+       "frame": "trader/0/body",
+       "z": 4,
+       "at": [
+        0,
+        -5.25
+       ]
+      },
+      {
+       "name": "earL",
+       "frame": "trader/0/earL",
+       "z": 5,
+       "at": [
+        -12.5,
+        -50.25
+       ],
+       "parent": "head"
+      },
+      {
+       "name": "earR",
+       "frame": "trader/0/earR",
+       "z": 6,
+       "at": [
+        12.5,
+        -50.25
+       ],
+       "parent": "head"
+      },
+      {
+       "name": "head",
+       "frame": "trader/0/head",
+       "z": 7,
+       "at": [
+        0,
+        -28.75
+       ]
+      },
+      {
+       "name": "armL",
+       "frame": "trader/0/armL",
+       "z": 8,
+       "at": [
+        -9,
+        -26.25
+       ]
+      },
+      {
+       "name": "armR",
+       "frame": "trader/0/armR",
+       "z": 9,
+       "at": [
+        17.5,
+        -23.25
+       ]
+      }
+     ]
+    },
+    {
+     "name": "песочный",
+     "parts": [
+      {
+       "name": "shadow",
+       "frame": "trader/shadow",
+       "z": 0,
+       "at": [
+        0,
+        0
+       ]
+      },
+      {
+       "name": "tail",
+       "frame": "trader/1/tail",
+       "z": 1,
+       "at": [
+        10,
+        -11.75
+       ]
+      },
+      {
+       "name": "footL",
+       "frame": "trader/1/footL",
+       "z": 2,
+       "at": [
+        -6,
+        -3.25
+       ]
+      },
+      {
+       "name": "footR",
+       "frame": "trader/1/footR",
+       "z": 3,
+       "at": [
+        6,
+        -3.25
+       ]
+      },
+      {
+       "name": "body",
+       "frame": "trader/1/body",
+       "z": 4,
+       "at": [
+        0,
+        -5.25
+       ]
+      },
+      {
+       "name": "earL",
+       "frame": "trader/1/earL",
+       "z": 5,
+       "at": [
+        -12.5,
+        -50.25
+       ],
+       "parent": "head"
+      },
+      {
+       "name": "earR",
+       "frame": "trader/1/earR",
+       "z": 6,
+       "at": [
+        12.5,
+        -50.25
+       ],
+       "parent": "head"
+      },
+      {
+       "name": "head",
+       "frame": "trader/1/head",
+       "z": 7,
+       "at": [
+        0,
+        -28.75
+       ]
+      },
+      {
+       "name": "armL",
+       "frame": "trader/1/armL",
+       "z": 8,
+       "at": [
+        -9,
+        -26.25
+       ]
+      },
+      {
+       "name": "armR",
+       "frame": "trader/1/armR",
+       "z": 9,
+       "at": [
+        17.5,
+        -23.25
+       ]
+      }
+     ]
+    },
+    {
+     "name": "каштановый",
+     "parts": [
+      {
+       "name": "shadow",
+       "frame": "trader/shadow",
+       "z": 0,
+       "at": [
+        0,
+        0
+       ]
+      },
+      {
+       "name": "tail",
+       "frame": "trader/2/tail",
+       "z": 1,
+       "at": [
+        10,
+        -11.75
+       ]
+      },
+      {
+       "name": "footL",
+       "frame": "trader/2/footL",
+       "z": 2,
+       "at": [
+        -6,
+        -3.25
+       ]
+      },
+      {
+       "name": "footR",
+       "frame": "trader/2/footR",
+       "z": 3,
+       "at": [
+        6,
+        -3.25
+       ]
+      },
+      {
+       "name": "body",
+       "frame": "trader/2/body",
+       "z": 4,
+       "at": [
+        0,
+        -5.25
+       ]
+      },
+      {
+       "name": "earL",
+       "frame": "trader/2/earL",
+       "z": 5,
+       "at": [
+        -12.5,
+        -50.25
+       ],
+       "parent": "head"
+      },
+      {
+       "name": "earR",
+       "frame": "trader/2/earR",
+       "z": 6,
+       "at": [
+        12.5,
+        -50.25
+       ],
+       "parent": "head"
+      },
+      {
+       "name": "head",
+       "frame": "trader/2/head",
+       "z": 7,
+       "at": [
+        0,
+        -28.75
+       ]
+      },
+      {
+       "name": "armL",
+       "frame": "trader/2/armL",
+       "z": 8,
+       "at": [
+        -9,
+        -26.25
+       ]
+      },
+      {
+       "name": "armR",
+       "frame": "trader/2/armR",
+       "z": 9,
+       "at": [
+        17.5,
+        -23.25
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "cart": {
+   "title": "Тележка торговца: кузов и два колеса",
+   "origin": [
+    0,
+    0
+   ],
+   "scale": 0.7,
+   "wheelR": 11.2,
+   "note": "Точка рисунка — середина между колёсами на земле, оглобли справа. Колёса крутятся вокруг at (ступица); wheelR — радиус колеса в единицах мира: на пройденную длину L колесо поворачивается на L / wheelR радиан.",
+   "parts": [
+    {
+     "name": "body",
+     "frame": "cart/body",
+     "z": 0,
+     "at": [
+      0,
+      0
+     ]
+    },
+    {
+     "name": "wheelL",
+     "frame": "cart/wheelL",
+     "z": 1,
+     "at": [
+      -29.4,
+      -11.2
+     ]
+    },
+    {
+     "name": "wheelR",
+     "frame": "cart/wheelR",
+     "z": 2,
+     "at": [
+      29.4,
+      -11.2
+     ]
+    }
+   ]
+  },
+  "sign": {
+   "title": "Табличка участка: доска на колышке, значок вида будущей мастерской (у рынка — молоток) и счёт инструментов «есть/нужно»",
+   "origin": [
+    0,
+    0
+   ],
+   "board": "sign/board",
+   "icons": {
+    "bakery": "sign/bakery",
+    "pond": "sign/pond",
+    "joinery": "sign/joinery",
+    "apiary": "sign/apiary",
+    "garden": "sign/garden",
+    "pottery": "sign/pottery",
+    "sewing": "sign/sewing",
+    "market": "sign/market"
+   },
+   "count": {
+    "at": [
+     0,
+     -61
+    ],
+    "size": 16,
+    "font": "Pangolin, 'Segoe Print', cursive",
+    "chars": {
+     "0": {
+      "frame": "sign/ch-0",
+      "adv": 11.69
+     },
+     "1": {
+      "frame": "sign/ch-1",
+      "adv": 11.69
+     },
+     "2": {
+      "frame": "sign/ch-2",
+      "adv": 11.69
+     },
+     "3": {
+      "frame": "sign/ch-3",
+      "adv": 11.69
+     },
+     "4": {
+      "frame": "sign/ch-4",
+      "adv": 11.69
+     },
+     "5": {
+      "frame": "sign/ch-5",
+      "adv": 11.69
+     },
+     "6": {
+      "frame": "sign/ch-6",
+      "adv": 11.69
+     },
+     "7": {
+      "frame": "sign/ch-7",
+      "adv": 11.69
+     },
+     "8": {
+      "frame": "sign/ch-8",
+      "adv": 11.69
+     },
+     "9": {
+      "frame": "sign/ch-9",
+      "adv": 11.69
+     },
+     "/": {
+      "frame": "sign/ch-slash",
+      "adv": 9.2
+     }
+    },
+    "note": "Знаки счёта ставятся подряд от at (от точки таблички, на линии букв): каждый следующий — правее на adv предыдущего."
+   },
+   "note": "Точка — основание колышка. Доска, значок и знаки ставятся в одну точку (значок и знаки нарисованы уже на своих местах относительно неё)."
+  },
+  "plot": {
+   "title": "Состояния участка мастерской: табличка со счётом, расчистка (1 час), расчищен и ждёт инструментов",
+   "units": "от левого верхнего угла участка 320 × 300",
+   "sign": [
+    170,
+    238
+   ],
+   "cleared": {
+    "frame": "plot/cleared",
+    "at": [
+     0,
+     0
+    ]
+   },
+   "stakes": [
+    {
+     "frame": "plot/stake-tl",
+     "at": [
+      0,
+      0
+     ]
+    },
+    {
+     "frame": "plot/stake-tr",
+     "at": [
+      0,
+      0
+     ]
+    },
+    {
+     "frame": "plot/stake-bl",
+     "at": [
+      0,
+      0
+     ]
+    },
+    {
+     "frame": "plot/stake-br",
+     "at": [
+      0,
+      0
+     ]
+    }
+   ],
+   "clearing": {
+    "keepX": 150,
+    "dust": {
+     "frame": "plot/dust",
+     "at": [
+      230,
+      250
+     ]
+    },
+    "plank": {
+     "frame": "plot/plank",
+     "at": [
+      249,
+      258
+     ]
+    },
+    "crew": [
+     {
+      "who": 1,
+      "at": [
+       250,
+       250
+      ],
+      "dir": 1,
+      "knock": true
+     },
+     {
+      "who": 2,
+      "at": [
+       296,
+       262
+      ],
+      "dir": -1
+     }
+    ],
+    "note": "Как на витрине: пока идёт расчистка, предметы зарослей правее keepX уже убраны; пыль и доска — у правого края, два дятла, первый стучит."
+   },
+   "note": "Зарос: подстилка и предметы зарослей (world.plots[].wild) и табличка в sign. Расчищен: земля cleared, колышки по углам, табличка."
+  },
+  "glade": {
+   "title": "Лужайка расчищенной делянки",
+   "frame": "glade/lawn",
+   "at": [
+    0,
+    0
+   ],
+   "w": 226,
+   "h": 120,
+   "spots": [
+    [
+     49.7,
+     72
+    ],
+    [
+     176.3,
+     72
+    ]
+   ],
+   "note": "Точка — левый верхний угол делянки. spots — середины мест под украшения от того же угла."
+  },
+  "market": {
+   "title": "Рынок: заложен (леса и штабель) и первого уровня",
+   "origin": [
+    160,
+    250
+   ],
+   "layers": [
+    {
+     "name": "earth",
+     "frame": "market/earth",
+     "z": 0,
+     "at": [
+      0,
+      0
+     ]
+    },
+    {
+     "name": "build",
+     "frame": "market/build",
+     "z": 1,
+     "at": [
+      0,
+      0
+     ]
+    },
+    {
+     "name": "stall",
+     "frame": "market/stall",
+     "z": 2,
+     "at": [
+      0,
+      0
+     ]
+    }
+   ],
+   "states": {
+    "build": [
+     "earth",
+     "build"
+    ],
+    "built": [
+     "earth",
+     "stall"
+    ]
+   },
+   "perch": [
+    [
+     -60,
+     -65.5
+    ],
+    [
+     0,
+     -65.5
+    ],
+    [
+     60,
+     -65.5
+    ]
+   ],
+   "note": "Точка рисунка — середина основания прилавка; на участке рынка она в origin от его левого верхнего угла. states — слои по состояниям; perch — места дятлов на настиле лесов от точки рисунка."
+  },
   "live": {
    "title": "Живые части: ставятся по месту из описи предмета и движутся сами",
    "smoke": [
@@ -500,7 +1099,7 @@
   }
  },
  "world": {
-  "title": "Мир по чертежу карты версии 10: земля плитками, участки, доска дел, заросшие участки из общих картинок",
+  "title": "Мир по чертежу карты версии 10 с делянками версии 11: земля плитками, участки, доска дел, заросшие участки из общих картинок, делянки",
   "box": [
    0,
    -200,
@@ -1341,6 +1940,74 @@
     502
    ]
   },
+  "glades": {
+   "title": "Делянки по чертежу карты v11: шесть в лесу над поляной, расчищаются по одной в порядке order",
+   "list": [
+    {
+     "id": "g1",
+     "name": "Д1",
+     "x": 20,
+     "y": -160,
+     "w": 226,
+     "h": 120
+    },
+    {
+     "id": "g2",
+     "name": "Д2",
+     "x": 287,
+     "y": -160,
+     "w": 226,
+     "h": 120
+    },
+    {
+     "id": "g3",
+     "name": "Д3",
+     "x": 554,
+     "y": -160,
+     "w": 226,
+     "h": 120
+    },
+    {
+     "id": "g4",
+     "name": "Д4",
+     "x": 20,
+     "y": 0,
+     "w": 226,
+     "h": 120
+    },
+    {
+     "id": "g5",
+     "name": "Д5",
+     "x": 287,
+     "y": 0,
+     "w": 226,
+     "h": 120
+    },
+    {
+     "id": "g6",
+     "name": "Д6",
+     "x": 554,
+     "y": 0,
+     "w": 226,
+     "h": 120
+    }
+   ],
+   "order": [
+    "g5",
+    "g4",
+    "g6",
+    "g2",
+    "g1",
+    "g3"
+   ],
+   "rows": 2,
+   "files": "d{D}/world/g{k}/r{строка}c{столбец}.webp",
+   "sign": [
+    183,
+    126
+   ],
+   "note": "Лес над поляной лежит в земле: верхние rows строк плиток запечены отдельно для каждого числа расчищенных делянок k = 1…6 (лужайка, тропка, лес без крон на них); при k = 0 — обычные плитки. sign — где стоит табличка заросшей делянки, от её левого верхнего угла."
+  },
   "bakery": {
    "plot": "p1",
    "at": [
@@ -1484,16 +2151,26 @@
   "2": {
    "sheets": [
     {
+     "group": "base",
      "file": "sheet-0.json",
      "image": "sheet-0.webp",
-     "w": 2004,
-     "h": 920,
-     "kb": 298,
-     "memMB": 7.03
+     "w": 704,
+     "h": 1924,
+     "kb": 296,
+     "memMB": 5.17
+    },
+    {
+     "group": "poljana",
+     "file": "poljana-0.json",
+     "image": "poljana-0.webp",
+     "w": 704,
+     "h": 2044,
+     "kb": 276,
+     "memMB": 5.49
     }
    ],
-   "sheetsKB": 298,
-   "sheetsMemMB": 7,
+   "sheetsKB": 572,
+   "sheetsMemMB": 10.7,
    "groundTiles": 88,
    "groundKB": 1057,
    "groundTileKB": 12,
@@ -1506,18 +2183,46 @@
   "3": {
    "sheets": [
     {
+     "group": "base",
      "file": "sheet-0.json",
      "image": "sheet-0.webp",
-     "w": 2044,
-     "h": 1780,
-     "kb": 534,
-     "memMB": 13.88
+     "w": 960,
+     "h": 1960,
+     "kb": 238,
+     "memMB": 7.18
+    },
+    {
+     "group": "base",
+     "file": "sheet-1.json",
+     "image": "sheet-1.webp",
+     "w": 960,
+     "h": 1228,
+     "kb": 286,
+     "memMB": 4.5
+    },
+    {
+     "group": "poljana",
+     "file": "poljana-0.json",
+     "image": "poljana-0.webp",
+     "w": 1024,
+     "h": 1816,
+     "kb": 288,
+     "memMB": 7.09
+    },
+    {
+     "group": "poljana",
+     "file": "poljana-1.json",
+     "image": "poljana-1.webp",
+     "w": 1020,
+     "h": 1304,
+     "kb": 223,
+     "memMB": 5.07
     }
    ],
-   "sheetsKB": 534,
-   "sheetsMemMB": 13.9,
+   "sheetsKB": 1036,
+   "sheetsMemMB": 23.8,
    "groundTiles": 88,
-   "groundKB": 1689,
+   "groundKB": 1690,
    "groundTileKB": 19,
    "groundTileMemMB": 1.4,
    "groundAllMemMB": 123.2,
