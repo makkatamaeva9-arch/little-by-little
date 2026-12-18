@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Little by little — проба предела памяти</title>
+<!--
+  Проба предела памяти картинок (18.12.2026, ответ Baudi «Да, правка и проба»): страница по шагам занимает память видеокарты
+  картинками по 16 МБ, пока телефон её не остановит, и запоминает, до скольких МБ дошла. Игру и её журнал не трогает:
+  своя страница в папке probe/ (воркер игры её не обслуживает), свой ключ lbl:probe:memory.
+  Перед каждым шагом число сохраняется: если браузер перезапустит страницу, при новом открытии видно последнее сохранённое.
+  ?max=МБ — потолок пробы (по умолчанию 3072), ?step=МБ — шаг (по умолчанию 16).
+-->
+<style>
+  body { margin: 0; padding: max(16px, env(safe-area-inset-top)) 16px 24px; font: 16px/1.4 system-ui, -apple-system, sans-serif;
+    background: #f4ecd8; color: #3b2f22; }
+  h1 { font-size: 20px; margin: 0 0 12px; }
+  p { margin: 0 0 12px; }
+  button { font: 600 17px system-ui, -apple-system, sans-serif; padding: 12px 18px; margin: 0 8px 12px 0; border-radius: 10px;
+    border: 2px solid #6b5640; background: #fffaf0; color: #3b2f22; }
+  button.go { background: #d9604c; border-color: #9c3e2f; color: #fff; }
+  #now { font: 700 32px system-ui, -apple-system, sans-serif; margin: 8px 0 12px; }
+  pre { white-space: pre-wrap; background: #fffaf0; border: 1px solid #c9b79a; border-radius: 8px; padding: 10px; font-size: 13px; }
+  canvas { width: 64px; height: 64px; border: 1px solid #c9b79a; }
+</style>
+</head>
+<body>
+<h1>Проба предела памяти</h1>
+<p>Страница по шагам занимает память видеокарты картинками, пока телефон её не остановит, и запоминает, до скольких МБ дошла. Игру и журнал она не трогает.</p>
+<p>Нажмите «Начать» и не трогайте телефон, пока число растёт (обычно до минуты). Если страница перезапустится или покажет ошибку — откройте её снова: итог будет здесь. Потом нажмите «Скопировать» и пришлите текст.</p>
+<button class="go" id="go">Начать</button><button id="copy">Скопировать</button>
+<div id="now"></div>
+<pre id="out"></pre>
+<canvas id="c" width="64" height="64"></canvas>
+<script>
+(() => {
+  const KEY = 'lbl:probe:memory', Q = new URLSearchParams(location.search);
+  const MAX = Math.max(64, +Q.get('max') || 3072), STEP = Math.max(4, Math.min(64, +Q.get('step') || 16));
+  const side = Math.round(Math.sqrt(STEP * 1048576 / 4)); // квадрат RGBA на STEP МБ: 16 МБ — 2048 × 2048
+  const $ = id => document.getElementById(id), out = $('out'), now = $('now');
+  const read = () => { try { return JSON.parse(localStorage.getItem(KEY) || 'null'); } catch { return null; } };
+  const save = v => { try { localStorage.setItem(KEY, JSON.stringify(v)); } catch { /* без хранилища итог виден только на экране */ } };
+  const standalone = matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+
+  const canvas = $('c'), gl = canvas.getContext('webgl2', { antialias: false, preserveDrawingBuffer: false });
+  let gpu = 'WebGL 2 недоступен', maxTex = 0;
+  if (gl) {
+    const dbg = gl.getExtension('WEBGL_debug_renderer_info');
+    gpu = 'WebGL 2, ' + (dbg ? gl.getParameter(dbg.UNMASKED_RENDERER_WEBGL) : gl.getParameter(gl.RENDERER));
+    maxTex = gl.getParameter(gl.MAX_TEXTURE_SIZE);
+  }
+  const about = () => [
+    'Графика: ' + gpu + (maxTex ? ', предел текстуры ' + maxTex : ''),
+    'Экран ' + screen.width + ' × ' + screen.height + ', окно ' + innerWidth + ' × ' + innerHeight + ', плотность ' + devicePixelRatio,
+    'Открыто: ' + (standalone ? 'со значка на домашнем экране' : 'во вкладке браузера'),
+    'Память устройства по браузеру: ' + (navigator.deviceMemory ? navigator.deviceMemory + ' ГБ' : 'не сообщает'),
+    'Браузер: ' + navigator.userAgent,
+  ];
+  const REASON = { reload: 'страница перезапустилась: дальше телефон не дал', oom: 'видеокарта отказала выдать память', lost: 'графика пропала: браузер отнял видеокарту', max: 'это потолок самой пробы, телефон держит больше', error: 'ошибка пробы' };
+  function show(r) {
+    if (!r) { out.textContent = about().join('\n'); return; }
+    const head = r.state === 'running' ? 'Итог: дошла до ' + r.mb + ' МБ — ' + REASON.reload
+      : 'Итог: дошла до ' + r.mb + ' МБ — ' + (REASON[r.reason] || r.reason) + (r.detail ? ' (' + r.detail + ')' : '');
+    now.textContent = r.mb + ' МБ';
+    out.textContent = ['Little by little — проба предела памяти', head,
+      'Шаг ' + r.stepMB + ' МБ, шагов ' + Math.round(r.mb / r.stepMB) + (r.ms ? ', ' + (r.ms / 1000).toFixed(1) + ' с' : '') + '; проба от ' + r.at,
+      ...about()].join('\n');
+  }
+  // прошлая проба оборвалась посреди шага: браузер перезапустил страницу — это и есть итог
+  const last = read();
+  if (last && last.state === 'running') { last.state = 'reload'; last.reason = 'reload'; save(last); }
+  show(last);
+
+  // программа: картинка на весь квадрат 64 × 64 — каждой новой текстурой рисуем один раз, чтобы она правда легла в видеокарту
+  let prog = null;
+  if (gl) {
+    const sh = (type, src) => { const s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s); return s; };
+    prog = gl.createProgram();
+    gl.attachShader(prog, sh(gl.VERTEX_SHADER, '#version 300 es\nout vec2 uv;void main(){vec2 p=vec2(gl_VertexID&1,gl_VertexID>>1);uv=p;gl_Position=vec4(p*2.-1.,0,1);}'));
+    gl.attachShader(prog, sh(gl.FRAGMENT_SHADER, '#version 300 es\nprecision mediump float;in vec2 uv;uniform sampler2D t;out vec4 o;void main(){o=texture(t,uv);}'));
+    gl.linkProgram(prog);
+  }
+
+  let running = false;
+  $('go').onclick = () => {
+    if (running) return;
+    if (!gl || !prog) { save({ state: 'done', reason: 'error', detail: 'нет WebGL 2', mb: 0, stepMB: STEP, at: new Date().toLocaleString('ru') }); show(read()); return; }
+    running = true; $('go').disabled = true;
+    // случайные точки: видеокарта не сожмёт их без потерь, память занята честно
+    const data = new Uint8Array(side * side * 4);
+    for (let i = 0; i < data.length; i += 65536) crypto.getRandomValues(data.subarray(i, Math.min(data.length, i + 65536)));
+    const keep = [], t0 = performance.now(), at = new Date().toLocaleString('ru');
+    let lost = false;
+    canvas.addEventListener('webglcontextlost', e => { e.preventDefault(); lost = true; }, { once: true });
+    const rec = { state: 'running', mb: 0, stepMB: STEP, at };
+    save(rec);
+    const finish = (reason, detail) => {
+      running = false;
+      save({ state: 'done', reason, detail, mb: rec.mb, stepMB: STEP, at, ms: Math.round(performance.now() - t0) });
+      show(read());
+      for (const t of keep) gl.deleteTexture(t);
+      keep.length = 0;
+    };
+    const step = () => {
+      if (lost) return finish('lost');
+      if (rec.mb + STEP > MAX) return finish('max');
+      const tex = gl.createTexture();
+      gl.bindTexture(gl.TEXTURE_2D, tex);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.NEAREST);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.NEAREST);
+      gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA8, side, side, 0, gl.RGBA, gl.UNSIGNED_BYTE, data);
+      gl.useProgram(prog); gl.viewport(0, 0, 64, 64); gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+      const px = new Uint8Array(4); gl.readPixels(0, 0, 1, 1, gl.RGBA, gl.UNSIGNED_BYTE, px); // дождаться видеокарты
+      const err = gl.getError();
+      if (err === gl.OUT_OF_MEMORY) { gl.deleteTexture(tex); return finish('oom'); }
+      if (gl.isContextLost()) return finish('lost');
+      if (err) { gl.deleteTexture(tex); return finish('error', 'код ' + err); }
+      keep.push(tex);
+      rec.mb += STEP; save(rec); now.textContent = rec.mb + ' МБ';
+      setTimeout(step, 120);
+    };
+    setTimeout(step, 50);
+  };
+  $('copy').onclick = async () => {
+    try { await navigator.clipboard.writeText(out.textContent); $('copy').textContent = 'Скопировано'; }
+    catch { const r = document.createRange(); r.selectNodeContents(out); const s = getSelection(); s.removeAllRanges(); s.addRange(r); $('copy').textContent = 'Выделено — скопируйте'; }
+  };
+})();
+</script>
+</body>
+</html>
