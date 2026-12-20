@@ -1,0 +1,158 @@
+{
+ "frames": {
+  "shop/stall-pond": {
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 286,
+    "h": 236
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 286,
+    "h": 236
+   },
+   "sourceSize": {
+    "w": 286,
+    "h": 236
+   },
+   "anchor": {
+    "x": 0.48252,
+    "y": 0.89831
+   }
+  },
+  "shop/stall-joinery": {
+   "frame": {
+    "x": 288,
+    "y": 0,
+    "w": 286,
+    "h": 236
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 286,
+    "h": 236
+   },
+   "sourceSize": {
+    "w": 286,
+    "h": 236
+   },
+   "anchor": {
+    "x": 0.48252,
+    "y": 0.89831
+   }
+  },
+  "shop/stall-apiary": {
+   "frame": {
+    "x": 576,
+    "y": 0,
+    "w": 286,
+    "h": 236
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 286,
+    "h": 236
+   },
+   "sourceSize": {
+    "w": 286,
+    "h": 236
+   },
+   "anchor": {
+    "x": 0.48252,
+    "y": 0.89831
+   }
+  },
+  "shop/stall-garden": {
+   "frame": {
+    "x": 0,
+    "y": 238,
+    "w": 286,
+    "h": 236
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 286,
+    "h": 236
+   },
+   "sourceSize": {
+    "w": 286,
+    "h": 236
+   },
+   "anchor": {
+    "x": 0.48252,
+    "y": 0.89831
+   }
+  },
+  "shop/stall-pottery": {
+   "frame": {
+    "x": 288,
+    "y": 238,
+    "w": 286,
+    "h": 236
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 286,
+    "h": 236
+   },
+   "sourceSize": {
+    "w": 286,
+    "h": 236
+   },
+   "anchor": {
+    "x": 0.48252,
+    "y": 0.89831
+   }
+  },
+  "shop/stall-sewing": {
+   "frame": {
+    "x": 576,
+    "y": 238,
+    "w": 286,
+    "h": 236
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 286,
+    "h": 236
+   },
+   "sourceSize": {
+    "w": 286,
+    "h": 236
+   },
+   "anchor": {
+    "x": 0.48252,
+    "y": 0.89831
+   }
+  }
+ },
+ "meta": {
+  "app": "little-by-little tools/bake.cjs",
+  "image": "shops-0.webp",
+  "format": "RGBA8888",
+  "size": {
+   "w": 864,
+   "h": 476
+  },
+  "scale": "2"
+ }
+}

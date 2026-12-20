@@ -1,5 +1,5 @@
 {
- "made": "2026-12-11",
+ "made": "2026-12-20",
  "by": "tools/bake.cjs",
  "units": "Единицы рисунка. Картинка плотности ×D — D точек на единицу; в листах PixiJS это meta.scale. Опорная точка картинки (anchor) стоит в точке рисунка предмета или в точке вращения части.",
  "densities": [
@@ -17,7 +17,7 @@
  },
  "sheetGroups": {
   "poljana": {
-   "title": "Рисунки этапа 1 «Поляна»: торговец, тележка, таблички, состояния участка, лужайка делянки, рынок — по журналу",
+   "title": "Рисунки этапа 1 «Поляна»: торговец, тележка, таблички, состояния участка, лужайка делянки, рынок",
    "sheets": {
     "2": [
      "poljana-0.json"
@@ -30,6 +30,81 @@
    "memMB": {
     "2": 5.5,
     "3": 12.2
+   }
+  },
+  "shops": {
+   "title": "Мастерские, у вида которых ещё нет рисунка: «лоток под навесом» в цвет вида",
+   "sheets": {
+    "2": [
+     "shops-0.json"
+    ],
+    "3": [
+     "shops-0.json"
+    ]
+   },
+   "memMB": {
+    "2": 1.6,
+    "3": 3.5
+   }
+  },
+  "joinery1": {
+   "title": "Столярка: слои уровней 1–3, леса, штабель, куча листьев, ёж в трёх мастях",
+   "sheets": {
+    "2": [
+     "joinery1-0.json"
+    ],
+    "3": [
+     "joinery1-0.json"
+    ]
+   },
+   "memMB": {
+    "2": 2.3,
+    "3": 5.2
+   }
+  },
+  "apiary1": {
+   "title": "Пасека: слои уровней 1–3, леса, штабель, конура, медведь в трёх мастях",
+   "sheets": {
+    "2": [
+     "apiary1-0.json"
+    ],
+    "3": [
+     "apiary1-0.json"
+    ]
+   },
+   "memMB": {
+    "2": 1.7,
+    "3": 3.6
+   }
+  },
+  "pond1": {
+   "title": "Пруд: слои уровней 1–3, леса, штабель, лист кувшинки, поплавок, лягушка в трёх мастях",
+   "sheets": {
+    "2": [
+     "pond1-0.json"
+    ],
+    "3": [
+     "pond1-0.json"
+    ]
+   },
+   "memMB": {
+    "2": 2.8,
+    "3": 6
+   }
+  },
+  "cats": {
+   "title": "Кот на карте в мастях 1 и 2: части, отличные от масти 0",
+   "sheets": {
+    "2": [
+     "cats-0.json"
+    ],
+    "3": [
+     "cats-0.json"
+    ]
+   },
+   "memMB": {
+    "2": 0.3,
+    "3": 0.7
    }
   }
  },
@@ -493,6 +568,2372 @@
     88,
     -29
    ]
+  },
+  "catCoats": [
+   {
+    "name": "рыжий полосатый",
+    "parts": [
+     {
+      "name": "shadow",
+      "frame": "cat/shadow",
+      "z": 0,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "tail",
+      "frame": "cat/tail",
+      "z": 1,
+      "at": [
+       13,
+       -15.25
+      ]
+     },
+     {
+      "name": "footL",
+      "frame": "cat/footL",
+      "z": 2,
+      "at": [
+       -6.5,
+       -3.25
+      ]
+     },
+     {
+      "name": "footR",
+      "frame": "cat/footR",
+      "z": 3,
+      "at": [
+       6.5,
+       -3.25
+      ]
+     },
+     {
+      "name": "body",
+      "frame": "cat/body",
+      "z": 4,
+      "at": [
+       0,
+       -5.25
+      ]
+     },
+     {
+      "name": "earL",
+      "frame": "cat/earL",
+      "z": 5,
+      "at": [
+       -10,
+       -52.75
+      ],
+      "parent": "head"
+     },
+     {
+      "name": "earR",
+      "frame": "cat/earR",
+      "z": 6,
+      "at": [
+       10,
+       -52.75
+      ],
+      "parent": "head"
+     },
+     {
+      "name": "head",
+      "frame": "cat/head",
+      "z": 7,
+      "at": [
+       0,
+       -30.75
+      ]
+     },
+     {
+      "name": "blink",
+      "frame": "cat/blink",
+      "z": 8,
+      "at": [
+       0,
+       -30.75
+      ],
+      "parent": "head",
+      "hidden": true
+     },
+     {
+      "name": "tray",
+      "frame": "cat/tray",
+      "z": 9,
+      "at": [
+       0,
+       -17.25
+      ]
+     },
+     {
+      "name": "armL",
+      "frame": "cat/armL",
+      "z": 10,
+      "at": [
+       -13.5,
+       -27.25
+      ]
+     },
+     {
+      "name": "mug",
+      "frame": "cat/mug",
+      "z": 11,
+      "at": [
+       17,
+       -15.5
+      ],
+      "parent": "armR",
+      "hidden": true
+     },
+     {
+      "name": "armR",
+      "frame": "cat/armR",
+      "z": 12,
+      "at": [
+       13.5,
+       -27.25
+      ]
+     }
+    ]
+   },
+   {
+    "name": "серый в носочках",
+    "parts": [
+     {
+      "name": "shadow",
+      "frame": "cat/shadow",
+      "z": 0,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "tail",
+      "frame": "catc/1/tail",
+      "z": 1,
+      "at": [
+       13,
+       -15.25
+      ]
+     },
+     {
+      "name": "footL",
+      "frame": "catc/1/footL",
+      "z": 2,
+      "at": [
+       -6.5,
+       -3.25
+      ]
+     },
+     {
+      "name": "footR",
+      "frame": "catc/1/footR",
+      "z": 3,
+      "at": [
+       6.5,
+       -3.25
+      ]
+     },
+     {
+      "name": "body",
+      "frame": "catc/1/body",
+      "z": 4,
+      "at": [
+       0,
+       -5.25
+      ]
+     },
+     {
+      "name": "earL",
+      "frame": "catc/1/earL",
+      "z": 5,
+      "at": [
+       -10,
+       -52.75
+      ],
+      "parent": "head"
+     },
+     {
+      "name": "earR",
+      "frame": "catc/1/earR",
+      "z": 6,
+      "at": [
+       10,
+       -52.75
+      ],
+      "parent": "head"
+     },
+     {
+      "name": "head",
+      "frame": "catc/1/head",
+      "z": 7,
+      "at": [
+       0,
+       -30.75
+      ]
+     },
+     {
+      "name": "blink",
+      "frame": "catc/1/blink",
+      "z": 8,
+      "at": [
+       0,
+       -30.75
+      ],
+      "parent": "head",
+      "hidden": true
+     },
+     {
+      "name": "tray",
+      "frame": "cat/tray",
+      "z": 9,
+      "at": [
+       0,
+       -17.25
+      ]
+     },
+     {
+      "name": "armL",
+      "frame": "catc/1/armL",
+      "z": 10,
+      "at": [
+       -13.5,
+       -27.25
+      ]
+     },
+     {
+      "name": "mug",
+      "frame": "cat/mug",
+      "z": 11,
+      "at": [
+       17,
+       -15.5
+      ],
+      "parent": "armR",
+      "hidden": true
+     },
+     {
+      "name": "armR",
+      "frame": "catc/1/armR",
+      "z": 12,
+      "at": [
+       13.5,
+       -27.25
+      ]
+     }
+    ]
+   },
+   {
+    "name": "в смокинге",
+    "parts": [
+     {
+      "name": "shadow",
+      "frame": "cat/shadow",
+      "z": 0,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "tail",
+      "frame": "catc/2/tail",
+      "z": 1,
+      "at": [
+       13,
+       -15.25
+      ]
+     },
+     {
+      "name": "footL",
+      "frame": "catc/2/footL",
+      "z": 2,
+      "at": [
+       -6.5,
+       -3.25
+      ]
+     },
+     {
+      "name": "footR",
+      "frame": "catc/2/footR",
+      "z": 3,
+      "at": [
+       6.5,
+       -3.25
+      ]
+     },
+     {
+      "name": "body",
+      "frame": "catc/2/body",
+      "z": 4,
+      "at": [
+       0,
+       -5.25
+      ]
+     },
+     {
+      "name": "earL",
+      "frame": "catc/2/earL",
+      "z": 5,
+      "at": [
+       -10,
+       -52.75
+      ],
+      "parent": "head"
+     },
+     {
+      "name": "earR",
+      "frame": "catc/2/earR",
+      "z": 6,
+      "at": [
+       10,
+       -52.75
+      ],
+      "parent": "head"
+     },
+     {
+      "name": "head",
+      "frame": "catc/2/head",
+      "z": 7,
+      "at": [
+       0,
+       -30.75
+      ]
+     },
+     {
+      "name": "blink",
+      "frame": "catc/2/blink",
+      "z": 8,
+      "at": [
+       0,
+       -30.75
+      ],
+      "parent": "head",
+      "hidden": true
+     },
+     {
+      "name": "tray",
+      "frame": "cat/tray",
+      "z": 9,
+      "at": [
+       0,
+       -17.25
+      ]
+     },
+     {
+      "name": "armL",
+      "frame": "catc/2/armL",
+      "z": 10,
+      "at": [
+       -13.5,
+       -27.25
+      ]
+     },
+     {
+      "name": "mug",
+      "frame": "cat/mug",
+      "z": 11,
+      "at": [
+       17,
+       -15.5
+      ],
+      "parent": "armR",
+      "hidden": true
+     },
+     {
+      "name": "armR",
+      "frame": "catc/2/armR",
+      "z": 12,
+      "at": [
+       13.5,
+       -27.25
+      ]
+     }
+    ]
+   }
+  ],
+  "workshops": {
+   "joinery": {
+    "title": "Столярка 1–3-го уровня, ёж спит в куче листьев под навесом",
+    "who": "hog",
+    "origin": [
+     117,
+     598
+    ],
+    "at": [
+     160,
+     213
+    ],
+    "layers": [
+     {
+      "name": "earth",
+      "frame": "joinery/earth",
+      "z": 0,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "board",
+      "frame": "joinery/board",
+      "z": 1,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "bench",
+      "frame": "joinery/bench",
+      "z": 2,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "horse",
+      "frame": "joinery/horse",
+      "z": 3,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "birdhouse",
+      "frame": "joinery/birdhouse",
+      "z": 4,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "shavings",
+      "frame": "joinery/shavings",
+      "z": 5,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "woodpile",
+      "frame": "joinery/woodpile",
+      "z": 6,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "planks",
+      "frame": "joinery/planks",
+      "z": 7,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "stump",
+      "frame": "joinery/stump",
+      "z": 8,
+      "at": [
+       0,
+       0
+      ]
+     }
+    ],
+    "levels": {
+     "1": [
+      "earth",
+      "bench",
+      "shavings",
+      "planks"
+     ],
+     "2": [
+      "earth",
+      "board",
+      "bench",
+      "horse",
+      "shavings",
+      "planks"
+     ],
+     "3": [
+      "earth",
+      "board",
+      "bench",
+      "horse",
+      "birdhouse",
+      "shavings",
+      "woodpile",
+      "planks",
+      "stump"
+     ]
+    },
+    "build": {
+     "scaffold": {
+      "frame": "joinery/scaffold",
+      "perch": [
+       -17,
+       -137.5
+      ]
+     },
+     "stack": {
+      "frame": "joinery/stack"
+     },
+     "parts": {
+      "2": [
+       {
+        "level": 2
+       }
+      ],
+      "3": [
+       {
+        "show": 2,
+        "add": [
+         "scaffold",
+         "stack"
+        ]
+       },
+       {
+        "show": 2,
+        "add": [
+         "scaffold",
+         "stack",
+         "woodpile"
+        ]
+       },
+       {
+        "level": 3
+       }
+      ]
+     }
+    },
+    "workers": [
+     {
+      "who": "hog",
+      "at": [
+       27,
+       -50.25
+      ]
+     }
+    ],
+    "live": [],
+    "place": {
+     "at": [
+      62,
+      292
+     ],
+     "back": "joinery/place-back",
+     "front": "joinery/place-front",
+     "act": [
+      58,
+      2
+     ]
+    }
+   },
+   "apiary": {
+    "title": "Пасека 1–3-го уровня, медведь спит в конуре",
+    "who": "bear",
+    "origin": [
+     318,
+     576
+    ],
+    "at": [
+     157,
+     211
+    ],
+    "layers": [
+     {
+      "name": "sunflowers",
+      "frame": "apiary/sunflowers",
+      "z": 0,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "hive1",
+      "frame": "apiary/hive1",
+      "z": 1,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "hive2",
+      "frame": "apiary/hive2",
+      "z": 2,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "lav",
+      "frame": "apiary/lav",
+      "z": 3,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "table",
+      "frame": "apiary/table",
+      "z": 4,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "skep",
+      "frame": "apiary/skep",
+      "z": 5,
+      "at": [
+       0,
+       0
+      ]
+     }
+    ],
+    "levels": {
+     "1": [
+      "hive1",
+      "table"
+     ],
+     "2": [
+      "hive1",
+      "hive2",
+      "lav",
+      "table"
+     ],
+     "3": [
+      "sunflowers",
+      "hive1",
+      "hive2",
+      "lav",
+      "table",
+      "skep"
+     ]
+    },
+    "build": {
+     "scaffold": {
+      "frame": "apiary/scaffold",
+      "perch": [
+       18,
+       -133.5
+      ]
+     },
+     "stack": {
+      "frame": "apiary/stack"
+     },
+     "parts": {
+      "2": [
+       {
+        "level": 2
+       }
+      ],
+      "3": [
+       {
+        "show": 2,
+        "add": [
+         "scaffold",
+         "stack"
+        ]
+       },
+       {
+        "show": 2,
+        "add": [
+         "scaffold",
+         "stack",
+         "sunflowers"
+        ]
+       },
+       {
+        "level": 3
+       }
+      ]
+     }
+    },
+    "workers": [
+     {
+      "who": "bear",
+      "at": [
+       18,
+       -0.25
+      ]
+     }
+    ],
+    "live": [],
+    "place": {
+     "at": [
+      106,
+      292
+     ],
+     "back": "apiary/place-back",
+     "front": "apiary/place-front",
+     "act": [
+      -70,
+      2
+     ]
+    },
+    "bees": [
+     {
+      "at": [
+       -40,
+       -136
+      ],
+      "layer": "hive1"
+     },
+     {
+      "at": [
+       -4,
+       -130
+      ],
+      "layer": "hive2"
+     },
+     {
+      "at": [
+       26,
+       -106
+      ],
+      "layer": "hive2"
+     },
+     {
+      "at": [
+       -16,
+       -98
+      ],
+      "layer": "hive1"
+     },
+     {
+      "at": [
+       48,
+       -130
+      ],
+      "layer": "hive2"
+     },
+     {
+      "at": [
+       -68,
+       -100
+      ],
+      "layer": "hive1"
+     },
+     {
+      "at": [
+       66,
+       -98
+      ],
+      "layer": "hive2"
+     }
+    ]
+   },
+   "pond": {
+    "title": "Пруд 1–3-го уровня, лягушка спит на листе кувшинки",
+    "who": "frog",
+    "origin": [
+     318,
+     418
+    ],
+    "at": [
+     181,
+     209
+    ],
+    "layers": [
+     {
+      "name": "bank",
+      "frame": "pond/bank",
+      "z": 0,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "water",
+      "frame": "pond/water",
+      "z": 1,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "lilies",
+      "frame": "pond/lilies",
+      "z": 2,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "stones",
+      "frame": "pond/stones",
+      "z": 3,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "reeds",
+      "frame": "pond/reeds",
+      "z": 4,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "duck",
+      "frame": "pond/duck",
+      "z": 5,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "dock",
+      "frame": "pond/dock",
+      "z": 6,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "posts",
+      "frame": "pond/posts",
+      "z": 7,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "bucket",
+      "frame": "pond/bucket",
+      "z": 8,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "boat",
+      "frame": "pond/boat",
+      "z": 9,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "smokehouse",
+      "frame": "pond/smokehouse",
+      "z": 10,
+      "at": [
+       0,
+       0
+      ]
+     }
+    ],
+    "levels": {
+     "1": [
+      "bank",
+      "water",
+      "stones",
+      "dock",
+      "posts",
+      "bucket"
+     ],
+     "2": [
+      "bank",
+      "water",
+      "stones",
+      "reeds",
+      "dock",
+      "posts",
+      "bucket",
+      "smokehouse"
+     ],
+     "3": [
+      "bank",
+      "water",
+      "lilies",
+      "stones",
+      "reeds",
+      "duck",
+      "dock",
+      "posts",
+      "bucket",
+      "boat",
+      "smokehouse"
+     ]
+    },
+    "build": {
+     "scaffold": {
+      "frame": "pond/scaffold",
+      "perch": [
+       -50,
+       -105.5
+      ]
+     },
+     "stack": {
+      "frame": "pond/stack"
+     },
+     "parts": {
+      "2": [
+       {
+        "level": 2
+       }
+      ],
+      "3": [
+       {
+        "show": 2,
+        "add": [
+         "scaffold",
+         "stack"
+        ]
+       },
+       {
+        "show": 2,
+        "add": [
+         "scaffold",
+         "stack",
+         "lilies"
+        ]
+       },
+       {
+        "level": 3
+       }
+      ]
+     }
+    },
+    "workers": [
+     {
+      "who": "frog",
+      "at": [
+       -70,
+       -58.25
+      ]
+     }
+    ],
+    "live": [
+     {
+      "kind": "smoke",
+      "at": [
+       111,
+       -14
+      ],
+      "k": 1,
+      "layer": "smokehouse"
+     }
+    ],
+    "place": {
+     "at": [
+      72,
+      288
+     ],
+     "back": "pond/place-back",
+     "front": "pond/place-front",
+     "act": [
+      74,
+      2
+     ],
+     "hat": "pond/place-hat"
+    },
+    "float": {
+     "frame": "pond/float",
+     "bob": [
+      -12,
+      -81
+     ]
+    }
+   }
+  },
+  "masters": {
+   "hog": {
+    "title": "Ёж-плотник",
+    "origin": [
+     40,
+     75.75
+    ],
+    "scale": 0.5,
+    "props": {
+     "work": [
+      "hammer",
+      "roll"
+     ],
+     "act": [
+      "apple"
+     ]
+    },
+    "sleep": {
+     "parts": [
+      "hood",
+      "earL",
+      "earR",
+      "head",
+      "blink"
+     ],
+     "rot": {
+      "head": -10
+     },
+     "at": [
+      -2,
+      20
+     ]
+    },
+    "coats": [
+     {
+      "name": "бурый",
+      "parts": [
+       {
+        "name": "shadow",
+        "frame": "hog/shadow",
+        "z": 0,
+        "at": [
+         0,
+         0
+        ]
+       },
+       {
+        "name": "back",
+        "frame": "hog/0/back",
+        "z": 1,
+        "at": [
+         0,
+         -5.75
+        ]
+       },
+       {
+        "name": "hood",
+        "frame": "hog/0/hood",
+        "z": 2,
+        "at": [
+         0,
+         -29.75
+        ],
+        "parent": "head"
+       },
+       {
+        "name": "roll",
+        "frame": "hog/roll",
+        "z": 3,
+        "at": [
+         -11.5,
+         -26.75
+        ],
+        "parent": "armL"
+       },
+       {
+        "name": "footL",
+        "frame": "hog/footL",
+        "z": 4,
+        "at": [
+         -6.5,
+         -3
+        ]
+       },
+       {
+        "name": "footR",
+        "frame": "hog/footR",
+        "z": 5,
+        "at": [
+         6.5,
+         -3
+        ]
+       },
+       {
+        "name": "body",
+        "frame": "hog/body",
+        "z": 6,
+        "at": [
+         0,
+         -5.25
+        ]
+       },
+       {
+        "name": "earL",
+        "frame": "hog/earL",
+        "z": 7,
+        "at": [
+         -15,
+         -42.75
+        ],
+        "parent": "head"
+       },
+       {
+        "name": "earR",
+        "frame": "hog/earR",
+        "z": 8,
+        "at": [
+         15,
+         -42.75
+        ],
+        "parent": "head"
+       },
+       {
+        "name": "head",
+        "frame": "hog/0/head",
+        "z": 9,
+        "at": [
+         0,
+         -29.75
+        ]
+       },
+       {
+        "name": "blink",
+        "frame": "hog/blink",
+        "z": 10,
+        "at": [
+         0,
+         -29.75
+        ],
+        "parent": "head",
+        "hidden": true
+       },
+       {
+        "name": "hammer",
+        "frame": "hog/hammer",
+        "z": 11,
+        "at": [
+         19,
+         -22.75
+        ],
+        "parent": "armR"
+       },
+       {
+        "name": "armR",
+        "frame": "hog/armR",
+        "z": 12,
+        "at": [
+         10.5,
+         -27.25
+        ]
+       },
+       {
+        "name": "apple",
+        "frame": "hog/apple",
+        "z": 13,
+        "at": [
+         20,
+         -23.25
+        ],
+        "parent": "armR",
+        "hidden": true,
+        "upright": true
+       },
+       {
+        "name": "armL",
+        "frame": "hog/armL",
+        "z": 14,
+        "at": [
+         -11.5,
+         -26.75
+        ]
+       }
+      ]
+     },
+     {
+      "name": "песочный",
+      "parts": [
+       {
+        "name": "shadow",
+        "frame": "hog/shadow",
+        "z": 0,
+        "at": [
+         0,
+         0
+        ]
+       },
+       {
+        "name": "back",
+        "frame": "hog/1/back",
+        "z": 1,
+        "at": [
+         0,
+         -5.75
+        ]
+       },
+       {
+        "name": "hood",
+        "frame": "hog/1/hood",
+        "z": 2,
+        "at": [
+         0,
+         -29.75
+        ],
+        "parent": "head"
+       },
+       {
+        "name": "roll",
+        "frame": "hog/roll",
+        "z": 3,
+        "at": [
+         -11.5,
+         -26.75
+        ],
+        "parent": "armL"
+       },
+       {
+        "name": "footL",
+        "frame": "hog/footL",
+        "z": 4,
+        "at": [
+         -6.5,
+         -3
+        ]
+       },
+       {
+        "name": "footR",
+        "frame": "hog/footR",
+        "z": 5,
+        "at": [
+         6.5,
+         -3
+        ]
+       },
+       {
+        "name": "body",
+        "frame": "hog/body",
+        "z": 6,
+        "at": [
+         0,
+         -5.25
+        ]
+       },
+       {
+        "name": "earL",
+        "frame": "hog/earL",
+        "z": 7,
+        "at": [
+         -15,
+         -42.75
+        ],
+        "parent": "head"
+       },
+       {
+        "name": "earR",
+        "frame": "hog/earR",
+        "z": 8,
+        "at": [
+         15,
+         -42.75
+        ],
+        "parent": "head"
+       },
+       {
+        "name": "head",
+        "frame": "hog/1/head",
+        "z": 9,
+        "at": [
+         0,
+         -29.75
+        ]
+       },
+       {
+        "name": "blink",
+        "frame": "hog/blink",
+        "z": 10,
+        "at": [
+         0,
+         -29.75
+        ],
+        "parent": "head",
+        "hidden": true
+       },
+       {
+        "name": "hammer",
+        "frame": "hog/hammer",
+        "z": 11,
+        "at": [
+         19,
+         -22.75
+        ],
+        "parent": "armR"
+       },
+       {
+        "name": "armR",
+        "frame": "hog/armR",
+        "z": 12,
+        "at": [
+         10.5,
+         -27.25
+        ]
+       },
+       {
+        "name": "apple",
+        "frame": "hog/apple",
+        "z": 13,
+        "at": [
+         20,
+         -23.25
+        ],
+        "parent": "armR",
+        "hidden": true,
+        "upright": true
+       },
+       {
+        "name": "armL",
+        "frame": "hog/armL",
+        "z": 14,
+        "at": [
+         -11.5,
+         -26.75
+        ]
+       }
+      ]
+     },
+     {
+      "name": "пепельный",
+      "parts": [
+       {
+        "name": "shadow",
+        "frame": "hog/shadow",
+        "z": 0,
+        "at": [
+         0,
+         0
+        ]
+       },
+       {
+        "name": "back",
+        "frame": "hog/2/back",
+        "z": 1,
+        "at": [
+         0,
+         -5.75
+        ]
+       },
+       {
+        "name": "hood",
+        "frame": "hog/2/hood",
+        "z": 2,
+        "at": [
+         0,
+         -29.75
+        ],
+        "parent": "head"
+       },
+       {
+        "name": "roll",
+        "frame": "hog/roll",
+        "z": 3,
+        "at": [
+         -11.5,
+         -26.75
+        ],
+        "parent": "armL"
+       },
+       {
+        "name": "footL",
+        "frame": "hog/footL",
+        "z": 4,
+        "at": [
+         -6.5,
+         -3
+        ]
+       },
+       {
+        "name": "footR",
+        "frame": "hog/footR",
+        "z": 5,
+        "at": [
+         6.5,
+         -3
+        ]
+       },
+       {
+        "name": "body",
+        "frame": "hog/body",
+        "z": 6,
+        "at": [
+         0,
+         -5.25
+        ]
+       },
+       {
+        "name": "earL",
+        "frame": "hog/earL",
+        "z": 7,
+        "at": [
+         -15,
+         -42.75
+        ],
+        "parent": "head"
+       },
+       {
+        "name": "earR",
+        "frame": "hog/earR",
+        "z": 8,
+        "at": [
+         15,
+         -42.75
+        ],
+        "parent": "head"
+       },
+       {
+        "name": "head",
+        "frame": "hog/2/head",
+        "z": 9,
+        "at": [
+         0,
+         -29.75
+        ]
+       },
+       {
+        "name": "blink",
+        "frame": "hog/blink",
+        "z": 10,
+        "at": [
+         0,
+         -29.75
+        ],
+        "parent": "head",
+        "hidden": true
+       },
+       {
+        "name": "hammer",
+        "frame": "hog/hammer",
+        "z": 11,
+        "at": [
+         19,
+         -22.75
+        ],
+        "parent": "armR"
+       },
+       {
+        "name": "armR",
+        "frame": "hog/armR",
+        "z": 12,
+        "at": [
+         10.5,
+         -27.25
+        ]
+       },
+       {
+        "name": "apple",
+        "frame": "hog/apple",
+        "z": 13,
+        "at": [
+         20,
+         -23.25
+        ],
+        "parent": "armR",
+        "hidden": true,
+        "upright": true
+       },
+       {
+        "name": "armL",
+        "frame": "hog/armL",
+        "z": 14,
+        "at": [
+         -11.5,
+         -26.75
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "bear": {
+    "title": "Медведь-пасечник",
+    "origin": [
+     40,
+     75.75
+    ],
+    "scale": 0.5,
+    "props": {
+     "work": [
+      "jar",
+      "spoon"
+     ],
+     "act": [
+      "daisy"
+     ]
+    },
+    "sleep": {
+     "parts": [
+      "earL",
+      "earR",
+      "head",
+      "blink"
+     ],
+     "rot": {
+      "head": 8
+     },
+     "at": [
+      0,
+      29
+     ]
+    },
+    "coats": [
+     {
+      "name": "медовый",
+      "parts": [
+       {
+        "name": "shadow",
+        "frame": "bear/shadow",
+        "z": 0,
+        "at": [
+         0,
+         0
+        ]
+       },
+       {
+        "name": "footL",
+        "frame": "bear/0/footL",
+        "z": 1,
+        "at": [
+         -7,
+         -2.75
+        ]
+       },
+       {
+        "name": "footR",
+        "frame": "bear/0/footR",
+        "z": 2,
+        "at": [
+         7,
+         -2.75
+        ]
+       },
+       {
+        "name": "body",
+        "frame": "bear/0/body",
+        "z": 3,
+        "at": [
+         0,
+         -4.75
+        ]
+       },
+       {
+        "name": "earL",
+        "frame": "bear/0/earL",
+        "z": 4,
+        "at": [
+         -15,
+         -54.75
+        ],
+        "parent": "head"
+       },
+       {
+        "name": "earR",
+        "frame": "bear/0/earR",
+        "z": 5,
+        "at": [
+         15,
+         -54.75
+        ],
+        "parent": "head"
+       },
+       {
+        "name": "head",
+        "frame": "bear/0/head",
+        "z": 6,
+        "at": [
+         0,
+         -29.75
+        ]
+       },
+       {
+        "name": "blink",
+        "frame": "bear/0/blink",
+        "z": 7,
+        "at": [
+         0,
+         -29.75
+        ],
+        "parent": "head",
+        "hidden": true
+       },
+       {
+        "name": "jar",
+        "frame": "bear/jar",
+        "z": 8,
+        "at": [
+         -19.5,
+         -14.25
+        ],
+        "parent": "armL"
+       },
+       {
+        "name": "armL",
+        "frame": "bear/0/armL",
+        "z": 9,
+        "at": [
+         -11.5,
+         -27.25
+        ]
+       },
+       {
+        "name": "spoon",
+        "frame": "bear/spoon",
+        "z": 10,
+        "at": [
+         19.5,
+         -23.75
+        ],
+        "parent": "armR"
+       },
+       {
+        "name": "armR",
+        "frame": "bear/0/armR",
+        "z": 11,
+        "at": [
+         10.25,
+         -27.25
+        ]
+       },
+       {
+        "name": "daisy",
+        "frame": "bear/daisy",
+        "z": 12,
+        "at": [
+         20.5,
+         -22.75
+        ],
+        "parent": "armR",
+        "hidden": true,
+        "upright": true
+       },
+       {
+        "name": "bee",
+        "frame": "bear/bee",
+        "z": 13,
+        "at": [
+         32.5,
+         -57.25
+        ],
+        "hidden": true
+       }
+      ]
+     },
+     {
+      "name": "бурый",
+      "parts": [
+       {
+        "name": "shadow",
+        "frame": "bear/shadow",
+        "z": 0,
+        "at": [
+         0,
+         0
+        ]
+       },
+       {
+        "name": "footL",
+        "frame": "bear/1/footL",
+        "z": 1,
+        "at": [
+         -7,
+         -2.75
+        ]
+       },
+       {
+        "name": "footR",
+        "frame": "bear/1/footR",
+        "z": 2,
+        "at": [
+         7,
+         -2.75
+        ]
+       },
+       {
+        "name": "body",
+        "frame": "bear/1/body",
+        "z": 3,
+        "at": [
+         0,
+         -4.75
+        ]
+       },
+       {
+        "name": "earL",
+        "frame": "bear/1/earL",
+        "z": 4,
+        "at": [
+         -15,
+         -54.75
+        ],
+        "parent": "head"
+       },
+       {
+        "name": "earR",
+        "frame": "bear/1/earR",
+        "z": 5,
+        "at": [
+         15,
+         -54.75
+        ],
+        "parent": "head"
+       },
+       {
+        "name": "head",
+        "frame": "bear/1/head",
+        "z": 6,
+        "at": [
+         0,
+         -29.75
+        ]
+       },
+       {
+        "name": "blink",
+        "frame": "bear/1/blink",
+        "z": 7,
+        "at": [
+         0,
+         -29.75
+        ],
+        "parent": "head",
+        "hidden": true
+       },
+       {
+        "name": "jar",
+        "frame": "bear/jar",
+        "z": 8,
+        "at": [
+         -19.5,
+         -14.25
+        ],
+        "parent": "armL"
+       },
+       {
+        "name": "armL",
+        "frame": "bear/1/armL",
+        "z": 9,
+        "at": [
+         -11.5,
+         -27.25
+        ]
+       },
+       {
+        "name": "spoon",
+        "frame": "bear/spoon",
+        "z": 10,
+        "at": [
+         19.5,
+         -23.75
+        ],
+        "parent": "armR"
+       },
+       {
+        "name": "armR",
+        "frame": "bear/1/armR",
+        "z": 11,
+        "at": [
+         10.25,
+         -27.25
+        ]
+       },
+       {
+        "name": "daisy",
+        "frame": "bear/daisy",
+        "z": 12,
+        "at": [
+         20.5,
+         -22.75
+        ],
+        "parent": "armR",
+        "hidden": true,
+        "upright": true
+       },
+       {
+        "name": "bee",
+        "frame": "bear/bee",
+        "z": 13,
+        "at": [
+         32.5,
+         -57.25
+        ],
+        "hidden": true
+       }
+      ]
+     },
+     {
+      "name": "палевый",
+      "parts": [
+       {
+        "name": "shadow",
+        "frame": "bear/shadow",
+        "z": 0,
+        "at": [
+         0,
+         0
+        ]
+       },
+       {
+        "name": "footL",
+        "frame": "bear/2/footL",
+        "z": 1,
+        "at": [
+         -7,
+         -2.75
+        ]
+       },
+       {
+        "name": "footR",
+        "frame": "bear/2/footR",
+        "z": 2,
+        "at": [
+         7,
+         -2.75
+        ]
+       },
+       {
+        "name": "body",
+        "frame": "bear/2/body",
+        "z": 3,
+        "at": [
+         0,
+         -4.75
+        ]
+       },
+       {
+        "name": "earL",
+        "frame": "bear/2/earL",
+        "z": 4,
+        "at": [
+         -15,
+         -54.75
+        ],
+        "parent": "head"
+       },
+       {
+        "name": "earR",
+        "frame": "bear/2/earR",
+        "z": 5,
+        "at": [
+         15,
+         -54.75
+        ],
+        "parent": "head"
+       },
+       {
+        "name": "head",
+        "frame": "bear/2/head",
+        "z": 6,
+        "at": [
+         0,
+         -29.75
+        ]
+       },
+       {
+        "name": "blink",
+        "frame": "bear/2/blink",
+        "z": 7,
+        "at": [
+         0,
+         -29.75
+        ],
+        "parent": "head",
+        "hidden": true
+       },
+       {
+        "name": "jar",
+        "frame": "bear/jar",
+        "z": 8,
+        "at": [
+         -19.5,
+         -14.25
+        ],
+        "parent": "armL"
+       },
+       {
+        "name": "armL",
+        "frame": "bear/2/armL",
+        "z": 9,
+        "at": [
+         -11.5,
+         -27.25
+        ]
+       },
+       {
+        "name": "spoon",
+        "frame": "bear/spoon",
+        "z": 10,
+        "at": [
+         19.5,
+         -23.75
+        ],
+        "parent": "armR"
+       },
+       {
+        "name": "armR",
+        "frame": "bear/2/armR",
+        "z": 11,
+        "at": [
+         10.25,
+         -27.25
+        ]
+       },
+       {
+        "name": "daisy",
+        "frame": "bear/daisy",
+        "z": 12,
+        "at": [
+         20.5,
+         -22.75
+        ],
+        "parent": "armR",
+        "hidden": true,
+        "upright": true
+       },
+       {
+        "name": "bee",
+        "frame": "bear/bee",
+        "z": 13,
+        "at": [
+         32.5,
+         -57.25
+        ],
+        "hidden": true
+       }
+      ]
+     }
+    ]
+   },
+   "frog": {
+    "title": "Лягушка-рыбак",
+    "origin": [
+     40,
+     75.75
+    ],
+    "scale": 0.5,
+    "props": {
+     "work": [
+      "rod",
+      "bucket"
+     ],
+     "act": [
+      "pipe"
+     ]
+    },
+    "sleep": {
+     "parts": [
+      "head",
+      "blink"
+     ],
+     "rot": {
+      "head": 12
+     },
+     "at": [
+      6,
+      14
+     ]
+    },
+    "rodTip": [
+     16.55,
+     -53.8
+    ],
+    "coats": [
+     {
+      "name": "зелёная",
+      "parts": [
+       {
+        "name": "shadow",
+        "frame": "frog/shadow",
+        "z": 0,
+        "at": [
+         0,
+         0
+        ]
+       },
+       {
+        "name": "legL",
+        "frame": "frog/0/legL",
+        "z": 1,
+        "at": [
+         -11.5,
+         -5.75
+        ]
+       },
+       {
+        "name": "legR",
+        "frame": "frog/0/legR",
+        "z": 2,
+        "at": [
+         11.5,
+         -5.75
+        ]
+       },
+       {
+        "name": "body",
+        "frame": "frog/0/body",
+        "z": 3,
+        "at": [
+         0,
+         -5.25
+        ]
+       },
+       {
+        "name": "brim",
+        "frame": "frog/brim",
+        "z": 4,
+        "at": [
+         0,
+         -29.75
+        ],
+        "parent": "head"
+       },
+       {
+        "name": "head",
+        "frame": "frog/0/head",
+        "z": 5,
+        "at": [
+         0,
+         -29.75
+        ]
+       },
+       {
+        "name": "hat",
+        "frame": "frog/hat",
+        "z": 6,
+        "at": [
+         0,
+         -29.75
+        ],
+        "parent": "head"
+       },
+       {
+        "name": "blink",
+        "frame": "frog/0/blink",
+        "z": 7,
+        "at": [
+         0,
+         -29.75
+        ],
+        "parent": "head",
+        "hidden": true
+       },
+       {
+        "name": "pipe",
+        "frame": "frog/pipe",
+        "z": 8,
+        "at": [
+         0,
+         -29.75
+        ],
+        "parent": "head",
+        "hidden": true
+       },
+       {
+        "name": "bucket",
+        "frame": "frog/bucket",
+        "z": 9,
+        "at": [
+         -17.75,
+         -11.75
+        ],
+        "parent": "armL"
+       },
+       {
+        "name": "armL",
+        "frame": "frog/0/armL",
+        "z": 10,
+        "at": [
+         -11.4,
+         -27
+        ]
+       },
+       {
+        "name": "rod",
+        "frame": "frog/rod",
+        "z": 11,
+        "at": [
+         17,
+         -9.75
+        ],
+        "parent": "armR"
+       },
+       {
+        "name": "armR",
+        "frame": "frog/0/armR",
+        "z": 12,
+        "at": [
+         11.5,
+         -26.75
+        ]
+       }
+      ]
+     },
+     {
+      "name": "болотная",
+      "parts": [
+       {
+        "name": "shadow",
+        "frame": "frog/shadow",
+        "z": 0,
+        "at": [
+         0,
+         0
+        ]
+       },
+       {
+        "name": "legL",
+        "frame": "frog/1/legL",
+        "z": 1,
+        "at": [
+         -11.5,
+         -5.75
+        ]
+       },
+       {
+        "name": "legR",
+        "frame": "frog/1/legR",
+        "z": 2,
+        "at": [
+         11.5,
+         -5.75
+        ]
+       },
+       {
+        "name": "body",
+        "frame": "frog/1/body",
+        "z": 3,
+        "at": [
+         0,
+         -5.25
+        ]
+       },
+       {
+        "name": "brim",
+        "frame": "frog/brim",
+        "z": 4,
+        "at": [
+         0,
+         -29.75
+        ],
+        "parent": "head"
+       },
+       {
+        "name": "head",
+        "frame": "frog/1/head",
+        "z": 5,
+        "at": [
+         0,
+         -29.75
+        ]
+       },
+       {
+        "name": "hat",
+        "frame": "frog/hat",
+        "z": 6,
+        "at": [
+         0,
+         -29.75
+        ],
+        "parent": "head"
+       },
+       {
+        "name": "blink",
+        "frame": "frog/1/blink",
+        "z": 7,
+        "at": [
+         0,
+         -29.75
+        ],
+        "parent": "head",
+        "hidden": true
+       },
+       {
+        "name": "pipe",
+        "frame": "frog/pipe",
+        "z": 8,
+        "at": [
+         0,
+         -29.75
+        ],
+        "parent": "head",
+        "hidden": true
+       },
+       {
+        "name": "bucket",
+        "frame": "frog/bucket",
+        "z": 9,
+        "at": [
+         -17.75,
+         -11.75
+        ],
+        "parent": "armL"
+       },
+       {
+        "name": "armL",
+        "frame": "frog/1/armL",
+        "z": 10,
+        "at": [
+         -11.4,
+         -27
+        ]
+       },
+       {
+        "name": "rod",
+        "frame": "frog/rod",
+        "z": 11,
+        "at": [
+         17,
+         -9.75
+        ],
+        "parent": "armR"
+       },
+       {
+        "name": "armR",
+        "frame": "frog/1/armR",
+        "z": 12,
+        "at": [
+         11.5,
+         -26.75
+        ]
+       }
+      ]
+     },
+     {
+      "name": "голубоватая",
+      "parts": [
+       {
+        "name": "shadow",
+        "frame": "frog/shadow",
+        "z": 0,
+        "at": [
+         0,
+         0
+        ]
+       },
+       {
+        "name": "legL",
+        "frame": "frog/2/legL",
+        "z": 1,
+        "at": [
+         -11.5,
+         -5.75
+        ]
+       },
+       {
+        "name": "legR",
+        "frame": "frog/2/legR",
+        "z": 2,
+        "at": [
+         11.5,
+         -5.75
+        ]
+       },
+       {
+        "name": "body",
+        "frame": "frog/2/body",
+        "z": 3,
+        "at": [
+         0,
+         -5.25
+        ]
+       },
+       {
+        "name": "brim",
+        "frame": "frog/brim",
+        "z": 4,
+        "at": [
+         0,
+         -29.75
+        ],
+        "parent": "head"
+       },
+       {
+        "name": "head",
+        "frame": "frog/2/head",
+        "z": 5,
+        "at": [
+         0,
+         -29.75
+        ]
+       },
+       {
+        "name": "hat",
+        "frame": "frog/hat",
+        "z": 6,
+        "at": [
+         0,
+         -29.75
+        ],
+        "parent": "head"
+       },
+       {
+        "name": "blink",
+        "frame": "frog/2/blink",
+        "z": 7,
+        "at": [
+         0,
+         -29.75
+        ],
+        "parent": "head",
+        "hidden": true
+       },
+       {
+        "name": "pipe",
+        "frame": "frog/pipe",
+        "z": 8,
+        "at": [
+         0,
+         -29.75
+        ],
+        "parent": "head",
+        "hidden": true
+       },
+       {
+        "name": "bucket",
+        "frame": "frog/bucket",
+        "z": 9,
+        "at": [
+         -17.75,
+         -11.75
+        ],
+        "parent": "armL"
+       },
+       {
+        "name": "armL",
+        "frame": "frog/2/armL",
+        "z": 10,
+        "at": [
+         -11.4,
+         -27
+        ]
+       },
+       {
+        "name": "rod",
+        "frame": "frog/rod",
+        "z": 11,
+        "at": [
+         17,
+         -9.75
+        ],
+        "parent": "armR"
+       },
+       {
+        "name": "armR",
+        "frame": "frog/2/armR",
+        "z": 12,
+        "at": [
+         11.5,
+         -26.75
+        ]
+       }
+      ]
+     }
+    ]
+   }
   },
   "trader": {
    "title": "Торговец-бурундук, кукла из частей, три масти",
@@ -1073,6 +3514,22 @@
     ]
    ],
    "note": "Точка рисунка — середина основания прилавка; на участке рынка она в origin от его левого верхнего угла. states — слои по состояниям; perch — места дятлов на настиле лесов от точки рисунка."
+  },
+  "shop": {
+   "title": "«Лоток под навесом» — мастерская, у вида которой ещё нет рисунка: навес в цвет вида, значок ресурса (решение Baudi 18.12.2026)",
+   "at": [
+    150,
+    215
+   ],
+   "frames": {
+    "pond": "shop/stall-pond",
+    "joinery": "shop/stall-joinery",
+    "apiary": "shop/stall-apiary",
+    "garden": "shop/stall-garden",
+    "pottery": "shop/stall-pottery",
+    "sewing": "shop/stall-sewing"
+   },
+   "note": "Точка рисунка — середина прилавка на земле; на участке она в at от его левого верхнего угла."
   },
   "live": {
    "title": "Живые части: ставятся по месту из описи предмета и движутся сами",
@@ -2137,6 +4594,101 @@
     "w": 28,
     "h": 28,
     "slice": null
+   },
+   "ui/ico-today": {
+    "w": 28,
+    "h": 28,
+    "slice": null
+   },
+   "ui/ico-folk": {
+    "w": 28,
+    "h": 28,
+    "slice": null
+   },
+   "ui/ico-book": {
+    "w": 28,
+    "h": 28,
+    "slice": null
+   },
+   "ui/ico-more": {
+    "w": 28,
+    "h": 28,
+    "slice": null
+   },
+   "ui/pt-bakery-0": {
+    "w": 160,
+    "h": 160,
+    "slice": null
+   },
+   "ui/pt-bakery-1": {
+    "w": 160,
+    "h": 160,
+    "slice": null
+   },
+   "ui/pt-bakery-2": {
+    "w": 160,
+    "h": 160,
+    "slice": null
+   },
+   "ui/pt-joinery-0": {
+    "w": 160,
+    "h": 160,
+    "slice": null
+   },
+   "ui/pt-joinery-1": {
+    "w": 160,
+    "h": 160,
+    "slice": null
+   },
+   "ui/pt-joinery-2": {
+    "w": 160,
+    "h": 160,
+    "slice": null
+   },
+   "ui/pt-apiary-0": {
+    "w": 160,
+    "h": 160,
+    "slice": null
+   },
+   "ui/pt-apiary-1": {
+    "w": 160,
+    "h": 160,
+    "slice": null
+   },
+   "ui/pt-apiary-2": {
+    "w": 160,
+    "h": 160,
+    "slice": null
+   },
+   "ui/pt-pond-0": {
+    "w": 160,
+    "h": 160,
+    "slice": null
+   },
+   "ui/pt-pond-1": {
+    "w": 160,
+    "h": 160,
+    "slice": null
+   },
+   "ui/pt-pond-2": {
+    "w": 160,
+    "h": 160,
+    "slice": null
+   },
+   "ui/pt-trader-0": {
+    "w": 160,
+    "h": 160,
+    "slice": null
+   },
+   "ui/pt-trader-1": {
+    "w": 160,
+    "h": 160,
+    "slice": null
+   },
+   "ui/pt-trader-2": {
+    "w": 160,
+    "h": 160,
+    "slice": null
    }
   }
  },
@@ -2167,10 +4719,55 @@
      "h": 2044,
      "kb": 276,
      "memMB": 5.49
+    },
+    {
+     "group": "shops",
+     "file": "shops-0.json",
+     "image": "shops-0.webp",
+     "w": 864,
+     "h": 476,
+     "kb": 98,
+     "memMB": 1.57
+    },
+    {
+     "group": "joinery1",
+     "file": "joinery1-0.json",
+     "image": "joinery1-0.webp",
+     "w": 764,
+     "h": 788,
+     "kb": 153,
+     "memMB": 2.3
+    },
+    {
+     "group": "apiary1",
+     "file": "apiary1-0.json",
+     "image": "apiary1-0.webp",
+     "w": 576,
+     "h": 760,
+     "kb": 126,
+     "memMB": 1.67
+    },
+    {
+     "group": "pond1",
+     "file": "pond1-0.json",
+     "image": "pond1-0.webp",
+     "w": 640,
+     "h": 1140,
+     "kb": 161,
+     "memMB": 2.78
+    },
+    {
+     "group": "cats",
+     "file": "cats-0.json",
+     "image": "cats-0.webp",
+     "w": 564,
+     "h": 160,
+     "kb": 34,
+     "memMB": 0.34
     }
    ],
-   "sheetsKB": 572,
-   "sheetsMemMB": 10.7,
+   "sheetsKB": 1143,
+   "sheetsMemMB": 19.3,
    "groundTiles": 88,
    "groundKB": 1057,
    "groundTileKB": 12,
@@ -2178,7 +4775,7 @@
    "groundAllMemMB": 54.6,
    "grainKB": 185,
    "grainMemMB": 0.25,
-   "uiKB": 72
+   "uiKB": 422
   },
   "3": {
    "sheets": [
@@ -2217,10 +4814,55 @@
      "h": 1304,
      "kb": 223,
      "memMB": 5.07
+    },
+    {
+     "group": "shops",
+     "file": "shops-0.json",
+     "image": "shops-0.webp",
+     "w": 1296,
+     "h": 712,
+     "kb": 174,
+     "memMB": 3.52
+    },
+    {
+     "group": "joinery1",
+     "file": "joinery1-0.json",
+     "image": "joinery1-0.webp",
+     "w": 1144,
+     "h": 1180,
+     "kb": 281,
+     "memMB": 5.15
+    },
+    {
+     "group": "apiary1",
+     "file": "apiary1-0.json",
+     "image": "apiary1-0.webp",
+     "w": 512,
+     "h": 1824,
+     "kb": 227,
+     "memMB": 3.56
+    },
+    {
+     "group": "pond1",
+     "file": "pond1-0.json",
+     "image": "pond1-0.webp",
+     "w": 896,
+     "h": 1748,
+     "kb": 291,
+     "memMB": 5.97
+    },
+    {
+     "group": "cats",
+     "file": "cats-0.json",
+     "image": "cats-0.webp",
+     "w": 560,
+     "h": 312,
+     "kb": 61,
+     "memMB": 0.67
     }
    ],
-   "sheetsKB": 1036,
-   "sheetsMemMB": 23.8,
+   "sheetsKB": 2069,
+   "sheetsMemMB": 42.7,
    "groundTiles": 88,
    "groundKB": 1690,
    "groundTileKB": 19,
@@ -2228,7 +4870,7 @@
    "groundAllMemMB": 123.2,
    "grainKB": 399,
    "grainMemMB": 0.56,
-   "uiKB": 119
+   "uiKB": 731
   }
  }
 }
