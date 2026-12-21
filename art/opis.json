@@ -1,5 +1,5 @@
 {
- "made": "2026-12-20",
+ "made": "2026-12-21",
  "by": "tools/bake.cjs",
  "units": "Единицы рисунка. Картинка плотности ×D — D точек на единицу; в листах PixiJS это meta.scale. Опорная точка картинки (anchor) стоит в точке рисунка предмета или в точке вращения части.",
  "densities": [
@@ -20,7 +20,8 @@
    "title": "Рисунки этапа 1 «Поляна»: торговец, тележка, таблички, состояния участка, лужайка делянки, рынок",
    "sheets": {
     "2": [
-     "poljana-0.json"
+     "poljana-0.json",
+     "poljana-1.json"
     ],
     "3": [
      "poljana-0.json",
@@ -28,8 +29,8 @@
     ]
    },
    "memMB": {
-    "2": 5.5,
-    "3": 12.2
+    "2": 5.6,
+    "3": 12.4
    }
   },
   "shops": {
@@ -3604,98 +3605,196 @@
       "x": 630.7,
       "y": 268.5,
       "k": 1.07,
-      "flip": true
+      "flip": true,
+      "shade": [
+       626.4,
+       268.5,
+       30,
+       7.5,
+       0.12
+      ]
      },
      {
       "frame": "obj/tree0",
       "x": 715.1,
       "y": 290.3,
       "k": 1.09,
-      "flip": false
+      "flip": false,
+      "shade": [
+       720.6,
+       290.3,
+       38.2,
+       9.8,
+       0.12
+      ]
      },
      {
       "frame": "obj/tree2",
       "x": 534.9,
       "y": 297.4,
       "k": 1.12,
-      "flip": true
+      "flip": true,
+      "shade": [
+       529.3,
+       297.4,
+       39.2,
+       10.1,
+       0.12
+      ]
      },
      {
       "frame": "obj/rock2",
       "x": 758.9,
       "y": 343.1,
       "k": 1,
-      "flip": false
+      "flip": false,
+      "shade": [
+       759.9,
+       347.2,
+       20.3,
+       3.4,
+       0.12
+      ]
      },
      {
       "frame": "obj/tree1",
       "x": 567.3,
       "y": 361.5,
       "k": 1.1,
-      "flip": true
+      "flip": true,
+      "shade": [
+       561.8,
+       361.5,
+       38.5,
+       9.9,
+       0.12
+      ]
      },
      {
       "frame": "obj/spruce0",
       "x": 682.1,
       "y": 366.2,
       "k": 1.01,
-      "flip": false
+      "flip": false,
+      "shade": [
+       686.1,
+       366.2,
+       28.3,
+       7.1,
+       0.12
+      ]
      },
      {
       "frame": "obj/bush1",
       "x": 498.6,
       "y": 397.8,
       "k": 0.9,
-      "flip": true
+      "flip": true,
+      "shade": [
+       496.9,
+       397.2,
+       23.1,
+       5.1,
+       0.12
+      ]
      },
      {
       "frame": "obj/bush0",
       "x": 737.4,
       "y": 406.1,
       "k": 0.89,
-      "flip": false
+      "flip": false,
+      "shade": [
+       739.1,
+       405.5,
+       22.8,
+       5.1,
+       0.12
+      ]
      },
      {
       "frame": "obj/stump",
       "x": 539.9,
       "y": 418.6,
       "k": 1,
-      "flip": false
+      "flip": false,
+      "shade": [
+       540.9,
+       420.6,
+       13,
+       3,
+       0.12
+      ]
      },
      {
       "frame": "obj/bush0",
       "x": 614.1,
       "y": 420.3,
       "k": 0.91,
-      "flip": false
+      "flip": false,
+      "shade": [
+       615.8,
+       419.7,
+       23.3,
+       5.2,
+       0.12
+      ]
      },
      {
       "frame": "obj/stump",
       "x": 703.6,
       "y": 427.4,
       "k": 1,
-      "flip": false
+      "flip": false,
+      "shade": [
+       704.6,
+       429.4,
+       13,
+       3,
+       0.12
+      ]
      },
      {
       "frame": "obj/rock1",
       "x": 507.4,
       "y": 441.3,
       "k": 1,
-      "flip": true
+      "flip": true,
+      "shade": [
+       506.4,
+       444.6,
+       16.5,
+       3.4,
+       0.12
+      ]
      },
      {
       "frame": "obj/rock0",
       "x": 642.5,
       "y": 442.9,
       "k": 1,
-      "flip": false
+      "flip": false,
+      "shade": [
+       643.5,
+       445.4,
+       12.8,
+       3.4,
+       0.12
+      ]
      },
      {
       "frame": "obj/log",
       "x": 582.3,
       "y": 450.1,
       "k": 1,
-      "flip": true
+      "flip": true,
+      "shade": [
+       582.3,
+       455.1,
+       28,
+       3.6,
+       0.12
+      ]
      }
     ]
    },
@@ -3719,98 +3818,196 @@
       "x": 178.3,
       "y": 636.2,
       "k": 1.19,
-      "flip": false
+      "flip": false,
+      "shade": [
+       183.1,
+       636.2,
+       33.3,
+       8.3,
+       0.12
+      ]
      },
      {
       "frame": "obj/tree0",
       "x": 82.1,
       "y": 651.4,
       "k": 1.06,
-      "flip": false
+      "flip": false,
+      "shade": [
+       87.4,
+       651.4,
+       37.1,
+       9.5,
+       0.12
+      ]
      },
      {
       "frame": "obj/tree2",
       "x": 279.7,
       "y": 663.4,
       "k": 1.22,
-      "flip": true
+      "flip": true,
+      "shade": [
+       273.6,
+       663.4,
+       42.7,
+       11,
+       0.12
+      ]
      },
      {
       "frame": "obj/rock2",
       "x": 41.1,
       "y": 705.8,
       "k": 1,
-      "flip": false
+      "flip": false,
+      "shade": [
+       42.1,
+       709.8,
+       20.3,
+       3.4,
+       0.12
+      ]
      },
      {
       "frame": "obj/tree1",
       "x": 237.1,
       "y": 724.5,
       "k": 1.14,
-      "flip": true
+      "flip": true,
+      "shade": [
+       231.4,
+       724.5,
+       39.9,
+       10.3,
+       0.12
+      ]
      },
      {
       "frame": "obj/spruce0",
       "x": 117.4,
       "y": 732.8,
       "k": 1.14,
-      "flip": true
+      "flip": true,
+      "shade": [
+       112.8,
+       732.8,
+       31.9,
+       8,
+       0.12
+      ]
      },
      {
       "frame": "obj/bush1",
       "x": 315.8,
       "y": 765.1,
       "k": 0.95,
-      "flip": true
+      "flip": true,
+      "shade": [
+       314,
+       764.5,
+       24.4,
+       5.4,
+       0.12
+      ]
      },
      {
       "frame": "obj/bush0",
       "x": 53.8,
       "y": 771.1,
       "k": 0.89,
-      "flip": false
+      "flip": false,
+      "shade": [
+       55.5,
+       770.5,
+       22.8,
+       5.1,
+       0.12
+      ]
      },
      {
       "frame": "obj/bush0",
       "x": 191.3,
       "y": 775,
       "k": 0.98,
-      "flip": false
+      "flip": false,
+      "shade": [
+       193.2,
+       774.4,
+       25.1,
+       5.6,
+       0.12
+      ]
      },
      {
       "frame": "obj/stump",
       "x": 265.7,
       "y": 779.1,
       "k": 1,
-      "flip": false
+      "flip": false,
+      "shade": [
+       266.7,
+       781.1,
+       13,
+       3,
+       0.12
+      ]
      },
      {
       "frame": "obj/stump",
       "x": 110.7,
       "y": 790.8,
       "k": 1,
-      "flip": false
+      "flip": false,
+      "shade": [
+       111.7,
+       792.8,
+       13,
+       3,
+       0.12
+      ]
      },
      {
       "frame": "obj/rock1",
       "x": 292.2,
       "y": 799.6,
       "k": 1,
-      "flip": true
+      "flip": true,
+      "shade": [
+       291.2,
+       802.9,
+       16.5,
+       3.4,
+       0.12
+      ]
      },
      {
       "frame": "obj/rock0",
       "x": 152.4,
       "y": 803.7,
       "k": 1,
-      "flip": false
+      "flip": false,
+      "shade": [
+       153.4,
+       806.3,
+       12.8,
+       3.4,
+       0.12
+      ]
      },
      {
       "frame": "obj/log",
       "x": 206.4,
       "y": 804.4,
       "k": 1,
-      "flip": false
+      "flip": false,
+      "shade": [
+       206.4,
+       809.4,
+       28,
+       3.6,
+       0.12
+      ]
      }
     ]
    },
@@ -3834,98 +4031,196 @@
       "x": 620.9,
       "y": 627.9,
       "k": 1.01,
-      "flip": true
+      "flip": true,
+      "shade": [
+       616.9,
+       627.9,
+       28.3,
+       7.1,
+       0.12
+      ]
      },
      {
       "frame": "obj/tree0",
       "x": 711.5,
       "y": 659.5,
       "k": 1.18,
-      "flip": false
+      "flip": false,
+      "shade": [
+       717.4,
+       659.5,
+       41.3,
+       10.6,
+       0.12
+      ]
      },
      {
       "frame": "obj/tree2",
       "x": 527.1,
       "y": 661.7,
       "k": 1.08,
-      "flip": true
+      "flip": true,
+      "shade": [
+       521.7,
+       661.7,
+       37.8,
+       9.7,
+       0.12
+      ]
      },
      {
       "frame": "obj/rock2",
       "x": 752.7,
       "y": 703.9,
       "k": 1,
-      "flip": false
+      "flip": false,
+      "shade": [
+       753.7,
+       707.9,
+       20.3,
+       3.4,
+       0.12
+      ]
      },
      {
       "frame": "obj/tree1",
       "x": 558.8,
       "y": 726.1,
       "k": 1.2,
-      "flip": false
+      "flip": false,
+      "shade": [
+       564.8,
+       726.1,
+       42,
+       10.8,
+       0.12
+      ]
      },
      {
       "frame": "obj/spruce0",
       "x": 683.7,
       "y": 730.8,
       "k": 1.11,
-      "flip": true
+      "flip": true,
+      "shade": [
+       679.3,
+       730.8,
+       31.1,
+       7.8,
+       0.12
+      ]
      },
      {
       "frame": "obj/bush1",
       "x": 499.9,
       "y": 764.6,
       "k": 1.04,
-      "flip": true
+      "flip": true,
+      "shade": [
+       497.9,
+       763.9,
+       26.7,
+       5.9,
+       0.12
+      ]
      },
      {
       "frame": "obj/bush0",
       "x": 735,
       "y": 764.7,
       "k": 0.98,
-      "flip": false
+      "flip": false,
+      "shade": [
+       736.9,
+       764.1,
+       25.1,
+       5.6,
+       0.12
+      ]
      },
      {
       "frame": "obj/bush0",
       "x": 613.7,
       "y": 782.6,
       "k": 0.99,
-      "flip": false
+      "flip": false,
+      "shade": [
+       615.6,
+       782,
+       25.4,
+       5.6,
+       0.12
+      ]
      },
      {
       "frame": "obj/stump",
       "x": 699.3,
       "y": 784.3,
       "k": 1,
-      "flip": false
+      "flip": false,
+      "shade": [
+       700.3,
+       786.3,
+       13,
+       3,
+       0.12
+      ]
      },
      {
       "frame": "obj/stump",
       "x": 545.9,
       "y": 784.8,
       "k": 1,
-      "flip": false
+      "flip": false,
+      "shade": [
+       546.9,
+       786.8,
+       13,
+       3,
+       0.12
+      ]
      },
      {
       "frame": "obj/rock1",
       "x": 498.3,
       "y": 802.4,
       "k": 1,
-      "flip": true
+      "flip": true,
+      "shade": [
+       497.3,
+       805.7,
+       16.5,
+       3.4,
+       0.12
+      ]
      },
      {
       "frame": "obj/rock0",
       "x": 637.9,
       "y": 807.8,
       "k": 1,
-      "flip": false
+      "flip": false,
+      "shade": [
+       638.9,
+       810.3,
+       12.8,
+       3.4,
+       0.12
+      ]
      },
      {
       "frame": "obj/log",
       "x": 584.9,
       "y": 812.4,
       "k": 1,
-      "flip": true
+      "flip": true,
+      "shade": [
+       584.9,
+       817.4,
+       28,
+       3.6,
+       0.12
+      ]
      }
     ]
    },
@@ -3949,98 +4244,196 @@
       "x": 177.2,
       "y": 993.5,
       "k": 1.14,
-      "flip": true
+      "flip": true,
+      "shade": [
+       172.6,
+       993.5,
+       31.9,
+       8,
+       0.12
+      ]
      },
      {
       "frame": "obj/tree0",
       "x": 72.6,
       "y": 1019,
       "k": 1.24,
-      "flip": true
+      "flip": true,
+      "shade": [
+       66.4,
+       1019,
+       43.4,
+       11.2,
+       0.12
+      ]
      },
      {
       "frame": "obj/tree2",
       "x": 267.2,
       "y": 1021.5,
       "k": 1.18,
-      "flip": false
+      "flip": false,
+      "shade": [
+       273.1,
+       1021.5,
+       41.3,
+       10.6,
+       0.12
+      ]
      },
      {
       "frame": "obj/rock2",
       "x": 56.5,
       "y": 1068.7,
       "k": 1,
-      "flip": false
+      "flip": false,
+      "shade": [
+       57.5,
+       1072.8,
+       20.3,
+       3.4,
+       0.12
+      ]
      },
      {
       "frame": "obj/tree1",
       "x": 242.4,
       "y": 1079.8,
       "k": 1.12,
-      "flip": false
+      "flip": false,
+      "shade": [
+       248,
+       1079.8,
+       39.2,
+       10.1,
+       0.12
+      ]
      },
      {
       "frame": "obj/spruce0",
       "x": 126.7,
       "y": 1085.3,
       "k": 1.03,
-      "flip": false
+      "flip": false,
+      "shade": [
+       130.8,
+       1085.3,
+       28.8,
+       7.2,
+       0.12
+      ]
      },
      {
       "frame": "obj/bush1",
       "x": 301.7,
       "y": 1119.4,
       "k": 0.88,
-      "flip": true
+      "flip": true,
+      "shade": [
+       300,
+       1118.8,
+       22.6,
+       5,
+       0.12
+      ]
      },
      {
       "frame": "obj/bush0",
       "x": 68.9,
       "y": 1129.1,
       "k": 1.01,
-      "flip": false
+      "flip": false,
+      "shade": [
+       70.8,
+       1128.4,
+       25.9,
+       5.8,
+       0.12
+      ]
      },
      {
       "frame": "obj/stump",
       "x": 252.1,
       "y": 1139,
       "k": 1,
-      "flip": false
+      "flip": false,
+      "shade": [
+       253.1,
+       1141,
+       13,
+       3,
+       0.12
+      ]
      },
      {
       "frame": "obj/bush0",
       "x": 186,
       "y": 1141.7,
       "k": 0.92,
-      "flip": false
+      "flip": false,
+      "shade": [
+       187.7,
+       1141.1,
+       23.6,
+       5.2,
+       0.12
+      ]
      },
      {
       "frame": "obj/stump",
       "x": 104.8,
       "y": 1146.3,
       "k": 1,
-      "flip": false
+      "flip": false,
+      "shade": [
+       105.8,
+       1148.3,
+       13,
+       3,
+       0.12
+      ]
      },
      {
       "frame": "obj/rock1",
       "x": 296.7,
       "y": 1157.6,
       "k": 1,
-      "flip": true
+      "flip": true,
+      "shade": [
+       295.7,
+       1160.9,
+       16.5,
+       3.4,
+       0.12
+      ]
      },
      {
       "frame": "obj/rock0",
       "x": 162.4,
       "y": 1168.1,
       "k": 1,
-      "flip": false
+      "flip": false,
+      "shade": [
+       163.4,
+       1170.6,
+       12.8,
+       3.4,
+       0.12
+      ]
      },
      {
       "frame": "obj/log",
       "x": 215.1,
       "y": 1171.2,
       "k": 1,
-      "flip": false
+      "flip": false,
+      "shade": [
+       215.1,
+       1176.2,
+       28,
+       3.6,
+       0.12
+      ]
      }
     ]
    },
@@ -4064,98 +4457,196 @@
       "x": 633.1,
       "y": 983.3,
       "k": 1.04,
-      "flip": false
+      "flip": false,
+      "shade": [
+       637.3,
+       983.3,
+       29.1,
+       7.3,
+       0.12
+      ]
      },
      {
       "frame": "obj/tree0",
       "x": 719.7,
       "y": 1011.1,
       "k": 1.16,
-      "flip": true
+      "flip": true,
+      "shade": [
+       713.9,
+       1011.1,
+       40.6,
+       10.4,
+       0.12
+      ]
      },
      {
       "frame": "obj/tree2",
       "x": 536.1,
       "y": 1016.9,
       "k": 1.16,
-      "flip": false
+      "flip": false,
+      "shade": [
+       541.9,
+       1016.9,
+       40.6,
+       10.4,
+       0.12
+      ]
      },
      {
       "frame": "obj/rock2",
       "x": 758.2,
       "y": 1065.5,
       "k": 1,
-      "flip": false
+      "flip": false,
+      "shade": [
+       759.2,
+       1069.5,
+       20.3,
+       3.4,
+       0.12
+      ]
      },
      {
       "frame": "obj/tree1",
       "x": 556.6,
       "y": 1082.3,
       "k": 1.17,
-      "flip": false
+      "flip": false,
+      "shade": [
+       562.5,
+       1082.3,
+       40.9,
+       10.5,
+       0.12
+      ]
      },
      {
       "frame": "obj/spruce0",
       "x": 668.5,
       "y": 1093.2,
       "k": 1.09,
-      "flip": true
+      "flip": true,
+      "shade": [
+       664.1,
+       1093.2,
+       30.5,
+       7.6,
+       0.12
+      ]
      },
      {
       "frame": "obj/bush1",
       "x": 493.1,
       "y": 1119.5,
       "k": 0.9,
-      "flip": true
+      "flip": true,
+      "shade": [
+       491.4,
+       1118.9,
+       23.1,
+       5.1,
+       0.12
+      ]
      },
      {
       "frame": "obj/bush0",
       "x": 732.2,
       "y": 1126.1,
       "k": 1.01,
-      "flip": false
+      "flip": false,
+      "shade": [
+       734.1,
+       1125.4,
+       25.9,
+       5.8,
+       0.12
+      ]
      },
      {
       "frame": "obj/bush0",
       "x": 612,
       "y": 1135.8,
       "k": 0.96,
-      "flip": false
+      "flip": false,
+      "shade": [
+       613.8,
+       1135.2,
+       24.6,
+       5.5,
+       0.12
+      ]
      },
      {
       "frame": "obj/stump",
       "x": 541.8,
       "y": 1140.3,
       "k": 1,
-      "flip": false
+      "flip": false,
+      "shade": [
+       542.8,
+       1142.3,
+       13,
+       3,
+       0.12
+      ]
      },
      {
       "frame": "obj/stump",
       "x": 706.9,
       "y": 1146.8,
       "k": 1,
-      "flip": false
+      "flip": false,
+      "shade": [
+       707.9,
+       1148.8,
+       13,
+       3,
+       0.12
+      ]
      },
      {
       "frame": "obj/rock1",
       "x": 506.6,
       "y": 1160.2,
       "k": 1,
-      "flip": true
+      "flip": true,
+      "shade": [
+       505.6,
+       1163.5,
+       16.5,
+       3.4,
+       0.12
+      ]
      },
      {
       "frame": "obj/rock0",
       "x": 650.2,
       "y": 1166.1,
       "k": 1,
-      "flip": false
+      "flip": false,
+      "shade": [
+       651.2,
+       1168.6,
+       12.8,
+       3.4,
+       0.12
+      ]
      },
      {
       "frame": "obj/log",
       "x": 592.5,
       "y": 1167.3,
       "k": 1,
-      "flip": true
+      "flip": true,
+      "shade": [
+       592.5,
+       1172.3,
+       28,
+       3.6,
+       0.12
+      ]
      }
     ]
    },
@@ -4179,98 +4670,196 @@
       "x": 176.6,
       "y": 1350.8,
       "k": 1.17,
-      "flip": false
+      "flip": false,
+      "shade": [
+       181.3,
+       1350.8,
+       32.8,
+       8.2,
+       0.12
+      ]
      },
      {
       "frame": "obj/tree0",
       "x": 86.5,
       "y": 1371.7,
       "k": 1.07,
-      "flip": true
+      "flip": true,
+      "shade": [
+       81.2,
+       1371.7,
+       37.5,
+       9.6,
+       0.12
+      ]
      },
      {
       "frame": "obj/tree2",
       "x": 275.7,
       "y": 1381.1,
       "k": 1.05,
-      "flip": false
+      "flip": false,
+      "shade": [
+       280.9,
+       1381.1,
+       36.8,
+       9.5,
+       0.12
+      ]
      },
      {
       "frame": "obj/rock2",
       "x": 43.6,
       "y": 1428,
       "k": 1,
-      "flip": false
+      "flip": false,
+      "shade": [
+       44.6,
+       1432,
+       20.3,
+       3.4,
+       0.12
+      ]
      },
      {
       "frame": "obj/tree1",
       "x": 228.5,
       "y": 1441.3,
       "k": 1.19,
-      "flip": true
+      "flip": true,
+      "shade": [
+       222.6,
+       1441.3,
+       41.6,
+       10.7,
+       0.12
+      ]
      },
      {
       "frame": "obj/spruce0",
       "x": 131.7,
       "y": 1448.5,
       "k": 1.03,
-      "flip": true
+      "flip": true,
+      "shade": [
+       127.6,
+       1448.5,
+       28.8,
+       7.2,
+       0.12
+      ]
      },
      {
       "frame": "obj/bush1",
       "x": 314.4,
       "y": 1480.7,
       "k": 0.98,
-      "flip": true
+      "flip": true,
+      "shade": [
+       312.5,
+       1480.1,
+       25.1,
+       5.6,
+       0.12
+      ]
      },
      {
       "frame": "obj/bush0",
       "x": 64.4,
       "y": 1485.8,
       "k": 0.97,
-      "flip": false
+      "flip": false,
+      "shade": [
+       66.2,
+       1485.2,
+       24.9,
+       5.5,
+       0.12
+      ]
      },
      {
       "frame": "obj/bush0",
       "x": 191.2,
       "y": 1500.8,
       "k": 0.97,
-      "flip": false
+      "flip": false,
+      "shade": [
+       193,
+       1500.2,
+       24.9,
+       5.5,
+       0.12
+      ]
      },
      {
       "frame": "obj/stump",
       "x": 262.5,
       "y": 1502.1,
       "k": 1,
-      "flip": false
+      "flip": false,
+      "shade": [
+       263.5,
+       1504.1,
+       13,
+       3,
+       0.12
+      ]
      },
      {
       "frame": "obj/stump",
       "x": 99.9,
       "y": 1507.3,
       "k": 1,
-      "flip": false
+      "flip": false,
+      "shade": [
+       100.9,
+       1509.3,
+       13,
+       3,
+       0.12
+      ]
      },
      {
       "frame": "obj/rock1",
       "x": 304.5,
       "y": 1523.6,
       "k": 1,
-      "flip": true
+      "flip": true,
+      "shade": [
+       303.5,
+       1526.9,
+       16.5,
+       3.4,
+       0.12
+      ]
      },
      {
       "frame": "obj/log",
       "x": 206.8,
       "y": 1525.2,
       "k": 1,
-      "flip": false
+      "flip": false,
+      "shade": [
+       206.8,
+       1530.2,
+       28,
+       3.6,
+       0.12
+      ]
      },
      {
       "frame": "obj/rock0",
       "x": 161.3,
       "y": 1527.3,
       "k": 1,
-      "flip": false
+      "flip": false,
+      "shade": [
+       162.3,
+       1529.8,
+       12.8,
+       3.4,
+       0.12
+      ]
      }
     ]
    },
@@ -4294,98 +4883,196 @@
       "x": 634.8,
       "y": 1349.2,
       "k": 1.09,
-      "flip": true
+      "flip": true,
+      "shade": [
+       630.4,
+       1349.2,
+       30.5,
+       7.6,
+       0.12
+      ]
      },
      {
       "frame": "obj/tree0",
       "x": 713.8,
       "y": 1370.5,
       "k": 1.13,
-      "flip": true
+      "flip": true,
+      "shade": [
+       708.1,
+       1370.5,
+       39.5,
+       10.2,
+       0.12
+      ]
      },
      {
       "frame": "obj/tree2",
       "x": 536.3,
       "y": 1385.6,
       "k": 1.19,
-      "flip": true
+      "flip": true,
+      "shade": [
+       530.3,
+       1385.6,
+       41.6,
+       10.7,
+       0.12
+      ]
      },
      {
       "frame": "obj/rock2",
       "x": 753.3,
       "y": 1429.8,
       "k": 1,
-      "flip": false
+      "flip": false,
+      "shade": [
+       754.3,
+       1433.8,
+       20.3,
+       3.4,
+       0.12
+      ]
      },
      {
       "frame": "obj/tree1",
       "x": 570,
       "y": 1443.9,
       "k": 1.09,
-      "flip": true
+      "flip": true,
+      "shade": [
+       564.5,
+       1443.9,
+       38.2,
+       9.8,
+       0.12
+      ]
      },
      {
       "frame": "obj/spruce0",
       "x": 669.2,
       "y": 1459.9,
       "k": 1.19,
-      "flip": false
+      "flip": false,
+      "shade": [
+       674,
+       1459.9,
+       33.3,
+       8.3,
+       0.12
+      ]
      },
      {
       "frame": "obj/bush1",
       "x": 483.5,
       "y": 1480.6,
       "k": 0.94,
-      "flip": true
+      "flip": true,
+      "shade": [
+       481.7,
+       1480,
+       24.1,
+       5.4,
+       0.12
+      ]
      },
      {
       "frame": "obj/bush0",
       "x": 735.6,
       "y": 1490.1,
       "k": 0.86,
-      "flip": false
+      "flip": false,
+      "shade": [
+       737.2,
+       1489.5,
+       22.1,
+       4.9,
+       0.12
+      ]
      },
      {
       "frame": "obj/bush0",
       "x": 601.4,
       "y": 1503.3,
       "k": 1.03,
-      "flip": false
+      "flip": false,
+      "shade": [
+       603.4,
+       1502.6,
+       26.4,
+       5.9,
+       0.12
+      ]
      },
      {
       "frame": "obj/stump",
       "x": 543.7,
       "y": 1504.1,
       "k": 1,
-      "flip": false
+      "flip": false,
+      "shade": [
+       544.7,
+       1506.1,
+       13,
+       3,
+       0.12
+      ]
      },
      {
       "frame": "obj/stump",
       "x": 706.7,
       "y": 1507.1,
       "k": 1,
-      "flip": false
+      "flip": false,
+      "shade": [
+       707.7,
+       1509.1,
+       13,
+       3,
+       0.12
+      ]
      },
      {
       "frame": "obj/rock0",
       "x": 654.5,
       "y": 1520.5,
       "k": 1,
-      "flip": false
+      "flip": false,
+      "shade": [
+       655.5,
+       1523,
+       12.8,
+       3.4,
+       0.12
+      ]
      },
      {
       "frame": "obj/rock1",
       "x": 505.7,
       "y": 1520.9,
       "k": 1,
-      "flip": true
+      "flip": true,
+      "shade": [
+       504.7,
+       1524.2,
+       16.5,
+       3.4,
+       0.12
+      ]
      },
      {
       "frame": "obj/log",
       "x": 590.7,
       "y": 1528.8,
       "k": 1,
-      "flip": true
+      "flip": true,
+      "shade": [
+       590.7,
+       1533.8,
+       28,
+       3.6,
+       0.12
+      ]
      }
     ]
    }
@@ -4716,9 +5403,18 @@
      "file": "poljana-0.json",
      "image": "poljana-0.webp",
      "w": 704,
-     "h": 2044,
-     "kb": 276,
-     "memMB": 5.49
+     "h": 2008,
+     "kb": 247,
+     "memMB": 5.39
+    },
+    {
+     "group": "poljana",
+     "file": "poljana-1.json",
+     "image": "poljana-1.webp",
+     "w": 704,
+     "h": 80,
+     "kb": 25,
+     "memMB": 0.21
     },
     {
      "group": "shops",
@@ -4766,8 +5462,8 @@
      "memMB": 0.34
     }
    ],
-   "sheetsKB": 1143,
-   "sheetsMemMB": 19.3,
+   "sheetsKB": 1139,
+   "sheetsMemMB": 19.4,
    "groundTiles": 88,
    "groundKB": 1057,
    "groundTileKB": 12,
@@ -4811,9 +5507,9 @@
      "file": "poljana-1.json",
      "image": "poljana-1.webp",
      "w": 1020,
-     "h": 1304,
-     "kb": 223,
-     "memMB": 5.07
+     "h": 1368,
+     "kb": 211,
+     "memMB": 5.32
     },
     {
      "group": "shops",
@@ -4861,8 +5557,8 @@
      "memMB": 0.67
     }
    ],
-   "sheetsKB": 2069,
-   "sheetsMemMB": 42.7,
+   "sheetsKB": 2057,
+   "sheetsMemMB": 43,
    "groundTiles": 88,
    "groundKB": 1690,
    "groundTileKB": 19,
