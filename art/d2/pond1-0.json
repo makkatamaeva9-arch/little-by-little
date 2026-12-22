@@ -408,10 +408,82 @@
     "y": 2.04
    }
   },
-  "frog/shadow": {
+  "pond/fish-0": {
+   "frame": {
+    "x": 230,
+    "y": 1122,
+    "w": 42,
+    "h": 16
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 42,
+    "h": 16
+   },
+   "sourceSize": {
+    "w": 42,
+    "h": 16
+   },
+   "anchor": {
+    "x": 0.47619,
+    "y": 0.5
+   }
+  },
+  "pond/fish-1": {
+   "frame": {
+    "x": 274,
+    "y": 1122,
+    "w": 36,
+    "h": 16
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 36,
+    "h": 16
+   },
+   "sourceSize": {
+    "w": 36,
+    "h": 16
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.5
+   }
+  },
+  "pond/ripple": {
    "frame": {
     "x": 496,
     "y": 1076,
+    "w": 54,
+    "h": 28
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 54,
+    "h": 28
+   },
+   "sourceSize": {
+    "w": 54,
+    "h": 28
+   },
+   "anchor": {
+    "x": 0.48148,
+    "y": 0.5
+   }
+  },
+  "frog/shadow": {
+   "frame": {
+    "x": 0,
+    "y": 1122,
     "w": 100,
     "h": 20
    },
@@ -578,8 +650,8 @@
   },
   "frog/0/blink": {
    "frame": {
-    "x": 0,
-    "y": 1122,
+    "x": 552,
+    "y": 1076,
     "w": 62,
     "h": 16
    },
@@ -818,7 +890,7 @@
   },
   "frog/1/blink": {
    "frame": {
-    "x": 64,
+    "x": 102,
     "y": 1122,
     "w": 62,
     "h": 16
@@ -986,7 +1058,7 @@
   },
   "frog/2/blink": {
    "frame": {
-    "x": 128,
+    "x": 166,
     "y": 1122,
     "w": 62,
     "h": 16
@@ -1063,7 +1135,7 @@
   "format": "RGBA8888",
   "size": {
    "w": 640,
-   "h": 1140
+   "h": 1144
   },
   "scale": "2"
  }

@@ -408,9 +408,81 @@
     "y": 2.04
    }
   },
-  "frog/shadow": {
+  "pond/fish-0": {
+   "frame": {
+    "x": 482,
+    "y": 1688,
+    "w": 63,
+    "h": 27
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 63,
+    "h": 27
+   },
+   "sourceSize": {
+    "w": 63,
+    "h": 27
+   },
+   "anchor": {
+    "x": 0.47619,
+    "y": 0.55556
+   }
+  },
+  "pond/fish-1": {
+   "frame": {
+    "x": 832,
+    "y": 1688,
+    "w": 57,
+    "h": 24
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 57,
+    "h": 24
+   },
+   "sourceSize": {
+    "w": 57,
+    "h": 24
+   },
+   "anchor": {
+    "x": 0.47368,
+    "y": 0.5
+   }
+  },
+  "pond/ripple": {
    "frame": {
     "x": 244,
+    "y": 1688,
+    "w": 81,
+    "h": 39
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 81,
+    "h": 39
+   },
+   "sourceSize": {
+    "w": 81,
+    "h": 39
+   },
+   "anchor": {
+    "x": 0.48148,
+    "y": 0.46154
+   }
+  },
+  "frog/shadow": {
+   "frame": {
+    "x": 327,
     "y": 1688,
     "w": 153,
     "h": 30
@@ -578,7 +650,7 @@
   },
   "frog/0/blink": {
    "frame": {
-    "x": 399,
+    "x": 547,
     "y": 1688,
     "w": 93,
     "h": 24
@@ -818,7 +890,7 @@
   },
   "frog/1/blink": {
    "frame": {
-    "x": 494,
+    "x": 642,
     "y": 1688,
     "w": 93,
     "h": 24
@@ -986,7 +1058,7 @@
   },
   "frog/2/blink": {
    "frame": {
-    "x": 589,
+    "x": 737,
     "y": 1688,
     "w": 93,
     "h": 24
