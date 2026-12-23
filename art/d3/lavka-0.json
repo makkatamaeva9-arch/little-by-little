@@ -1,0 +1,662 @@
+{
+ "frames": {
+  "lavka/pots": {
+   "frame": {
+    "x": 584,
+    "y": 821,
+    "w": 180,
+    "h": 168
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 180,
+    "h": 168
+   },
+   "sourceSize": {
+    "w": 180,
+    "h": 168
+   },
+   "anchor": {
+    "x": 0.48333,
+    "y": 0.875
+   }
+  },
+  "lavka/signpost": {
+   "frame": {
+    "x": 712,
+    "y": 451,
+    "w": 144,
+    "h": 171
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 144,
+    "h": 171
+   },
+   "sourceSize": {
+    "w": 144,
+    "h": 171
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.89474
+   }
+  },
+  "lavka/flowerbed": {
+   "frame": {
+    "x": 635,
+    "y": 1173,
+    "w": 177,
+    "h": 96
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 177,
+    "h": 96
+   },
+   "sourceSize": {
+    "w": 177,
+    "h": 96
+   },
+   "anchor": {
+    "x": 0.49153,
+    "y": 0.75
+   }
+  },
+  "lavka/mailbox": {
+   "frame": {
+    "x": 695,
+    "y": 251,
+    "w": 126,
+    "h": 198
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 198
+   },
+   "sourceSize": {
+    "w": 126,
+    "h": 198
+   },
+   "anchor": {
+    "x": 0.45238,
+    "y": 0.92424
+   }
+  },
+  "lavka/birdhouse": {
+   "frame": {
+    "x": 125,
+    "y": 0,
+    "w": 138,
+    "h": 243
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 138,
+    "h": 243
+   },
+   "sourceSize": {
+    "w": 138,
+    "h": 243
+   },
+   "anchor": {
+    "x": 0.43478,
+    "y": 0.93827
+   }
+  },
+  "lavka/stumplight": {
+   "frame": {
+    "x": 766,
+    "y": 821,
+    "w": 144,
+    "h": 168
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 144,
+    "h": 168
+   },
+   "sourceSize": {
+    "w": 144,
+    "h": 168
+   },
+   "anchor": {
+    "x": 0.4375,
+    "y": 0.875
+   }
+  },
+  "lavka/fence": {
+   "frame": {
+    "x": 751,
+    "y": 997,
+    "w": 171,
+    "h": 138
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 171,
+    "h": 138
+   },
+   "sourceSize": {
+    "w": 171,
+    "h": 138
+   },
+   "anchor": {
+    "x": 0.49123,
+    "y": 0.86957
+   }
+  },
+  "lavka/lamp": {
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 123,
+    "h": 249
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 123,
+    "h": 249
+   },
+   "sourceSize": {
+    "w": 123,
+    "h": 249
+   },
+   "anchor": {
+    "x": 0.43902,
+    "y": 0.91566
+   }
+  },
+  "lavka/bench": {
+   "frame": {
+    "x": 453,
+    "y": 1173,
+    "w": 180,
+    "h": 123
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 180,
+    "h": 123
+   },
+   "sourceSize": {
+    "w": 180,
+    "h": 123
+   },
+   "anchor": {
+    "x": 0.48333,
+    "y": 0.80488
+   }
+  },
+  "lavka/barrel": {
+   "frame": {
+    "x": 584,
+    "y": 997,
+    "w": 165,
+    "h": 141
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 165,
+    "h": 141
+   },
+   "sourceSize": {
+    "w": 165,
+    "h": 141
+   },
+   "anchor": {
+    "x": 0.50909,
+    "y": 0.85106
+   }
+  },
+  "lavka/arch": {
+   "frame": {
+    "x": 265,
+    "y": 0,
+    "w": 180,
+    "h": 222
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 180,
+    "h": 222
+   },
+   "sourceSize": {
+    "w": 180,
+    "h": 222
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.90541
+   }
+  },
+  "lavka/table": {
+   "frame": {
+    "x": 274,
+    "y": 1173,
+    "w": 177,
+    "h": 132
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 177,
+    "h": 132
+   },
+   "sourceSize": {
+    "w": 177,
+    "h": 132
+   },
+   "anchor": {
+    "x": 0.49153,
+    "y": 0.86364
+   }
+  },
+  "lavka/pave-planks-0": {
+   "frame": {
+    "x": 0,
+    "y": 251,
+    "w": 177,
+    "h": 198
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 177,
+    "h": 198
+   },
+   "sourceSize": {
+    "w": 177,
+    "h": 198
+   },
+   "anchor": {
+    "x": 0.50847,
+    "y": 0.04545
+   }
+  },
+  "lavka/pave-planks-1": {
+   "frame": {
+    "x": 179,
+    "y": 251,
+    "w": 177,
+    "h": 198
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 177,
+    "h": 198
+   },
+   "sourceSize": {
+    "w": 177,
+    "h": 198
+   },
+   "anchor": {
+    "x": 0.50847,
+    "y": 0.04545
+   }
+  },
+  "lavka/pave-gravel-0": {
+   "frame": {
+    "x": 447,
+    "y": 0,
+    "w": 198,
+    "h": 204
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 198,
+    "h": 204
+   },
+   "sourceSize": {
+    "w": 198,
+    "h": 204
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.05882
+   }
+  },
+  "lavka/pave-gravel-1": {
+   "frame": {
+    "x": 647,
+    "y": 0,
+    "w": 198,
+    "h": 204
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 198,
+    "h": 204
+   },
+   "sourceSize": {
+    "w": 198,
+    "h": 204
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.05882
+   }
+  },
+  "lavka/pave-stone-0": {
+   "frame": {
+    "x": 528,
+    "y": 251,
+    "w": 165,
+    "h": 198
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 165,
+    "h": 198
+   },
+   "sourceSize": {
+    "w": 165,
+    "h": 198
+   },
+   "anchor": {
+    "x": 0.49091,
+    "y": 0.04545
+   }
+  },
+  "lavka/pave-stone-1": {
+   "frame": {
+    "x": 358,
+    "y": 251,
+    "w": 168,
+    "h": 198
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 168,
+    "h": 198
+   },
+   "sourceSize": {
+    "w": 168,
+    "h": 198
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.04545
+   }
+  },
+  "lavka/mark-free": {
+   "frame": {
+    "x": 823,
+    "y": 251,
+    "w": 135,
+    "h": 138
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 135,
+    "h": 138
+   },
+   "sourceSize": {
+    "w": 135,
+    "h": 138
+   },
+   "anchor": {
+    "x": 0.48889,
+    "y": 0.47826
+   }
+  },
+  "lavka/mark-busy": {
+   "frame": {
+    "x": 0,
+    "y": 1173,
+    "w": 135,
+    "h": 138
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 135,
+    "h": 138
+   },
+   "sourceSize": {
+    "w": 135,
+    "h": 138
+   },
+   "anchor": {
+    "x": 0.48889,
+    "y": 0.47826
+   }
+  },
+  "lavka/mark-path": {
+   "frame": {
+    "x": 137,
+    "y": 1173,
+    "w": 135,
+    "h": 138
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 135,
+    "h": 138
+   },
+   "sourceSize": {
+    "w": 135,
+    "h": 138
+   },
+   "anchor": {
+    "x": 0.48889,
+    "y": 0.47826
+   }
+  },
+  "lavka/paint-bakery-1": {
+   "frame": {
+    "x": 0,
+    "y": 451,
+    "w": 354,
+    "h": 183
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 354,
+    "h": 183
+   },
+   "sourceSize": {
+    "w": 354,
+    "h": 183
+   },
+   "anchor": {
+    "x": 0.98305,
+    "y": 3.29508
+   }
+  },
+  "lavka/paint-bakery-2": {
+   "frame": {
+    "x": 356,
+    "y": 451,
+    "w": 354,
+    "h": 183
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 354,
+    "h": 183
+   },
+   "sourceSize": {
+    "w": 354,
+    "h": 183
+   },
+   "anchor": {
+    "x": 0.98305,
+    "y": 3.29508
+   }
+  },
+  "lavka/paint-bakery-3": {
+   "frame": {
+    "x": 0,
+    "y": 636,
+    "w": 354,
+    "h": 183
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 354,
+    "h": 183
+   },
+   "sourceSize": {
+    "w": 354,
+    "h": 183
+   },
+   "anchor": {
+    "x": 0.98305,
+    "y": 3.29508
+   }
+  },
+  "lavka/paint-joinery-1": {
+   "frame": {
+    "x": 356,
+    "y": 636,
+    "w": 582,
+    "h": 174
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 582,
+    "h": 174
+   },
+   "sourceSize": {
+    "w": 582,
+    "h": 174
+   },
+   "anchor": {
+    "x": 0.85052,
+    "y": 3.5
+   }
+  },
+  "lavka/paint-joinery-2": {
+   "frame": {
+    "x": 0,
+    "y": 821,
+    "w": 582,
+    "h": 174
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 582,
+    "h": 174
+   },
+   "sourceSize": {
+    "w": 582,
+    "h": 174
+   },
+   "anchor": {
+    "x": 0.85052,
+    "y": 3.5
+   }
+  },
+  "lavka/paint-joinery-3": {
+   "frame": {
+    "x": 0,
+    "y": 997,
+    "w": 582,
+    "h": 174
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 582,
+    "h": 174
+   },
+   "sourceSize": {
+    "w": 582,
+    "h": 174
+   },
+   "anchor": {
+    "x": 0.85052,
+    "y": 3.5
+   }
+  }
+ },
+ "meta": {
+  "app": "little-by-little tools/bake.cjs",
+  "image": "lavka-0.webp",
+  "format": "RGBA8888",
+  "size": {
+   "w": 960,
+   "h": 1316
+  },
+  "scale": "3"
+ }
+}

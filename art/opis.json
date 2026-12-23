@@ -167,6 +167,21 @@
     "2": 4.4,
     "3": 9.7
    }
+  },
+  "lavka": {
+   "title": "Этап 2 «Хутор»: лавка — двенадцать украшений, мощение тропинки, метки мест, цвета навеса пекарни и крыши столярки",
+   "sheets": {
+    "2": [
+     "lavka-0.json"
+    ],
+    "3": [
+     "lavka-0.json"
+    ]
+   },
+   "memMB": {
+    "2": 2.1,
+    "3": 4.8
+   }
   }
  },
  "objects": {
@@ -6534,6 +6549,107 @@
     ]
    }
   },
+  "shop": {
+   "items": {
+    "pots": {
+     "frame": "lavka/pots",
+     "w": 60,
+     "h": 48
+    },
+    "signpost": {
+     "frame": "lavka/signpost",
+     "w": 48,
+     "h": 50
+    },
+    "flowerbed": {
+     "frame": "lavka/flowerbed",
+     "w": 58,
+     "h": 24
+    },
+    "mailbox": {
+     "frame": "lavka/mailbox",
+     "w": 41,
+     "h": 61
+    },
+    "birdhouse": {
+     "frame": "lavka/birdhouse",
+     "w": 46,
+     "h": 75
+    },
+    "stumplight": {
+     "frame": "lavka/stumplight",
+     "w": 48,
+     "h": 49
+    },
+    "fence": {
+     "frame": "lavka/fence",
+     "w": 57,
+     "h": 40
+    },
+    "lamp": {
+     "frame": "lavka/lamp",
+     "w": 41,
+     "h": 76
+    },
+    "bench": {
+     "frame": "lavka/bench",
+     "w": 60,
+     "h": 32
+    },
+    "barrel": {
+     "frame": "lavka/barrel",
+     "w": 55,
+     "h": 40
+    },
+    "arch": {
+     "frame": "lavka/arch",
+     "w": 59,
+     "h": 67
+    },
+    "table": {
+     "frame": "lavka/table",
+     "w": 59,
+     "h": 38
+    }
+   },
+   "paving": {
+    "planks": [
+     "lavka/pave-planks-0",
+     "lavka/pave-planks-1"
+    ],
+    "gravel": [
+     "lavka/pave-gravel-0",
+     "lavka/pave-gravel-1"
+    ],
+    "stone": [
+     "lavka/pave-stone-0",
+     "lavka/pave-stone-1"
+    ]
+   },
+   "marks": {
+    "free": "lavka/mark-free",
+    "busy": "lavka/mark-busy",
+    "path": "lavka/mark-path"
+   },
+   "paints": {
+    "bakery": {
+     "layer": "2/awning",
+     "frames": [
+      "lavka/paint-bakery-1",
+      "lavka/paint-bakery-2",
+      "lavka/paint-bakery-3"
+     ]
+    },
+    "joinery": {
+     "layer": "2/roof",
+     "frames": [
+      "lavka/paint-joinery-1",
+      "lavka/paint-joinery-2",
+      "lavka/paint-joinery-3"
+     ]
+    }
+   }
+  },
   "trader": {
    "title": "Торговец-бурундук, кукла из частей, три масти",
    "origin": [
@@ -8778,6 +8894,431 @@
    },
    "note": "Лес над поляной лежит в земле: верхние rows строк плиток запечены отдельно для каждого числа расчищенных делянок k = 1…6 (лужайка, тропка, лес без крон на них); при k = 0 — обычные плитки. sign — где стоит табличка заросшей делянки, от её левого верхнего угла."
   },
+  "shop": {
+   "plot": {
+    "bakery": {
+     "door": [
+      [
+       322,
+       190
+      ],
+      [
+       -10,
+       190
+      ]
+     ],
+     "yard": [
+      [
+       216,
+       292
+      ],
+      [
+       278,
+       292
+      ]
+     ],
+     "first": [
+      [
+       200,
+       254
+      ],
+      [
+       262,
+       254
+      ]
+     ]
+    },
+    "joinery": {
+     "door": [
+      [
+       328,
+       190
+      ],
+      [
+       -10,
+       190
+      ]
+     ],
+     "yard": [
+      [
+       256,
+       292
+      ],
+      [
+       312,
+       292
+      ]
+     ],
+     "first": [
+      [
+       256,
+       254
+      ],
+      [
+       312,
+       254
+      ]
+     ]
+    },
+    "pond": {
+     "door": [
+      [
+       322,
+       100
+      ],
+      [
+       -2,
+       190
+      ]
+     ],
+     "yard": [
+      [
+       284,
+       188
+      ],
+      [
+       48,
+       172
+      ]
+     ]
+    },
+    "apiary": {
+     "door": [
+      [
+       322,
+       190
+      ],
+      [
+       -2,
+       190
+      ]
+     ],
+     "yard": [
+      [
+       206,
+       292
+      ],
+      [
+       266,
+       292
+      ]
+     ],
+     "first": [
+      [
+       240,
+       254
+      ],
+      [
+       298,
+       254
+      ]
+     ]
+    },
+    "garden": {
+     "door": [
+      [
+       322,
+       190
+      ],
+      [
+       -2,
+       170
+      ]
+     ],
+     "yard": [
+      [
+       222,
+       292
+      ],
+      [
+       282,
+       292
+      ]
+     ],
+     "first": [
+      [
+       222,
+       254
+      ],
+      [
+       282,
+       254
+      ]
+     ]
+    },
+    "pottery": {
+     "door": [
+      [
+       322,
+       190
+      ],
+      [
+       -2,
+       190
+      ]
+     ],
+     "yard": [
+      [
+       258,
+       292
+      ],
+      [
+       310,
+       292
+      ]
+     ],
+     "first": [
+      [
+       258,
+       254
+      ],
+      [
+       310,
+       254
+      ]
+     ]
+    },
+    "sewing": {
+     "door": [
+      [
+       322,
+       190
+      ],
+      [
+       -2,
+       190
+      ]
+     ],
+     "yard": [
+      [
+       220,
+       292
+      ],
+      [
+       280,
+       292
+      ]
+     ],
+     "first": [
+      [
+       212,
+       254
+      ],
+      [
+       272,
+       254
+      ]
+     ]
+    }
+   },
+   "yard": [
+    [
+     322,
+     128
+    ],
+    [
+     -2,
+     128
+    ]
+   ],
+   "green": [
+    [
+     560,
+     2388
+    ],
+    [
+     620,
+     2370
+    ],
+    [
+     684,
+     2412
+    ]
+   ],
+   "trail": [
+    [
+     486,
+     526
+    ],
+    [
+     342,
+     878
+    ],
+    [
+     458,
+     878
+    ],
+    [
+     342,
+     1238
+    ],
+    [
+     458,
+     1238
+    ],
+    [
+     342,
+     1602
+    ],
+    [
+     458,
+     1602
+    ],
+    [
+     342,
+     1860
+    ],
+    [
+     458,
+     1860
+    ],
+    [
+     342,
+     2072
+    ],
+    [
+     458,
+     2072
+    ]
+   ],
+   "glades": {
+    "g1": [
+     [
+      69.7,
+      -80
+     ],
+     [
+      196.3,
+      -80
+     ]
+    ],
+    "g2": [
+     [
+      336.7,
+      -80
+     ],
+     [
+      463.3,
+      -80
+     ]
+    ],
+    "g3": [
+     [
+      603.7,
+      -80
+     ],
+     [
+      730.3,
+      -80
+     ]
+    ],
+    "g4": [
+     [
+      69.7,
+      80
+     ],
+     [
+      196.3,
+      46
+     ]
+    ],
+    "g5": [
+     [
+      336.7,
+      80
+     ],
+     [
+      463.3,
+      80
+     ]
+    ],
+    "g6": [
+     [
+      603.7,
+      46
+     ],
+     [
+      730.3,
+      80
+     ]
+    ]
+   },
+   "step": 60,
+   "segs": [
+    {
+     "id": "s1",
+     "y0": 136,
+     "x": [
+      398.9,
+      398,
+      397.7,
+      397.9,
+      398.5
+     ]
+    },
+    {
+     "id": "s2",
+     "y0": 572,
+     "x": [
+      398.4,
+      399.4,
+      400.7,
+      401.6,
+      401.6
+     ]
+    },
+    {
+     "id": "s3",
+     "y0": 872,
+     "x": [
+      399.9,
+      398.9,
+      399.2,
+      400.2,
+      401.1,
+      400.8
+     ]
+    },
+    {
+     "id": "s4",
+     "y0": 1232,
+     "x": [
+      399.3,
+      398.8,
+      399.3,
+      400.3,
+      401.1,
+      400.8
+     ]
+    },
+    {
+     "id": "s5",
+     "y0": 1592,
+     "x": [
+      399.2,
+      398.9,
+      399.5,
+      400.5,
+      401.1,
+      400.9,
+      399.5
+     ]
+    },
+    {
+     "id": "s6",
+     "y0": 2012,
+     "x": [
+      398.9,
+      399.1,
+      399.9,
+      400.7,
+      401.1,
+      400.8,
+      399.5
+     ]
+    }
+   ]
+  },
   "street": {
    "title": "Жилая улица «Хутора» по чертежу карты v12: открывается, когда построен рынок",
    "rows": [
@@ -9145,6 +9686,121 @@
     "w": 160,
     "h": 160,
     "slice": null
+   },
+   "ui/dc-pots": {
+    "w": 68,
+    "h": 84,
+    "slice": null
+   },
+   "ui/dc-signpost": {
+    "w": 68,
+    "h": 84,
+    "slice": null
+   },
+   "ui/dc-flowerbed": {
+    "w": 68,
+    "h": 84,
+    "slice": null
+   },
+   "ui/dc-mailbox": {
+    "w": 68,
+    "h": 84,
+    "slice": null
+   },
+   "ui/dc-birdhouse": {
+    "w": 68,
+    "h": 84,
+    "slice": null
+   },
+   "ui/dc-stumplight": {
+    "w": 68,
+    "h": 84,
+    "slice": null
+   },
+   "ui/dc-fence": {
+    "w": 68,
+    "h": 84,
+    "slice": null
+   },
+   "ui/dc-lamp": {
+    "w": 68,
+    "h": 84,
+    "slice": null
+   },
+   "ui/dc-bench": {
+    "w": 68,
+    "h": 84,
+    "slice": null
+   },
+   "ui/dc-barrel": {
+    "w": 68,
+    "h": 84,
+    "slice": null
+   },
+   "ui/dc-arch": {
+    "w": 68,
+    "h": 84,
+    "slice": null
+   },
+   "ui/dc-table": {
+    "w": 68,
+    "h": 84,
+    "slice": null
+   },
+   "ui/dc-pave-planks": {
+    "w": 60,
+    "h": 60,
+    "slice": null
+   },
+   "ui/dc-pave-gravel": {
+    "w": 60,
+    "h": 60,
+    "slice": null
+   },
+   "ui/dc-pave-stone": {
+    "w": 60,
+    "h": 60,
+    "slice": null
+   },
+   "ui/dc-paint-bakery-0": {
+    "w": 118,
+    "h": 60,
+    "slice": null
+   },
+   "ui/dc-paint-bakery-1": {
+    "w": 118,
+    "h": 60,
+    "slice": null
+   },
+   "ui/dc-paint-bakery-2": {
+    "w": 118,
+    "h": 60,
+    "slice": null
+   },
+   "ui/dc-paint-bakery-3": {
+    "w": 118,
+    "h": 60,
+    "slice": null
+   },
+   "ui/dc-paint-joinery-0": {
+    "w": 196,
+    "h": 62,
+    "slice": null
+   },
+   "ui/dc-paint-joinery-1": {
+    "w": 196,
+    "h": 62,
+    "slice": null
+   },
+   "ui/dc-paint-joinery-2": {
+    "w": 196,
+    "h": 62,
+    "slice": null
+   },
+   "ui/dc-paint-joinery-3": {
+    "w": 196,
+    "h": 62,
+    "slice": null
    }
   }
  },
@@ -9265,10 +9921,19 @@
      "h": 1636,
      "kb": 259,
      "memMB": 4.39
+    },
+    {
+     "group": "lavka",
+     "file": "lavka-0.json",
+     "image": "lavka-0.webp",
+     "w": 636,
+     "h": 876,
+     "kb": 190,
+     "memMB": 2.13
     }
    ],
-   "sheetsKB": 1961,
-   "sheetsMemMB": 31.1,
+   "sheetsKB": 2151,
+   "sheetsMemMB": 33.2,
    "groundTiles": 88,
    "groundKB": 1057,
    "groundTileKB": 12,
@@ -9276,7 +9941,7 @@
    "groundAllMemMB": 54.6,
    "grainKB": 185,
    "grainMemMB": 0.25,
-   "uiKB": 736
+   "uiKB": 927
   },
   "3": {
    "sheets": [
@@ -9405,10 +10070,19 @@
      "h": 524,
      "kb": 152,
      "memMB": 2.03
+    },
+    {
+     "group": "lavka",
+     "file": "lavka-0.json",
+     "image": "lavka-0.webp",
+     "w": 960,
+     "h": 1316,
+     "kb": 330,
+     "memMB": 4.82
     }
    ],
-   "sheetsKB": 3557,
-   "sheetsMemMB": 69,
+   "sheetsKB": 3887,
+   "sheetsMemMB": 73.8,
    "groundTiles": 88,
    "groundKB": 1690,
    "groundTileKB": 19,
@@ -9416,7 +10090,7 @@
    "groundAllMemMB": 123.2,
    "grainKB": 399,
    "grainMemMB": 0.56,
-   "uiKB": 1268
+   "uiKB": 1592
   }
  }
 }
