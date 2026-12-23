@@ -151,6 +151,22 @@
     "2": 2.5,
     "3": 5.6
    }
+  },
+  "khutor-joinery": {
+   "title": "Этап 2 «Хутор»: столярка 4–6 уровня, её леса и материалы, ёж-пильщик в трёх мастях и его место сна",
+   "sheets": {
+    "2": [
+     "khutor-joinery-0.json"
+    ],
+    "3": [
+     "khutor-joinery-0.json",
+     "khutor-joinery-1.json"
+    ]
+   },
+   "memMB": {
+    "2": 4.4,
+    "3": 9.7
+   }
   }
  },
  "objects": {
@@ -1450,6 +1466,171 @@
        0,
        0
       ]
+     },
+     {
+      "name": "2/earth",
+      "frame": "joinery2/earth",
+      "z": 9,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/logs",
+      "frame": "joinery2/logs",
+      "z": 10,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/birdhouse",
+      "frame": "joinery2/birdhouse",
+      "z": 11,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/floor",
+      "frame": "joinery2/floor",
+      "z": 12,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/wall",
+      "frame": "joinery2/wall",
+      "z": 13,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/tools",
+      "frame": "joinery2/tools",
+      "z": 14,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/lamp",
+      "frame": "joinery2/lamp",
+      "z": 15,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/posts",
+      "frame": "joinery2/posts",
+      "z": 16,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/bench",
+      "frame": "joinery2/bench",
+      "z": 17,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/roof",
+      "frame": "joinery2/roof",
+      "z": 18,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/vane",
+      "frame": "joinery2/vane",
+      "z": 19,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/sign",
+      "frame": "joinery2/sign",
+      "z": 20,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/box",
+      "frame": "joinery2/box",
+      "z": 21,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/sawdust",
+      "frame": "joinery2/sawdust",
+      "z": 22,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/trestle",
+      "frame": "joinery2/trestle",
+      "z": 23,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/stool",
+      "frame": "joinery2/stool",
+      "z": 24,
+      "at": [
+       0,
+       0
+      ],
+      "front": true
+     },
+     {
+      "name": "2/planks",
+      "frame": "joinery2/planks",
+      "z": 25,
+      "at": [
+       0,
+       0
+      ],
+      "front": true
+     },
+     {
+      "name": "2/horse",
+      "frame": "joinery2/horse",
+      "z": 26,
+      "at": [
+       0,
+       0
+      ],
+      "front": true
      }
     ],
     "levels": {
@@ -1477,6 +1658,53 @@
       "woodpile",
       "planks",
       "stump"
+     ],
+     "4": [
+      "2/earth",
+      "2/floor",
+      "2/wall",
+      "2/tools",
+      "2/posts",
+      "2/bench",
+      "2/roof",
+      "2/sawdust",
+      "2/trestle",
+      "2/planks"
+     ],
+     "5": [
+      "2/earth",
+      "2/logs",
+      "2/floor",
+      "2/wall",
+      "2/tools",
+      "2/lamp",
+      "2/posts",
+      "2/bench",
+      "2/roof",
+      "2/sawdust",
+      "2/trestle",
+      "2/stool",
+      "2/planks"
+     ],
+     "6": [
+      "2/earth",
+      "2/logs",
+      "2/birdhouse",
+      "2/floor",
+      "2/wall",
+      "2/tools",
+      "2/lamp",
+      "2/posts",
+      "2/bench",
+      "2/roof",
+      "2/vane",
+      "2/sign",
+      "2/box",
+      "2/sawdust",
+      "2/trestle",
+      "2/stool",
+      "2/planks",
+      "2/horse"
      ]
     },
     "build": {
@@ -1515,6 +1743,116 @@
        {
         "level": 3
        }
+      ],
+      "4": [
+       {
+        "show": 3,
+        "add": [
+         "scaffold",
+         "stack"
+        ]
+       },
+       {
+        "show": 3,
+        "add": [
+         "scaffold",
+         "stack",
+         "stones"
+        ]
+       },
+       {
+        "show": 3,
+        "add": [
+         "scaffold",
+         "stack",
+         "stones",
+         "shingles"
+        ]
+       },
+       {
+        "level": 4
+       }
+      ],
+      "5": [
+       {
+        "show": 4,
+        "add": [
+         "scaffold2",
+         "stack2"
+        ]
+       },
+       {
+        "show": 4,
+        "add": [
+         "scaffold2",
+         "stack2",
+         "2/logs"
+        ]
+       },
+       {
+        "show": 4,
+        "add": [
+         "scaffold2",
+         "stack2",
+         "2/logs",
+         "2/stool"
+        ]
+       },
+       {
+        "level": 5
+       }
+      ],
+      "6": [
+       {
+        "show": 5,
+        "add": [
+         "scaffold2",
+         "stack2"
+        ]
+       },
+       {
+        "show": 5,
+        "add": [
+         "scaffold2",
+         "stack2",
+         "2/sign"
+        ]
+       },
+       {
+        "show": 5,
+        "add": [
+         "scaffold2",
+         "stack2",
+         "2/sign",
+         "2/horse"
+        ]
+       },
+       {
+        "level": 6
+       }
+      ]
+     },
+     "look2": {
+      "group": "khutor-joinery",
+      "scaffold": {
+       "frame": "joinery2/scaffold",
+       "perch": [
+        -78,
+        -134.5
+       ]
+      },
+      "stack": {
+       "frame": "joinery2/stack"
+      },
+      "goods": [
+       {
+        "name": "stones",
+        "frame": "joinery2/stones"
+       },
+       {
+        "name": "shingles",
+        "frame": "joinery2/shingles"
+       }
       ]
      }
     },
@@ -1524,6 +1862,10 @@
       "at": [
        27,
        -50.25
+      ],
+      "look2": [
+       -8,
+       -25.25
       ]
      }
     ],
@@ -5725,6 +6067,471 @@
       ]
      }
     ]
+   },
+   "joinery": {
+    "title": "Ёж-пильщик, помощник столярки",
+    "origin": [
+     40,
+     75.75
+    ],
+    "scale": 0.5,
+    "place": {
+     "at": [
+      78,
+      140
+     ],
+     "back": "joinery2/place-back",
+     "front": "joinery2/place-front",
+     "sleep": [
+      30,
+      -24
+     ],
+     "act": [
+      102,
+      6
+     ]
+    },
+    "lie": {
+     "parts": [
+      "back",
+      "hood",
+      "footL",
+      "footR",
+      "body",
+      "earL",
+      "earR",
+      "head",
+      "blink",
+      "armR",
+      "armL"
+     ],
+     "rot": {
+      "head": 44,
+      "armR": 26,
+      "armL": -8
+     },
+     "lean": -80
+    },
+    "work": {
+     "at": [
+      102,
+      -61.25
+     ],
+     "before": "2/trestle"
+    },
+    "coats": [
+     {
+      "name": "каштановый",
+      "parts": [
+       {
+        "name": "shadow",
+        "frame": "sawyer/shadow",
+        "z": 0,
+        "at": [
+         0,
+         0
+        ]
+       },
+       {
+        "name": "back",
+        "frame": "sawyer/0/back",
+        "z": 1,
+        "at": [
+         0,
+         -5.75
+        ]
+       },
+       {
+        "name": "hood",
+        "frame": "sawyer/0/hood",
+        "z": 2,
+        "at": [
+         0,
+         -29.75
+        ],
+        "parent": "head"
+       },
+       {
+        "name": "footL",
+        "frame": "sawyer/footL",
+        "z": 3,
+        "at": [
+         -6.5,
+         -3
+        ]
+       },
+       {
+        "name": "footR",
+        "frame": "sawyer/footR",
+        "z": 4,
+        "at": [
+         6.5,
+         -3
+        ]
+       },
+       {
+        "name": "body",
+        "frame": "sawyer/body",
+        "z": 5,
+        "at": [
+         0,
+         -5.25
+        ]
+       },
+       {
+        "name": "earL",
+        "frame": "sawyer/earL",
+        "z": 6,
+        "at": [
+         -15,
+         -42.75
+        ],
+        "parent": "head"
+       },
+       {
+        "name": "earR",
+        "frame": "sawyer/earR",
+        "z": 7,
+        "at": [
+         15,
+         -42.75
+        ],
+        "parent": "head"
+       },
+       {
+        "name": "head",
+        "frame": "sawyer/0/head",
+        "z": 8,
+        "at": [
+         0,
+         -29.75
+        ]
+       },
+       {
+        "name": "blink",
+        "frame": "sawyer/blink",
+        "z": 9,
+        "at": [
+         0,
+         -29.75
+        ],
+        "parent": "head",
+        "hidden": true
+       },
+       {
+        "name": "saw",
+        "frame": "sawyer/saw",
+        "z": 10,
+        "at": [
+         19,
+         -23.75
+        ]
+       },
+       {
+        "name": "armR",
+        "frame": "sawyer/armR",
+        "z": 11,
+        "at": [
+         10.5,
+         -27.25
+        ]
+       },
+       {
+        "name": "armL",
+        "frame": "sawyer/armL",
+        "z": 12,
+        "at": [
+         -11.5,
+         -26.75
+        ]
+       },
+       {
+        "name": "top",
+        "frame": "sawyer/top",
+        "z": 13,
+        "at": [
+         26,
+         0
+        ],
+        "hidden": true
+       }
+      ]
+     },
+     {
+      "name": "серебристый",
+      "parts": [
+       {
+        "name": "shadow",
+        "frame": "sawyer/shadow",
+        "z": 0,
+        "at": [
+         0,
+         0
+        ]
+       },
+       {
+        "name": "back",
+        "frame": "sawyer/1/back",
+        "z": 1,
+        "at": [
+         0,
+         -5.75
+        ]
+       },
+       {
+        "name": "hood",
+        "frame": "sawyer/1/hood",
+        "z": 2,
+        "at": [
+         0,
+         -29.75
+        ],
+        "parent": "head"
+       },
+       {
+        "name": "footL",
+        "frame": "sawyer/footL",
+        "z": 3,
+        "at": [
+         -6.5,
+         -3
+        ]
+       },
+       {
+        "name": "footR",
+        "frame": "sawyer/footR",
+        "z": 4,
+        "at": [
+         6.5,
+         -3
+        ]
+       },
+       {
+        "name": "body",
+        "frame": "sawyer/body",
+        "z": 5,
+        "at": [
+         0,
+         -5.25
+        ]
+       },
+       {
+        "name": "earL",
+        "frame": "sawyer/earL",
+        "z": 6,
+        "at": [
+         -15,
+         -42.75
+        ],
+        "parent": "head"
+       },
+       {
+        "name": "earR",
+        "frame": "sawyer/earR",
+        "z": 7,
+        "at": [
+         15,
+         -42.75
+        ],
+        "parent": "head"
+       },
+       {
+        "name": "head",
+        "frame": "sawyer/1/head",
+        "z": 8,
+        "at": [
+         0,
+         -29.75
+        ]
+       },
+       {
+        "name": "blink",
+        "frame": "sawyer/blink",
+        "z": 9,
+        "at": [
+         0,
+         -29.75
+        ],
+        "parent": "head",
+        "hidden": true
+       },
+       {
+        "name": "saw",
+        "frame": "sawyer/saw",
+        "z": 10,
+        "at": [
+         19,
+         -23.75
+        ]
+       },
+       {
+        "name": "armR",
+        "frame": "sawyer/armR",
+        "z": 11,
+        "at": [
+         10.5,
+         -27.25
+        ]
+       },
+       {
+        "name": "armL",
+        "frame": "sawyer/armL",
+        "z": 12,
+        "at": [
+         -11.5,
+         -26.75
+        ]
+       },
+       {
+        "name": "top",
+        "frame": "sawyer/top",
+        "z": 13,
+        "at": [
+         26,
+         0
+        ],
+        "hidden": true
+       }
+      ]
+     },
+     {
+      "name": "кофейный",
+      "parts": [
+       {
+        "name": "shadow",
+        "frame": "sawyer/shadow",
+        "z": 0,
+        "at": [
+         0,
+         0
+        ]
+       },
+       {
+        "name": "back",
+        "frame": "sawyer/2/back",
+        "z": 1,
+        "at": [
+         0,
+         -5.75
+        ]
+       },
+       {
+        "name": "hood",
+        "frame": "sawyer/2/hood",
+        "z": 2,
+        "at": [
+         0,
+         -29.75
+        ],
+        "parent": "head"
+       },
+       {
+        "name": "footL",
+        "frame": "sawyer/footL",
+        "z": 3,
+        "at": [
+         -6.5,
+         -3
+        ]
+       },
+       {
+        "name": "footR",
+        "frame": "sawyer/footR",
+        "z": 4,
+        "at": [
+         6.5,
+         -3
+        ]
+       },
+       {
+        "name": "body",
+        "frame": "sawyer/body",
+        "z": 5,
+        "at": [
+         0,
+         -5.25
+        ]
+       },
+       {
+        "name": "earL",
+        "frame": "sawyer/earL",
+        "z": 6,
+        "at": [
+         -15,
+         -42.75
+        ],
+        "parent": "head"
+       },
+       {
+        "name": "earR",
+        "frame": "sawyer/earR",
+        "z": 7,
+        "at": [
+         15,
+         -42.75
+        ],
+        "parent": "head"
+       },
+       {
+        "name": "head",
+        "frame": "sawyer/2/head",
+        "z": 8,
+        "at": [
+         0,
+         -29.75
+        ]
+       },
+       {
+        "name": "blink",
+        "frame": "sawyer/blink",
+        "z": 9,
+        "at": [
+         0,
+         -29.75
+        ],
+        "parent": "head",
+        "hidden": true
+       },
+       {
+        "name": "saw",
+        "frame": "sawyer/saw",
+        "z": 10,
+        "at": [
+         19,
+         -23.75
+        ]
+       },
+       {
+        "name": "armR",
+        "frame": "sawyer/armR",
+        "z": 11,
+        "at": [
+         10.5,
+         -27.25
+        ]
+       },
+       {
+        "name": "armL",
+        "frame": "sawyer/armL",
+        "z": 12,
+        "at": [
+         -11.5,
+         -26.75
+        ]
+       },
+       {
+        "name": "top",
+        "frame": "sawyer/top",
+        "z": 13,
+        "at": [
+         26,
+         0
+        ],
+        "hidden": true
+       }
+      ]
+     }
+    ]
    }
   },
   "trader": {
@@ -8323,6 +9130,21 @@
     "w": 160,
     "h": 160,
     "slice": null
+   },
+   "ui/pt-joinery2-0": {
+    "w": 160,
+    "h": 160,
+    "slice": null
+   },
+   "ui/pt-joinery2-1": {
+    "w": 160,
+    "h": 160,
+    "slice": null
+   },
+   "ui/pt-joinery2-2": {
+    "w": 160,
+    "h": 160,
+    "slice": null
    }
   }
  },
@@ -8434,10 +9256,19 @@
      "h": 1288,
      "kb": 170,
      "memMB": 2.48
+    },
+    {
+     "group": "khutor-joinery",
+     "file": "khutor-joinery-0.json",
+     "image": "khutor-joinery-0.webp",
+     "w": 704,
+     "h": 1636,
+     "kb": 259,
+     "memMB": 4.39
     }
    ],
-   "sheetsKB": 1701,
-   "sheetsMemMB": 26.7,
+   "sheetsKB": 1961,
+   "sheetsMemMB": 31.1,
    "groundTiles": 88,
    "groundKB": 1057,
    "groundTileKB": 12,
@@ -8445,7 +9276,7 @@
    "groundAllMemMB": 54.6,
    "grainKB": 185,
    "grainMemMB": 0.25,
-   "uiKB": 659
+   "uiKB": 736
   },
   "3": {
    "sheets": [
@@ -8556,10 +9387,28 @@
      "h": 1936,
      "kb": 314,
      "memMB": 5.64
+    },
+    {
+     "group": "khutor-joinery",
+     "file": "khutor-joinery-0.json",
+     "image": "khutor-joinery-0.webp",
+     "w": 1024,
+     "h": 1968,
+     "kb": 318,
+     "memMB": 7.69
+    },
+    {
+     "group": "khutor-joinery",
+     "file": "khutor-joinery-1.json",
+     "image": "khutor-joinery-1.webp",
+     "w": 1016,
+     "h": 524,
+     "kb": 152,
+     "memMB": 2.03
     }
    ],
-   "sheetsKB": 3087,
-   "sheetsMemMB": 59.3,
+   "sheetsKB": 3557,
+   "sheetsMemMB": 69,
    "groundTiles": 88,
    "groundKB": 1690,
    "groundTileKB": 19,
@@ -8567,7 +9416,7 @@
    "groundAllMemMB": 123.2,
    "grainKB": 399,
    "grainMemMB": 0.56,
-   "uiKB": 1133
+   "uiKB": 1268
   }
  }
 }

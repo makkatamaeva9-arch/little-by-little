@@ -1,0 +1,470 @@
+{
+ "frames": {
+  "joinery2/earth": {
+   "frame": {
+    "x": 0,
+    "y": 620,
+    "w": 963,
+    "h": 429
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 963,
+    "h": 429
+   },
+   "sourceSize": {
+    "w": 963,
+    "h": 429
+   },
+   "anchor": {
+    "x": 0.50156,
+    "y": 0.93007
+   }
+  },
+  "joinery2/logs": {
+   "frame": {
+    "x": 467,
+    "y": 1353,
+    "w": 333,
+    "h": 201
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 333,
+    "h": 201
+   },
+   "sourceSize": {
+    "w": 333,
+    "h": 201
+   },
+   "anchor": {
+    "x": -0.38739,
+    "y": 2.62687
+   }
+  },
+  "joinery2/birdhouse": {
+   "frame": {
+    "x": 901,
+    "y": 0,
+    "w": 108,
+    "h": 297
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 108,
+    "h": 297
+   },
+   "sourceSize": {
+    "w": 108,
+    "h": 297
+   },
+   "anchor": {
+    "x": -0.5,
+    "y": 1.88889
+   }
+  },
+  "joinery2/floor": {
+   "frame": {
+    "x": 431,
+    "y": 1051,
+    "w": 528,
+    "h": 279
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 528,
+    "h": 279
+   },
+   "sourceSize": {
+    "w": 528,
+    "h": 279
+   },
+   "anchor": {
+    "x": 0.875,
+    "y": 0.97849
+   }
+  },
+  "joinery2/wall": {
+   "frame": {
+    "x": 0,
+    "y": 1353,
+    "w": 465,
+    "h": 258
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 465,
+    "h": 258
+   },
+   "sourceSize": {
+    "w": 465,
+    "h": 258
+   },
+   "anchor": {
+    "x": 0.92903,
+    "y": 1.9186
+   }
+  },
+  "joinery2/lamp": {
+   "frame": {
+    "x": 965,
+    "y": 620,
+    "w": 54,
+    "h": 96
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 54,
+    "h": 96
+   },
+   "sourceSize": {
+    "w": 54,
+    "h": 96
+   },
+   "anchor": {
+    "x": -0.66667,
+    "y": 4.71875
+   }
+  },
+  "joinery2/posts": {
+   "frame": {
+    "x": 389,
+    "y": 0,
+    "w": 510,
+    "h": 456
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 510,
+    "h": 456
+   },
+   "sourceSize": {
+    "w": 510,
+    "h": 456
+   },
+   "anchor": {
+    "x": 0.89412,
+    "y": 1.03947
+   }
+  },
+  "joinery2/bench": {
+   "frame": {
+    "x": 0,
+    "y": 1613,
+    "w": 354,
+    "h": 189
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 354,
+    "h": 189
+   },
+   "sourceSize": {
+    "w": 354,
+    "h": 189
+   },
+   "anchor": {
+    "x": 1.19492,
+    "y": 1.55556
+   }
+  },
+  "joinery2/roof": {
+   "frame": {
+    "x": 356,
+    "y": 1613,
+    "w": 582,
+    "h": 174
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 582,
+    "h": 174
+   },
+   "sourceSize": {
+    "w": 582,
+    "h": 174
+   },
+   "anchor": {
+    "x": 0.85052,
+    "y": 3.5
+   }
+  },
+  "joinery2/vane": {
+   "frame": {
+    "x": 881,
+    "y": 1804,
+    "w": 117,
+    "h": 123
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 117,
+    "h": 123
+   },
+   "sourceSize": {
+    "w": 117,
+    "h": 123
+   },
+   "anchor": {
+    "x": 0.76923,
+    "y": 5.63415
+   }
+  },
+  "joinery2/trestle": {
+   "frame": {
+    "x": 0,
+    "y": 1804,
+    "w": 333,
+    "h": 162
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 333,
+    "h": 162
+   },
+   "sourceSize": {
+    "w": 333,
+    "h": 162
+   },
+   "anchor": {
+    "x": -0.35135,
+    "y": 1.48148
+   }
+  },
+  "joinery2/horse": {
+   "frame": {
+    "x": 802,
+    "y": 1353,
+    "w": 189,
+    "h": 189
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 189,
+    "h": 189
+   },
+   "sourceSize": {
+    "w": 189,
+    "h": 189
+   },
+   "anchor": {
+    "x": -0.12698,
+    "y": 0.20635
+   }
+  },
+  "joinery2/scaffold": {
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 387,
+    "h": 618
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 387,
+    "h": 618
+   },
+   "sourceSize": {
+    "w": 387,
+    "h": 618
+   },
+   "anchor": {
+    "x": 1.24031,
+    "y": 1.00971
+   }
+  },
+  "joinery2/place-back": {
+   "frame": {
+    "x": 0,
+    "y": 1051,
+    "w": 429,
+    "h": 300
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 429,
+    "h": 300
+   },
+   "sourceSize": {
+    "w": 429,
+    "h": 300
+   },
+   "anchor": {
+    "x": 0.52448,
+    "y": 0.88
+   }
+  },
+  "sawyer/0/hood": {
+   "frame": {
+    "x": 335,
+    "y": 1804,
+    "w": 180,
+    "h": 156
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 180,
+    "h": 156
+   },
+   "sourceSize": {
+    "w": 180,
+    "h": 156
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.80769
+   }
+  },
+  "sawyer/saw": {
+   "frame": {
+    "x": 940,
+    "y": 1613,
+    "w": 72,
+    "h": 111
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 72,
+    "h": 111
+   },
+   "sourceSize": {
+    "w": 72,
+    "h": 111
+   },
+   "anchor": {
+    "x": 0.58333,
+    "y": 0.2973
+   }
+  },
+  "sawyer/armL": {
+   "frame": {
+    "x": 961,
+    "y": 1051,
+    "w": 45,
+    "h": 57
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 45,
+    "h": 57
+   },
+   "sourceSize": {
+    "w": 45,
+    "h": 57
+   },
+   "anchor": {
+    "x": 0.7,
+    "y": 0.15789
+   }
+  },
+  "sawyer/1/hood": {
+   "frame": {
+    "x": 517,
+    "y": 1804,
+    "w": 180,
+    "h": 156
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 180,
+    "h": 156
+   },
+   "sourceSize": {
+    "w": 180,
+    "h": 156
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.80769
+   }
+  },
+  "sawyer/2/hood": {
+   "frame": {
+    "x": 699,
+    "y": 1804,
+    "w": 180,
+    "h": 156
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 180,
+    "h": 156
+   },
+   "sourceSize": {
+    "w": 180,
+    "h": 156
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.80769
+   }
+  }
+ },
+ "meta": {
+  "app": "little-by-little tools/bake.cjs",
+  "image": "khutor-joinery-0.webp",
+  "format": "RGBA8888",
+  "size": {
+   "w": 1024,
+   "h": 1968
+  },
+  "scale": "3"
+ }
+}

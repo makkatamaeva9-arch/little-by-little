@@ -1,9 +1,9 @@
-// Сборка e4940bcc7c57. Файл создан при сборке, руками не правится.
-const BUILD = "e4940bcc7c57";
-const CACHE = "lbl-e4940bcc7c57";
+// Сборка 78d88f0b4754. Файл создан при сборке, руками не правится.
+const BUILD = "78d88f0b4754";
+const CACHE = "lbl-78d88f0b4754";
 const PREFIX = "lbl-";
 const SCOPE = "/little-by-little/";
-const FILES = ["/little-by-little/art/d2/ui/board.webp?v=0196aa026a4d","/little-by-little/art/d2/ui/fab.webp?v=0196aa026a4d","/little-by-little/art/d2/ui/ico-book.webp?v=0196aa026a4d","/little-by-little/art/d2/ui/ico-bread.webp?v=0196aa026a4d","/little-by-little/art/d2/ui/ico-clay.webp?v=0196aa026a4d","/little-by-little/art/d2/ui/ico-cloth.webp?v=0196aa026a4d","/little-by-little/art/d2/ui/ico-coin.webp?v=0196aa026a4d","/little-by-little/art/d2/ui/ico-down.webp?v=0196aa026a4d","/little-by-little/art/d2/ui/ico-fish.webp?v=0196aa026a4d","/little-by-little/art/d2/ui/ico-folk.webp?v=0196aa026a4d","/little-by-little/art/d2/ui/ico-home.webp?v=0196aa026a4d","/little-by-little/art/d2/ui/ico-honey.webp?v=0196aa026a4d","/little-by-little/art/d2/ui/ico-more.webp?v=0196aa026a4d","/little-by-little/art/d2/ui/ico-today.webp?v=0196aa026a4d","/little-by-little/art/d2/ui/ico-tool.webp?v=0196aa026a4d","/little-by-little/art/d2/ui/ico-up.webp?v=0196aa026a4d","/little-by-little/art/d2/ui/ico-veg.webp?v=0196aa026a4d","/little-by-little/art/d2/ui/ico-wood.webp?v=0196aa026a4d","/little-by-little/art/d2/ui/ico-zoom.webp?v=0196aa026a4d","/little-by-little/art/d2/ui/note.webp?v=0196aa026a4d","/little-by-little/art/d2/ui/plaque.webp?v=0196aa026a4d","/little-by-little/art/d2/ui/stamp.webp?v=0196aa026a4d","/little-by-little/art/d3/ui/board.webp?v=0196aa026a4d","/little-by-little/art/d3/ui/fab.webp?v=0196aa026a4d","/little-by-little/art/d3/ui/ico-book.webp?v=0196aa026a4d","/little-by-little/art/d3/ui/ico-bread.webp?v=0196aa026a4d","/little-by-little/art/d3/ui/ico-clay.webp?v=0196aa026a4d","/little-by-little/art/d3/ui/ico-cloth.webp?v=0196aa026a4d","/little-by-little/art/d3/ui/ico-coin.webp?v=0196aa026a4d","/little-by-little/art/d3/ui/ico-down.webp?v=0196aa026a4d","/little-by-little/art/d3/ui/ico-fish.webp?v=0196aa026a4d","/little-by-little/art/d3/ui/ico-folk.webp?v=0196aa026a4d","/little-by-little/art/d3/ui/ico-home.webp?v=0196aa026a4d","/little-by-little/art/d3/ui/ico-honey.webp?v=0196aa026a4d","/little-by-little/art/d3/ui/ico-more.webp?v=0196aa026a4d","/little-by-little/art/d3/ui/ico-today.webp?v=0196aa026a4d","/little-by-little/art/d3/ui/ico-tool.webp?v=0196aa026a4d","/little-by-little/art/d3/ui/ico-up.webp?v=0196aa026a4d","/little-by-little/art/d3/ui/ico-veg.webp?v=0196aa026a4d","/little-by-little/art/d3/ui/ico-wood.webp?v=0196aa026a4d","/little-by-little/art/d3/ui/ico-zoom.webp?v=0196aa026a4d","/little-by-little/art/d3/ui/note.webp?v=0196aa026a4d","/little-by-little/art/d3/ui/plaque.webp?v=0196aa026a4d","/little-by-little/art/d3/ui/stamp.webp?v=0196aa026a4d","/little-by-little/art/opis.json?v=a7a9ea9ed32b","/little-by-little/assets/Cache-CTROkX_m.js","/little-by-little/assets/CanvasPool-DzuCm1vb.js","/little-by-little/assets/Filter-Df5X-QNT.js","/little-by-little/assets/GCManagedHash-Bo4PzOgF.js","/little-by-little/assets/GraphicsContext-B4Vuf2rj.js","/little-by-little/assets/RenderTargetSystem-CNY34ah4.js","/little-by-little/assets/browserAll-DmCaAcsp.js","/little-by-little/assets/canvasUtils-U4WZZEj-.js","/little-by-little/assets/getTexelRangeRects-IEiH1ojj.js","/little-by-little/assets/getTextureBatchBindGroup-CEQHRttu.js","/little-by-little/assets/index-CfRDBzIy.js","/little-by-little/assets/index-Dq5HfLYD.css","/little-by-little/assets/init-C8aL04aT.js","/little-by-little/assets/nunito-cyrillic-700-normal-DP36NgGt.woff2","/little-by-little/assets/nunito-cyrillic-800-normal-D3igD7Kl.woff2","/little-by-little/assets/nunito-cyrillic-ext-700-normal-BuR0mlCG.woff2","/little-by-little/assets/nunito-cyrillic-ext-800-normal-B-cvGohL.woff2","/little-by-little/assets/nunito-latin-700-normal-Dort48En.woff2","/little-by-little/assets/nunito-latin-800-normal-Dz8SOQK_.woff2","/little-by-little/assets/nunito-latin-ext-700-normal-BWeMsAzO.woff2","/little-by-little/assets/nunito-latin-ext-800-normal-CtU8tJOV.woff2","/little-by-little/assets/pangolin-cyrillic-400-normal-DXBky3Ii.woff2","/little-by-little/assets/pangolin-cyrillic-ext-400-normal-CFvbqLpR.woff2","/little-by-little/assets/pangolin-latin-400-normal-Cx-z2UDT.woff2","/little-by-little/assets/pangolin-latin-ext-400-normal-DrUaq5ce.woff2","/little-by-little/assets/webworkerAll-8zcQ-tWl.js","/little-by-little/icons/apple-touch-icon.png","/little-by-little/icons/icon-192.png","/little-by-little/manifest.webmanifest"];
+const FILES = ["/little-by-little/art/d2/ui/board.webp?v=0196aa026a4d","/little-by-little/art/d2/ui/fab.webp?v=0196aa026a4d","/little-by-little/art/d2/ui/ico-book.webp?v=0196aa026a4d","/little-by-little/art/d2/ui/ico-bread.webp?v=0196aa026a4d","/little-by-little/art/d2/ui/ico-clay.webp?v=0196aa026a4d","/little-by-little/art/d2/ui/ico-cloth.webp?v=0196aa026a4d","/little-by-little/art/d2/ui/ico-coin.webp?v=0196aa026a4d","/little-by-little/art/d2/ui/ico-down.webp?v=0196aa026a4d","/little-by-little/art/d2/ui/ico-fish.webp?v=0196aa026a4d","/little-by-little/art/d2/ui/ico-folk.webp?v=0196aa026a4d","/little-by-little/art/d2/ui/ico-home.webp?v=0196aa026a4d","/little-by-little/art/d2/ui/ico-honey.webp?v=0196aa026a4d","/little-by-little/art/d2/ui/ico-more.webp?v=0196aa026a4d","/little-by-little/art/d2/ui/ico-today.webp?v=0196aa026a4d","/little-by-little/art/d2/ui/ico-tool.webp?v=0196aa026a4d","/little-by-little/art/d2/ui/ico-up.webp?v=0196aa026a4d","/little-by-little/art/d2/ui/ico-veg.webp?v=0196aa026a4d","/little-by-little/art/d2/ui/ico-wood.webp?v=0196aa026a4d","/little-by-little/art/d2/ui/ico-zoom.webp?v=0196aa026a4d","/little-by-little/art/d2/ui/note.webp?v=0196aa026a4d","/little-by-little/art/d2/ui/plaque.webp?v=0196aa026a4d","/little-by-little/art/d2/ui/stamp.webp?v=0196aa026a4d","/little-by-little/art/d3/ui/board.webp?v=0196aa026a4d","/little-by-little/art/d3/ui/fab.webp?v=0196aa026a4d","/little-by-little/art/d3/ui/ico-book.webp?v=0196aa026a4d","/little-by-little/art/d3/ui/ico-bread.webp?v=0196aa026a4d","/little-by-little/art/d3/ui/ico-clay.webp?v=0196aa026a4d","/little-by-little/art/d3/ui/ico-cloth.webp?v=0196aa026a4d","/little-by-little/art/d3/ui/ico-coin.webp?v=0196aa026a4d","/little-by-little/art/d3/ui/ico-down.webp?v=0196aa026a4d","/little-by-little/art/d3/ui/ico-fish.webp?v=0196aa026a4d","/little-by-little/art/d3/ui/ico-folk.webp?v=0196aa026a4d","/little-by-little/art/d3/ui/ico-home.webp?v=0196aa026a4d","/little-by-little/art/d3/ui/ico-honey.webp?v=0196aa026a4d","/little-by-little/art/d3/ui/ico-more.webp?v=0196aa026a4d","/little-by-little/art/d3/ui/ico-today.webp?v=0196aa026a4d","/little-by-little/art/d3/ui/ico-tool.webp?v=0196aa026a4d","/little-by-little/art/d3/ui/ico-up.webp?v=0196aa026a4d","/little-by-little/art/d3/ui/ico-veg.webp?v=0196aa026a4d","/little-by-little/art/d3/ui/ico-wood.webp?v=0196aa026a4d","/little-by-little/art/d3/ui/ico-zoom.webp?v=0196aa026a4d","/little-by-little/art/d3/ui/note.webp?v=0196aa026a4d","/little-by-little/art/d3/ui/plaque.webp?v=0196aa026a4d","/little-by-little/art/d3/ui/stamp.webp?v=0196aa026a4d","/little-by-little/art/opis-56cd266182d6.json?v=56cd266182d6","/little-by-little/assets/Cache-CTROkX_m.js","/little-by-little/assets/CanvasPool-DzuCm1vb.js","/little-by-little/assets/Filter-Df5X-QNT.js","/little-by-little/assets/GCManagedHash-Bo4PzOgF.js","/little-by-little/assets/GraphicsContext-B4Vuf2rj.js","/little-by-little/assets/RenderTargetSystem-CNY34ah4.js","/little-by-little/assets/browserAll-M6HJpqMv.js","/little-by-little/assets/canvasUtils-U4WZZEj-.js","/little-by-little/assets/getTexelRangeRects-IEiH1ojj.js","/little-by-little/assets/getTextureBatchBindGroup-CEQHRttu.js","/little-by-little/assets/index-BpMqfEfg.js","/little-by-little/assets/index-C3P3BDOj.css","/little-by-little/assets/init-C8aL04aT.js","/little-by-little/assets/nunito-cyrillic-700-normal-DP36NgGt.woff2","/little-by-little/assets/nunito-cyrillic-800-normal-D3igD7Kl.woff2","/little-by-little/assets/nunito-cyrillic-ext-700-normal-BuR0mlCG.woff2","/little-by-little/assets/nunito-cyrillic-ext-800-normal-B-cvGohL.woff2","/little-by-little/assets/nunito-latin-700-normal-Dort48En.woff2","/little-by-little/assets/nunito-latin-800-normal-Dz8SOQK_.woff2","/little-by-little/assets/nunito-latin-ext-700-normal-BWeMsAzO.woff2","/little-by-little/assets/nunito-latin-ext-800-normal-CtU8tJOV.woff2","/little-by-little/assets/pangolin-cyrillic-400-normal-DXBky3Ii.woff2","/little-by-little/assets/pangolin-cyrillic-ext-400-normal-CFvbqLpR.woff2","/little-by-little/assets/pangolin-latin-400-normal-Cx-z2UDT.woff2","/little-by-little/assets/pangolin-latin-ext-400-normal-DrUaq5ce.woff2","/little-by-little/assets/webworkerAll-DCw7QGWD.js","/little-by-little/icons/apple-touch-icon.png","/little-by-little/icons/icon-192.png","/little-by-little/manifest.webmanifest"];
 const NAV_WAIT = 3000;
 // адрес с версией: содержимое по нему не меняется, его можно взять из кеша прежней сборки
 const versioned = u => { u = new URL(u, location.href); return u.pathname.startsWith(SCOPE + 'assets/') || (u.pathname.startsWith(SCOPE + 'art/') && u.searchParams.has('v')); };
@@ -12,11 +12,16 @@ const prior = async () => (await caches.keys()).filter(k => k.startsWith(PREFIX)
 async function fromPrior(r) {
   for (const k of await prior()) { const hit = await (await caches.open(k)).match(r); if (hit) return hit; }
 }
-// в текущий кеш: копия из прежнего, если адрес с версией, иначе из сети
-async function fill(cache, u) {
-  if (await cache.match(u)) return;
+// в текущий кеш без сети: уже там или копия из прежнего, если адрес с версией; false — файла нет и в прежних
+async function keep(cache, u) {
+  if (await cache.match(u)) return true;
   const old = versioned(u) ? await fromPrior(u) : undefined;
-  if (old) return cache.put(u, old);
+  if (old) await cache.put(u, old);
+  return !!old;
+}
+// в текущий кеш: копия из прежнего, иначе из сети
+async function fill(cache, u) {
+  if (await keep(cache, u)) return;
   const res = await fetch(u);
   if (!res.ok) throw Error(u + ': ' + res.status);
   await cache.put(u, res);
@@ -26,6 +31,9 @@ self.addEventListener('install', e => {
     const cache = await caches.open(CACHE);
     const page = await fetch(new Request(SCOPE, { cache: 'reload' }));
     if (!page.ok) throw Error(SCOPE + ': ' + page.status);
+    // сразу после выкладки общий кеш сервера может отдать новый sw.js и прежнюю страницу: её скриптов здесь не будет, и без сети экран был бы
+    // пустым. Тогда воркер не ставится — остаётся прежний, а этот попробует снова при следующем открытии (критик, 23.12)
+    if (!(await page.clone().text()).includes(BUILD)) throw Error('страница другой сборки');
     await cache.put(SCOPE, page);
     for (let i = 0; i < FILES.length; i += 6) await Promise.all(FILES.slice(i, i + 6).map(u => fill(cache, u)));
     await self.skipWaiting();
@@ -44,6 +52,10 @@ self.addEventListener('message', e => {
     const cache = await caches.open(CACHE);
     const paths = e.data.urls.filter(p => typeof p === 'string' && new URL(p, location.origin).origin === location.origin
       && new URL(p, location.origin).pathname.startsWith(SCOPE + 'art/'));
+    // сначала неизменившееся — копиями, без сети: обрыв на новых картинках не оставит прежние только в прежнем кеше
+    for (let i = 0; i < paths.length; i += 4) await Promise.all(paths.slice(i, i + 4).map(p => keep(cache, p).catch(() => false)));
+    // просит страница другой сборки: её картинки качает воркер её сборки (он ставится или уже ждёт, пока этот освободится)
+    if (typeof e.data.build === 'string' && e.data.build !== BUILD) { e.ports[0]?.postMessage({ ok: false }); return; }
     // одна сорвавшаяся картинка не останавливает остальные и пробуется ещё раз; сорвалась вся четвёрка — сети, видно, нет
     const round = async list => {
       const bad = [];
@@ -73,9 +85,8 @@ self.addEventListener('fetch', e => {
     return;
   }
   if (r.mode === 'navigate') {
-    // ответ сети дописывает кеш и тогда, когда страница уже открылась из кеша
-    const net = fetch(r).then(async res => { if (res.ok) await (await caches.open(CACHE)).put(SCOPE, res.clone()); return res; });
-    e.waitUntil(net.catch(() => null));
+    const net = fetch(r);
+    net.catch(() => null); // страница открылась из кеша раньше, чем сеть ответила ошибкой
     e.respondWith((async () => {
       const kept = await (await caches.open(CACHE)).match(SCOPE) || await fromPrior(SCOPE);
       if (!kept) return net.catch(() => Response.error());
