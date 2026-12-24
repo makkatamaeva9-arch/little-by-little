@@ -658,7 +658,7 @@
     ]
    },
    "memMB": {
-    "2": 5.6,
+    "2": 5.7,
     "3": 12.5
    }
   },
@@ -13334,7 +13334,8 @@
     "garden": "sign/garden",
     "pottery": "sign/pottery",
     "sewing": "sign/sewing",
-    "market": "sign/market"
+    "market": "sign/market",
+    "glade": "sign/glade"
    },
    "count": {
     "at": [
@@ -17248,6 +17249,76 @@
     "h": 28,
     "slice": null
    },
+   "ui/dl-board": {
+    "w": 252,
+    "h": 312,
+    "slice": [
+     26,
+     26,
+     38,
+     26
+    ]
+   },
+   "ui/dl-paper": {
+    "w": 130,
+    "h": 192,
+    "slice": [
+     14,
+     14,
+     16,
+     14
+    ]
+   },
+   "ui/dl-pin": {
+    "w": 12,
+    "h": 12,
+    "slice": null
+   },
+   "ui/dl-plank": {
+    "w": 130,
+    "h": 58,
+    "slice": [
+     16,
+     16,
+     18,
+     16
+    ]
+   },
+   "ui/dl-medal": {
+    "w": 78,
+    "h": 80,
+    "slice": null
+   },
+   "ui/dl-star": {
+    "w": 24,
+    "h": 24,
+    "slice": null
+   },
+   "ui/dl-star0": {
+    "w": 24,
+    "h": 24,
+    "slice": null
+   },
+   "ui/dl-todo": {
+    "w": 28,
+    "h": 28,
+    "slice": null
+   },
+   "ui/dl-done": {
+    "w": 28,
+    "h": 28,
+    "slice": null
+   },
+   "ui/dl-glade": {
+    "w": 28,
+    "h": 28,
+    "slice": null
+   },
+   "ui/dl-swap": {
+    "w": 28,
+    "h": 28,
+    "slice": null
+   },
    "ui/pt-bakery-0": {
     "w": 160,
     "h": 160,
@@ -18099,10 +18170,10 @@
      "group": "poljana",
      "file": "poljana-1.json",
      "image": "poljana-1.webp",
-     "w": 696,
-     "h": 84,
-     "kb": 29,
-     "memMB": 0.22
+     "w": 704,
+     "h": 112,
+     "kb": 32,
+     "memMB": 0.3
     },
     {
      "group": "joinery1",
@@ -18411,14 +18482,14 @@
      "memMB": 0.44
     }
    ],
-   "sheetsKB": 4696,
-   "sheetsMemMB": 67.8,
+   "sheetsKB": 4699,
+   "sheetsMemMB": 67.9,
    "groundTiles": 88,
    "groundKB": 1057,
    "groundTileKB": 12,
    "groundTileMemMB": 0.62,
    "groundAllMemMB": 54.6,
-   "uiKB": 1614
+   "uiKB": 1677
   },
   "3": {
    "sheets": [
@@ -18832,9 +18903,9 @@
      "file": "poljana-1.json",
      "image": "poljana-1.webp",
      "w": 1020,
-     "h": 1380,
-     "kb": 218,
-     "memMB": 5.37
+     "h": 1400,
+     "kb": 222,
+     "memMB": 5.45
     },
     {
      "group": "joinery1",
@@ -19188,14 +19259,14 @@
      "memMB": 0.88
     }
    ],
-   "sheetsKB": 8366,
-   "sheetsMemMB": 147.4,
+   "sheetsKB": 8370,
+   "sheetsMemMB": 147.5,
    "groundTiles": 88,
    "groundKB": 1690,
    "groundTileKB": 19,
    "groundTileMemMB": 1.4,
    "groundAllMemMB": 123.2,
-   "uiKB": 2794
+   "uiKB": 2901
   }
  }
 }

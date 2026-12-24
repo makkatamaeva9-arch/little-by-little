@@ -26,7 +26,7 @@
   },
   "trader/0/body": {
    "frame": {
-    "x": 270,
+    "x": 370,
     "y": 1916,
     "w": 66,
     "h": 68
@@ -98,7 +98,7 @@
   },
   "trader/1/body": {
    "frame": {
-    "x": 338,
+    "x": 438,
     "y": 1916,
     "w": 66,
     "h": 68
@@ -170,7 +170,7 @@
   },
   "trader/2/body": {
    "frame": {
-    "x": 406,
+    "x": 506,
     "y": 1916,
     "w": 66,
     "h": 68
@@ -242,7 +242,7 @@
   },
   "cart/wheelL": {
    "frame": {
-    "x": 534,
+    "x": 634,
     "y": 1916,
     "w": 58,
     "h": 58
@@ -266,7 +266,7 @@
   },
   "cart/wheelR": {
    "frame": {
-    "x": 474,
+    "x": 574,
     "y": 1916,
     "w": 58,
     "h": 60
@@ -336,30 +336,6 @@
     "y": 3.3913
    }
   },
-  "sign/garden": {
-   "frame": {
-    "x": 644,
-    "y": 1916,
-    "w": 48,
-    "h": 46
-   },
-   "rotated": false,
-   "trimmed": false,
-   "spriteSourceSize": {
-    "x": 0,
-    "y": 0,
-    "w": 48,
-    "h": 46
-   },
-   "sourceSize": {
-    "w": 48,
-    "h": 46
-   },
-   "anchor": {
-    "x": 1.16667,
-    "y": 3.43478
-   }
-  },
   "sign/pottery": {
    "frame": {
     "x": 658,
@@ -384,28 +360,28 @@
     "y": 3.5
    }
   },
-  "sign/market": {
+  "sign/glade": {
    "frame": {
-    "x": 594,
+    "x": 270,
     "y": 1916,
-    "w": 48,
-    "h": 58
+    "w": 98,
+    "h": 76
    },
    "rotated": false,
    "trimmed": false,
    "spriteSourceSize": {
     "x": 0,
     "y": 0,
-    "w": 48,
-    "h": 58
+    "w": 98,
+    "h": 76
    },
    "sourceSize": {
-    "w": 48,
-    "h": 58
+    "w": 98,
+    "h": 76
    },
    "anchor": {
-    "x": 1.25,
-    "y": 2.7931
+    "x": 0.46939,
+    "y": 2.26316
    }
   },
   "plot/cleared": {
