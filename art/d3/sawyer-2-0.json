@@ -1,0 +1,86 @@
+{
+ "frames": {
+  "sawyer/2/back": {
+   "frame": {
+    "x": 182,
+    "y": 0,
+    "w": 150,
+    "h": 132
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 150,
+    "h": 132
+   },
+   "sourceSize": {
+    "w": 150,
+    "h": 132
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.75
+   }
+  },
+  "sawyer/2/hood": {
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 180,
+    "h": 156
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 180,
+    "h": 156
+   },
+   "sourceSize": {
+    "w": 180,
+    "h": 156
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.80769
+   }
+  },
+  "sawyer/2/head": {
+   "frame": {
+    "x": 334,
+    "y": 0,
+    "w": 120,
+    "h": 102
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 120,
+    "h": 102
+   },
+   "sourceSize": {
+    "w": 120,
+    "h": 102
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.82353
+   }
+  }
+ },
+ "meta": {
+  "app": "little-by-little tools/bake.cjs",
+  "image": "sawyer-2-0.webp",
+  "format": "RGBA8888",
+  "size": {
+   "w": 456,
+   "h": 160
+  },
+  "scale": "3"
+ }
+}

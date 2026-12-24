@@ -1,0 +1,38 @@
+{
+ "frames": {
+  "apiary2/paint-1": {
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 564,
+    "h": 177
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 564,
+    "h": 177
+   },
+   "sourceSize": {
+    "w": 564,
+    "h": 177
+   },
+   "anchor": {
+    "x": 0.12234,
+    "y": 3.33898
+   }
+  }
+ },
+ "meta": {
+  "app": "little-by-little tools/bake.cjs",
+  "image": "paint-apiary-1-0.webp",
+  "format": "RGBA8888",
+  "size": {
+   "w": 568,
+   "h": 180
+  },
+  "scale": "3"
+ }
+}

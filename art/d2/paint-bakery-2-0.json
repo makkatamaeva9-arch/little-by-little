@@ -1,0 +1,38 @@
+{
+ "frames": {
+  "lavka/paint-bakery-2": {
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 236,
+    "h": 120
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 236,
+    "h": 120
+   },
+   "sourceSize": {
+    "w": 236,
+    "h": 120
+   },
+   "anchor": {
+    "x": 0.98305,
+    "y": 3.35
+   }
+  }
+ },
+ "meta": {
+  "app": "little-by-little tools/bake.cjs",
+  "image": "paint-bakery-2-0.webp",
+  "format": "RGBA8888",
+  "size": {
+   "w": 240,
+   "h": 124
+  },
+  "scale": "2"
+ }
+}

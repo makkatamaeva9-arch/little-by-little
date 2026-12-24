@@ -1,0 +1,38 @@
+{
+ "frames": {
+  "pond2/paint-2": {
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 414,
+    "h": 165
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 414,
+    "h": 165
+   },
+   "sourceSize": {
+    "w": 414,
+    "h": 165
+   },
+   "anchor": {
+    "x": 1.28261,
+    "y": 3.49091
+   }
+  }
+ },
+ "meta": {
+  "app": "little-by-little tools/bake.cjs",
+  "image": "paint-pond-2-0.webp",
+  "format": "RGBA8888",
+  "size": {
+   "w": 416,
+   "h": 168
+  },
+  "scale": "3"
+ }
+}

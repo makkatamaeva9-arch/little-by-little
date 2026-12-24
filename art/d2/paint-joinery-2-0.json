@@ -1,0 +1,38 @@
+{
+ "frames": {
+  "lavka/paint-joinery-2": {
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 388,
+    "h": 116
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 388,
+    "h": 116
+   },
+   "sourceSize": {
+    "w": 388,
+    "h": 116
+   },
+   "anchor": {
+    "x": 0.85052,
+    "y": 3.5
+   }
+  }
+ },
+ "meta": {
+  "app": "little-by-little tools/bake.cjs",
+  "image": "paint-joinery-2-0.webp",
+  "format": "RGBA8888",
+  "size": {
+   "w": 392,
+   "h": 120
+  },
+  "scale": "2"
+ }
+}

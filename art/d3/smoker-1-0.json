@@ -1,0 +1,182 @@
+{
+ "frames": {
+  "smoker/1/legL": {
+   "frame": {
+    "x": 226,
+    "y": 0,
+    "w": 60,
+    "h": 69
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 60,
+    "h": 69
+   },
+   "sourceSize": {
+    "w": 60,
+    "h": 69
+   },
+   "anchor": {
+    "x": 0.575,
+    "y": 0.52174
+   }
+  },
+  "smoker/1/legR": {
+   "frame": {
+    "x": 161,
+    "y": 0,
+    "w": 63,
+    "h": 69
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 63,
+    "h": 69
+   },
+   "sourceSize": {
+    "w": 63,
+    "h": 69
+   },
+   "anchor": {
+    "x": 0.45238,
+    "y": 0.56522
+   }
+  },
+  "smoker/1/head": {
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 159,
+    "h": 111
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 159,
+    "h": 111
+   },
+   "sourceSize": {
+    "w": 159,
+    "h": 111
+   },
+   "anchor": {
+    "x": 0.49057,
+    "y": 0.86486
+   }
+  },
+  "smoker/1/blink": {
+   "frame": {
+    "x": 519,
+    "y": 0,
+    "w": 93,
+    "h": 24
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 93,
+    "h": 24
+   },
+   "sourceSize": {
+    "w": 93,
+    "h": 24
+   },
+   "anchor": {
+    "x": 0.48387,
+    "y": 3.125
+   }
+  },
+  "smoker/1/blow": {
+   "frame": {
+    "x": 391,
+    "y": 0,
+    "w": 126,
+    "h": 54
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 54
+   },
+   "sourceSize": {
+    "w": 126,
+    "h": 54
+   },
+   "anchor": {
+    "x": 0.47619,
+    "y": 0.77778
+   }
+  },
+  "smoker/1/armL": {
+   "frame": {
+    "x": 288,
+    "y": 0,
+    "w": 51,
+    "h": 69
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 51,
+    "h": 69
+   },
+   "sourceSize": {
+    "w": 51,
+    "h": 69
+   },
+   "anchor": {
+    "x": 0.68235,
+    "y": 0.25
+   }
+  },
+  "smoker/1/armR": {
+   "frame": {
+    "x": 341,
+    "y": 0,
+    "w": 48,
+    "h": 66
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 48,
+    "h": 66
+   },
+   "sourceSize": {
+    "w": 48,
+    "h": 66
+   },
+   "anchor": {
+    "x": 0.34375,
+    "y": 0.27273
+   }
+  }
+ },
+ "meta": {
+  "app": "little-by-little tools/bake.cjs",
+  "image": "smoker-1-0.webp",
+  "format": "RGBA8888",
+  "size": {
+   "w": 616,
+   "h": 116
+  },
+  "scale": "3"
+ }
+}

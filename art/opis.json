@@ -15,6 +15,366 @@
   ]
  },
  "sheetGroups": {
+  "seller-0": {
+   "title": "Кот-продавец, помощник пекарни, масть «трёхцветный»: части, отличные от других мастей",
+   "sheets": {
+    "2": [
+     "seller-0-0.json"
+    ],
+    "3": [
+     "seller-0-0.json"
+    ]
+   },
+   "memMB": {
+    "2": 0.2,
+    "3": 0.4
+   }
+  },
+  "seller-1": {
+   "title": "Кот-продавец, помощник пекарни, масть «серый в носочках»: части, отличные от других мастей",
+   "sheets": {
+    "2": [
+     "seller-1-0.json"
+    ],
+    "3": [
+     "seller-1-0.json"
+    ]
+   },
+   "memMB": {
+    "2": 0.2,
+    "3": 0.4
+   }
+  },
+  "seller-2": {
+   "title": "Кот-продавец, помощник пекарни, масть «в смокинге»: части, отличные от других мастей",
+   "sheets": {
+    "2": [
+     "seller-2-0.json"
+    ],
+    "3": [
+     "seller-2-0.json"
+    ]
+   },
+   "memMB": {
+    "2": 0.2,
+    "3": 0.4
+   }
+  },
+  "sawyer-0": {
+   "title": "Ёж-пильщик, помощник столярки, масть «каштановый»: части, отличные от других мастей",
+   "sheets": {
+    "2": [
+     "sawyer-0-0.json"
+    ],
+    "3": [
+     "sawyer-0-0.json"
+    ]
+   },
+   "memMB": {
+    "2": 0.1,
+    "3": 0.3
+   }
+  },
+  "sawyer-1": {
+   "title": "Ёж-пильщик, помощник столярки, масть «серебристый»: части, отличные от других мастей",
+   "sheets": {
+    "2": [
+     "sawyer-1-0.json"
+    ],
+    "3": [
+     "sawyer-1-0.json"
+    ]
+   },
+   "memMB": {
+    "2": 0.1,
+    "3": 0.3
+   }
+  },
+  "sawyer-2": {
+   "title": "Ёж-пильщик, помощник столярки, масть «кофейный»: части, отличные от других мастей",
+   "sheets": {
+    "2": [
+     "sawyer-2-0.json"
+    ],
+    "3": [
+     "sawyer-2-0.json"
+    ]
+   },
+   "memMB": {
+    "2": 0.1,
+    "3": 0.3
+   }
+  },
+  "spinner-0": {
+   "title": "Медведь-медогон, помощник пасеки, масть «коричный»: части, отличные от других мастей",
+   "sheets": {
+    "2": [
+     "spinner-0-0.json"
+    ],
+    "3": [
+     "spinner-0-0.json"
+    ]
+   },
+   "memMB": {
+    "2": 0.1,
+    "3": 0.3
+   }
+  },
+  "spinner-1": {
+   "title": "Медведь-медогон, помощник пасеки, масть «дымчатый»: части, отличные от других мастей",
+   "sheets": {
+    "2": [
+     "spinner-1-0.json"
+    ],
+    "3": [
+     "spinner-1-0.json"
+    ]
+   },
+   "memMB": {
+    "2": 0.1,
+    "3": 0.3
+   }
+  },
+  "spinner-2": {
+   "title": "Медведь-медогон, помощник пасеки, масть «снежный»: части, отличные от других мастей",
+   "sheets": {
+    "2": [
+     "spinner-2-0.json"
+    ],
+    "3": [
+     "spinner-2-0.json"
+    ]
+   },
+   "memMB": {
+    "2": 0.1,
+    "3": 0.3
+   }
+  },
+  "smoker-0": {
+   "title": "Лягушка-коптильщик, помощник пруда, масть «янтарная»: части, отличные от других мастей",
+   "sheets": {
+    "2": [
+     "smoker-0-0.json"
+    ],
+    "3": [
+     "smoker-0-0.json"
+    ]
+   },
+   "memMB": {
+    "2": 0.1,
+    "3": 0.3
+   }
+  },
+  "smoker-1": {
+   "title": "Лягушка-коптильщик, помощник пруда, масть «ореховая»: части, отличные от других мастей",
+   "sheets": {
+    "2": [
+     "smoker-1-0.json"
+    ],
+    "3": [
+     "smoker-1-0.json"
+    ]
+   },
+   "memMB": {
+    "2": 0.1,
+    "3": 0.3
+   }
+  },
+  "smoker-2": {
+   "title": "Лягушка-коптильщик, помощник пруда, масть «малахитовая»: части, отличные от других мастей",
+   "sheets": {
+    "2": [
+     "smoker-2-0.json"
+    ],
+    "3": [
+     "smoker-2-0.json"
+    ]
+   },
+   "memMB": {
+    "2": 0.1,
+    "3": 0.3
+   }
+  },
+  "paint-bakery-1": {
+   "title": "Цвет крыши или навеса из лавки (bakery, 1): грузится, когда куплен",
+   "sheets": {
+    "2": [
+     "paint-bakery-1-0.json"
+    ],
+    "3": [
+     "paint-bakery-1-0.json"
+    ]
+   },
+   "memMB": {
+    "2": 0.1,
+    "3": 0.3
+   }
+  },
+  "paint-bakery-2": {
+   "title": "Цвет крыши или навеса из лавки (bakery, 2): грузится, когда куплен",
+   "sheets": {
+    "2": [
+     "paint-bakery-2-0.json"
+    ],
+    "3": [
+     "paint-bakery-2-0.json"
+    ]
+   },
+   "memMB": {
+    "2": 0.1,
+    "3": 0.3
+   }
+  },
+  "paint-bakery-3": {
+   "title": "Цвет крыши или навеса из лавки (bakery, 3): грузится, когда куплен",
+   "sheets": {
+    "2": [
+     "paint-bakery-3-0.json"
+    ],
+    "3": [
+     "paint-bakery-3-0.json"
+    ]
+   },
+   "memMB": {
+    "2": 0.1,
+    "3": 0.3
+   }
+  },
+  "paint-joinery-1": {
+   "title": "Цвет крыши или навеса из лавки (joinery, 1): грузится, когда куплен",
+   "sheets": {
+    "2": [
+     "paint-joinery-1-0.json"
+    ],
+    "3": [
+     "paint-joinery-1-0.json"
+    ]
+   },
+   "memMB": {
+    "2": 0.2,
+    "3": 0.4
+   }
+  },
+  "paint-joinery-2": {
+   "title": "Цвет крыши или навеса из лавки (joinery, 2): грузится, когда куплен",
+   "sheets": {
+    "2": [
+     "paint-joinery-2-0.json"
+    ],
+    "3": [
+     "paint-joinery-2-0.json"
+    ]
+   },
+   "memMB": {
+    "2": 0.2,
+    "3": 0.4
+   }
+  },
+  "paint-joinery-3": {
+   "title": "Цвет крыши или навеса из лавки (joinery, 3): грузится, когда куплен",
+   "sheets": {
+    "2": [
+     "paint-joinery-3-0.json"
+    ],
+    "3": [
+     "paint-joinery-3-0.json"
+    ]
+   },
+   "memMB": {
+    "2": 0.2,
+    "3": 0.4
+   }
+  },
+  "paint-apiary-1": {
+   "title": "Цвет крыши или навеса из лавки (apiary, 1): грузится, когда куплен",
+   "sheets": {
+    "2": [
+     "paint-apiary-1-0.json"
+    ],
+    "3": [
+     "paint-apiary-1-0.json"
+    ]
+   },
+   "memMB": {
+    "2": 0.2,
+    "3": 0.4
+   }
+  },
+  "paint-apiary-2": {
+   "title": "Цвет крыши или навеса из лавки (apiary, 2): грузится, когда куплен",
+   "sheets": {
+    "2": [
+     "paint-apiary-2-0.json"
+    ],
+    "3": [
+     "paint-apiary-2-0.json"
+    ]
+   },
+   "memMB": {
+    "2": 0.2,
+    "3": 0.4
+   }
+  },
+  "paint-apiary-3": {
+   "title": "Цвет крыши или навеса из лавки (apiary, 3): грузится, когда куплен",
+   "sheets": {
+    "2": [
+     "paint-apiary-3-0.json"
+    ],
+    "3": [
+     "paint-apiary-3-0.json"
+    ]
+   },
+   "memMB": {
+    "2": 0.2,
+    "3": 0.4
+   }
+  },
+  "paint-pond-1": {
+   "title": "Цвет крыши или навеса из лавки (pond, 1): грузится, когда куплен",
+   "sheets": {
+    "2": [
+     "paint-pond-1-0.json"
+    ],
+    "3": [
+     "paint-pond-1-0.json"
+    ]
+   },
+   "memMB": {
+    "2": 0.1,
+    "3": 0.3
+   }
+  },
+  "paint-pond-2": {
+   "title": "Цвет крыши или навеса из лавки (pond, 2): грузится, когда куплен",
+   "sheets": {
+    "2": [
+     "paint-pond-2-0.json"
+    ],
+    "3": [
+     "paint-pond-2-0.json"
+    ]
+   },
+   "memMB": {
+    "2": 0.1,
+    "3": 0.3
+   }
+  },
+  "paint-pond-3": {
+   "title": "Цвет крыши или навеса из лавки (pond, 3): грузится, когда куплен",
+   "sheets": {
+    "2": [
+     "paint-pond-3-0.json"
+    ],
+    "3": [
+     "paint-pond-3-0.json"
+    ]
+   },
+   "memMB": {
+    "2": 0.1,
+    "3": 0.3
+   }
+  },
   "poljana": {
    "title": "Рисунки этапа 1 «Поляна»: торговец, тележка, таблички, состояния участка, лужайка делянки, рынок с флажком",
    "sheets": {
@@ -137,30 +497,61 @@
     "3": 5.2
    }
   },
-  "khutor-bakery": {
-   "title": "Этап 2 «Хутор»: пекарня 4–6 уровня, её леса и материалы, кот-продавец в трёх мастях",
+  "grown-bakery": {
+   "title": "Этап 2 «Хутор»: пекарня 4–6 уровня, её леса и материалы, кот-продавец (общее для мастей)",
    "sheets": {
     "2": [
-     "khutor-bakery-0.json"
+     "grown-bakery-0.json"
     ],
     "3": [
-     "khutor-bakery-0.json"
+     "grown-bakery-0.json"
     ]
    },
    "memMB": {
-    "2": 2.5,
-    "3": 5.6
+    "2": 2.2,
+    "3": 4.9
    }
   },
-  "khutor-joinery": {
-   "title": "Этап 2 «Хутор»: столярка 4–6 уровня, её леса и материалы, ёж-пильщик в трёх мастях и его место сна",
+  "grown-joinery": {
+   "title": "Этап 2 «Хутор»: столярка 4–6 уровня, её леса и материалы, ёж-пильщик (общее для мастей) и его место сна",
    "sheets": {
     "2": [
-     "khutor-joinery-0.json"
+     "grown-joinery-0.json"
     ],
     "3": [
-     "khutor-joinery-0.json",
-     "khutor-joinery-1.json"
+     "grown-joinery-0.json",
+     "grown-joinery-1.json"
+    ]
+   },
+   "memMB": {
+    "2": 4.1,
+    "3": 9
+   }
+  },
+  "grown-apiary": {
+   "title": "Этап 2 «Хутор»: пасека 4–6 уровня, её леса и материалы, медведь-медогон (общее для мастей) и его место сна",
+   "sheets": {
+    "2": [
+     "grown-apiary-0.json"
+    ],
+    "3": [
+     "grown-apiary-0.json"
+    ]
+   },
+   "memMB": {
+    "2": 3.6,
+    "3": 8.2
+   }
+  },
+  "grown-pond": {
+   "title": "Этап 2 «Хутор»: пруд 4–6 уровня, его леса и материалы, лягушка-коптильщик (общее для мастей) и её место сна",
+   "sheets": {
+    "2": [
+     "grown-pond-0.json"
+    ],
+    "3": [
+     "grown-pond-0.json",
+     "grown-pond-1.json"
     ]
    },
    "memMB": {
@@ -168,52 +559,154 @@
     "3": 9.7
    }
   },
-  "khutor-apiary": {
-   "title": "Этап 2 «Хутор»: пасека 4–6 уровня, её леса и материалы, цвета крыши, медведь-медогон в трёх мастях и его место сна",
+  "lavka-set": {
+   "title": "Этап 2 «Хутор»: лавка — двенадцать украшений, мощение тропинки, метки мест",
    "sheets": {
     "2": [
-     "khutor-apiary-0.json"
+     "lavka-set-0.json"
     ],
     "3": [
-     "khutor-apiary-0.json",
-     "khutor-apiary-1.json"
+     "lavka-set-0.json"
     ]
    },
    "memMB": {
-    "2": 4.4,
-    "3": 9.8
+    "2": 1.2,
+    "3": 2.6
    }
   },
-  "khutor-pond": {
-   "title": "Этап 2 «Хутор»: пруд 4–6 уровня, его леса и материалы, цвета крыши, лягушка-коптильщик в трёх мастях и её место сна",
+  "hog-0": {
+   "title": "Ёж-плотник, масть «бурый», и его место сна — для мастерской 4–6 уровня: копии картинок группы вида, без слоёв уровней 1–3",
    "sheets": {
     "2": [
-     "khutor-pond-0.json",
-     "khutor-pond-1.json"
+     "hog-0-0.json"
     ],
     "3": [
-     "khutor-pond-0.json",
-     "khutor-pond-1.json"
+     "hog-0-0.json"
     ]
    },
    "memMB": {
-    "2": 5,
-    "3": 11.1
+    "2": 0.5,
+    "3": 1
    }
   },
-  "lavka": {
-   "title": "Этап 2 «Хутор»: лавка — двенадцать украшений, мощение тропинки, метки мест, цвета навеса пекарни и крыши столярки",
+  "hog-1": {
+   "title": "Ёж-плотник, масть «песочный», и его место сна — для мастерской 4–6 уровня: копии картинок группы вида, без слоёв уровней 1–3",
    "sheets": {
     "2": [
-     "lavka-0.json"
+     "hog-1-0.json"
     ],
     "3": [
-     "lavka-0.json"
+     "hog-1-0.json"
     ]
    },
    "memMB": {
-    "2": 2.1,
-    "3": 4.8
+    "2": 0.5,
+    "3": 1
+   }
+  },
+  "hog-2": {
+   "title": "Ёж-плотник, масть «пепельный», и его место сна — для мастерской 4–6 уровня: копии картинок группы вида, без слоёв уровней 1–3",
+   "sheets": {
+    "2": [
+     "hog-2-0.json"
+    ],
+    "3": [
+     "hog-2-0.json"
+    ]
+   },
+   "memMB": {
+    "2": 0.5,
+    "3": 1
+   }
+  },
+  "bear-0": {
+   "title": "Медведь-пасечник, масть «медовый», и его место сна — для мастерской 4–6 уровня: копии картинок группы вида, без слоёв уровней 1–3",
+   "sheets": {
+    "2": [
+     "bear-0-0.json"
+    ],
+    "3": [
+     "bear-0-0.json"
+    ]
+   },
+   "memMB": {
+    "2": 0.6,
+    "3": 1.2
+   }
+  },
+  "bear-1": {
+   "title": "Медведь-пасечник, масть «бурый», и его место сна — для мастерской 4–6 уровня: копии картинок группы вида, без слоёв уровней 1–3",
+   "sheets": {
+    "2": [
+     "bear-1-0.json"
+    ],
+    "3": [
+     "bear-1-0.json"
+    ]
+   },
+   "memMB": {
+    "2": 0.6,
+    "3": 1.2
+   }
+  },
+  "bear-2": {
+   "title": "Медведь-пасечник, масть «палевый», и его место сна — для мастерской 4–6 уровня: копии картинок группы вида, без слоёв уровней 1–3",
+   "sheets": {
+    "2": [
+     "bear-2-0.json"
+    ],
+    "3": [
+     "bear-2-0.json"
+    ]
+   },
+   "memMB": {
+    "2": 0.6,
+    "3": 1.2
+   }
+  },
+  "frog-0": {
+   "title": "Лягушка-рыбак, масть «зелёная», и его место сна — для мастерской 4–6 уровня: копии картинок группы вида, без слоёв уровней 1–3",
+   "sheets": {
+    "2": [
+     "frog-0-0.json"
+    ],
+    "3": [
+     "frog-0-0.json"
+    ]
+   },
+   "memMB": {
+    "2": 0.7,
+    "3": 1.3
+   }
+  },
+  "frog-1": {
+   "title": "Лягушка-рыбак, масть «болотная», и его место сна — для мастерской 4–6 уровня: копии картинок группы вида, без слоёв уровней 1–3",
+   "sheets": {
+    "2": [
+     "frog-1-0.json"
+    ],
+    "3": [
+     "frog-1-0.json"
+    ]
+   },
+   "memMB": {
+    "2": 0.7,
+    "3": 1.3
+   }
+  },
+  "frog-2": {
+   "title": "Лягушка-рыбак, масть «голубоватая», и его место сна — для мастерской 4–6 уровня: копии картинок группы вида, без слоёв уровней 1–3",
+   "sheets": {
+    "2": [
+     "frog-2-0.json"
+    ],
+    "3": [
+     "frog-2-0.json"
+    ]
+   },
+   "memMB": {
+    "2": 0.7,
+    "3": 1.3
    }
   }
  },
@@ -703,7 +1196,7 @@
      ]
     },
     "look2": {
-     "group": "khutor-bakery",
+     "group": "grown-bakery",
      "scaffold": {
       "frame": "bakery2/scaffold",
       "perch": [
@@ -1881,7 +2374,7 @@
       ]
      },
      "look2": {
-      "group": "khutor-joinery",
+      "group": "grown-joinery",
       "scaffold": {
        "frame": "joinery2/scaffold",
        "perch": [
@@ -1901,6 +2394,11 @@
         "name": "shingles",
         "frame": "joinery2/shingles"
        }
+      ],
+      "masters": [
+       "hog-0",
+       "hog-1",
+       "hog-2"
       ]
      }
     },
@@ -2417,7 +2915,7 @@
       ]
      },
      "look2": {
-      "group": "khutor-apiary",
+      "group": "grown-apiary",
       "scaffold": {
        "frame": "apiary2/scaffold",
        "perch": [
@@ -2512,6 +3010,11 @@
         "layer": "2/flowers",
         "flower": true
        }
+      ],
+      "masters": [
+       "bear-0",
+       "bear-1",
+       "bear-2"
       ]
      }
     },
@@ -3186,7 +3689,7 @@
       ]
      },
      "look2": {
-      "group": "khutor-pond",
+      "group": "grown-pond",
       "scaffold": {
        "frame": "pond2/scaffold",
        "perch": [
@@ -3305,7 +3808,12 @@
         25,
         -50.5
        ]
-      }
+      },
+      "masters": [
+       "frog-0",
+       "frog-1",
+       "frog-2"
+      ]
      }
     },
     "workers": [
@@ -6735,6 +7243,7 @@
     "coats": [
      {
       "name": "трёхцветный",
+      "group": "seller-0",
       "parts": [
        {
         "name": "shadow",
@@ -6862,6 +7371,7 @@
      },
      {
       "name": "серый в носочках",
+      "group": "seller-1",
       "parts": [
        {
         "name": "shadow",
@@ -6989,6 +7499,7 @@
      },
      {
       "name": "в смокинге",
+      "group": "seller-2",
       "parts": [
        {
         "name": "shadow",
@@ -7170,6 +7681,7 @@
     "coats": [
      {
       "name": "каштановый",
+      "group": "sawyer-0",
       "parts": [
        {
         "name": "shadow",
@@ -7307,6 +7819,7 @@
      },
      {
       "name": "серебристый",
+      "group": "sawyer-1",
       "parts": [
        {
         "name": "shadow",
@@ -7444,6 +7957,7 @@
      },
      {
       "name": "кофейный",
+      "group": "sawyer-2",
       "parts": [
        {
         "name": "shadow",
@@ -7636,6 +8150,7 @@
     "coats": [
      {
       "name": "коричный",
+      "group": "spinner-0",
       "parts": [
        {
         "name": "shadow",
@@ -7794,6 +8309,7 @@
      },
      {
       "name": "дымчатый",
+      "group": "spinner-1",
       "parts": [
        {
         "name": "shadow",
@@ -7952,6 +8468,7 @@
      },
      {
       "name": "снежный",
+      "group": "spinner-2",
       "parts": [
        {
         "name": "shadow",
@@ -8129,7 +8646,7 @@
       -27
      ],
      "act": [
-      106,
+      98,
       6
      ]
     },
@@ -8164,6 +8681,7 @@
     "coats": [
      {
       "name": "янтарная",
+      "group": "smoker-0",
       "parts": [
        {
         "name": "shadow",
@@ -8336,6 +8854,7 @@
      },
      {
       "name": "ореховая",
+      "group": "smoker-1",
       "parts": [
        {
         "name": "shadow",
@@ -8508,6 +9027,7 @@
      },
      {
       "name": "малахитовая",
+      "group": "smoker-2",
       "parts": [
        {
         "name": "shadow",
@@ -8770,6 +9290,11 @@
       "lavka/paint-bakery-1",
       "lavka/paint-bakery-2",
       "lavka/paint-bakery-3"
+     ],
+     "groups": [
+      "paint-bakery-1",
+      "paint-bakery-2",
+      "paint-bakery-3"
      ]
     },
     "joinery": {
@@ -8778,6 +9303,11 @@
       "lavka/paint-joinery-1",
       "lavka/paint-joinery-2",
       "lavka/paint-joinery-3"
+     ],
+     "groups": [
+      "paint-joinery-1",
+      "paint-joinery-2",
+      "paint-joinery-3"
      ]
     },
     "apiary": {
@@ -8786,6 +9316,11 @@
       "apiary2/paint-1",
       "apiary2/paint-2",
       "apiary2/paint-3"
+     ],
+     "groups": [
+      "paint-apiary-1",
+      "paint-apiary-2",
+      "paint-apiary-3"
      ]
     },
     "pond": {
@@ -8794,6 +9329,11 @@
       "pond2/paint-1",
       "pond2/paint-2",
       "pond2/paint-3"
+     ],
+     "groups": [
+      "paint-pond-1",
+      "paint-pond-2",
+      "paint-pond-3"
      ]
     }
    }
@@ -12092,8 +12632,7 @@
   }
  },
  "grain": {
-  "title": "Зерно бумаги: плитка, сшитая сама с собой; кладётся поверх всей сцены",
-  "file": "d{D}/grain.png",
+  "title": "Зерно бумаги: плитка, сшитая сама с собой; кладётся поверх всей сцены. Картинки нет: телефон считает её сам (src/map/grain.ts)",
   "size": 128,
   "blend": "multiply",
   "alpha": 0.32
@@ -12109,6 +12648,222 @@
      "h": 1924,
      "kb": 296,
      "memMB": 5.17
+    },
+    {
+     "group": "seller-0",
+     "file": "seller-0-0.json",
+     "image": "seller-0-0.webp",
+     "w": 528,
+     "h": 96,
+     "kb": 18,
+     "memMB": 0.19
+    },
+    {
+     "group": "seller-1",
+     "file": "seller-1-0.json",
+     "image": "seller-1-0.webp",
+     "w": 528,
+     "h": 96,
+     "kb": 18,
+     "memMB": 0.19
+    },
+    {
+     "group": "seller-2",
+     "file": "seller-2-0.json",
+     "image": "seller-2-0.webp",
+     "w": 528,
+     "h": 96,
+     "kb": 17,
+     "memMB": 0.19
+    },
+    {
+     "group": "sawyer-0",
+     "file": "sawyer-0-0.json",
+     "image": "sawyer-0-0.webp",
+     "w": 308,
+     "h": 104,
+     "kb": 14,
+     "memMB": 0.12
+    },
+    {
+     "group": "sawyer-1",
+     "file": "sawyer-1-0.json",
+     "image": "sawyer-1-0.webp",
+     "w": 308,
+     "h": 104,
+     "kb": 15,
+     "memMB": 0.12
+    },
+    {
+     "group": "sawyer-2",
+     "file": "sawyer-2-0.json",
+     "image": "sawyer-2-0.webp",
+     "w": 308,
+     "h": 104,
+     "kb": 14,
+     "memMB": 0.12
+    },
+    {
+     "group": "spinner-0",
+     "file": "spinner-0-0.json",
+     "image": "spinner-0-0.webp",
+     "w": 460,
+     "h": 80,
+     "kb": 16,
+     "memMB": 0.14
+    },
+    {
+     "group": "spinner-1",
+     "file": "spinner-1-0.json",
+     "image": "spinner-1-0.webp",
+     "w": 460,
+     "h": 80,
+     "kb": 16,
+     "memMB": 0.14
+    },
+    {
+     "group": "spinner-2",
+     "file": "spinner-2-0.json",
+     "image": "spinner-2-0.webp",
+     "w": 460,
+     "h": 80,
+     "kb": 16,
+     "memMB": 0.14
+    },
+    {
+     "group": "smoker-0",
+     "file": "smoker-0-0.json",
+     "image": "smoker-0-0.webp",
+     "w": 416,
+     "h": 76,
+     "kb": 13,
+     "memMB": 0.12
+    },
+    {
+     "group": "smoker-1",
+     "file": "smoker-1-0.json",
+     "image": "smoker-1-0.webp",
+     "w": 416,
+     "h": 76,
+     "kb": 13,
+     "memMB": 0.12
+    },
+    {
+     "group": "smoker-2",
+     "file": "smoker-2-0.json",
+     "image": "smoker-2-0.webp",
+     "w": 416,
+     "h": 76,
+     "kb": 13,
+     "memMB": 0.12
+    },
+    {
+     "group": "paint-bakery-1",
+     "file": "paint-bakery-1-0.json",
+     "image": "paint-bakery-1-0.webp",
+     "w": 240,
+     "h": 124,
+     "kb": 9,
+     "memMB": 0.11
+    },
+    {
+     "group": "paint-bakery-2",
+     "file": "paint-bakery-2-0.json",
+     "image": "paint-bakery-2-0.webp",
+     "w": 240,
+     "h": 124,
+     "kb": 9,
+     "memMB": 0.11
+    },
+    {
+     "group": "paint-bakery-3",
+     "file": "paint-bakery-3-0.json",
+     "image": "paint-bakery-3-0.webp",
+     "w": 240,
+     "h": 124,
+     "kb": 9,
+     "memMB": 0.11
+    },
+    {
+     "group": "paint-joinery-1",
+     "file": "paint-joinery-1-0.json",
+     "image": "paint-joinery-1-0.webp",
+     "w": 392,
+     "h": 120,
+     "kb": 14,
+     "memMB": 0.18
+    },
+    {
+     "group": "paint-joinery-2",
+     "file": "paint-joinery-2-0.json",
+     "image": "paint-joinery-2-0.webp",
+     "w": 392,
+     "h": 120,
+     "kb": 16,
+     "memMB": 0.18
+    },
+    {
+     "group": "paint-joinery-3",
+     "file": "paint-joinery-3-0.json",
+     "image": "paint-joinery-3-0.webp",
+     "w": 392,
+     "h": 120,
+     "kb": 13,
+     "memMB": 0.18
+    },
+    {
+     "group": "paint-apiary-1",
+     "file": "paint-apiary-1-0.json",
+     "image": "paint-apiary-1-0.webp",
+     "w": 376,
+     "h": 120,
+     "kb": 19,
+     "memMB": 0.17
+    },
+    {
+     "group": "paint-apiary-2",
+     "file": "paint-apiary-2-0.json",
+     "image": "paint-apiary-2-0.webp",
+     "w": 376,
+     "h": 120,
+     "kb": 20,
+     "memMB": 0.17
+    },
+    {
+     "group": "paint-apiary-3",
+     "file": "paint-apiary-3-0.json",
+     "image": "paint-apiary-3-0.webp",
+     "w": 376,
+     "h": 120,
+     "kb": 19,
+     "memMB": 0.17
+    },
+    {
+     "group": "paint-pond-1",
+     "file": "paint-pond-1-0.json",
+     "image": "paint-pond-1-0.webp",
+     "w": 280,
+     "h": 112,
+     "kb": 15,
+     "memMB": 0.12
+    },
+    {
+     "group": "paint-pond-2",
+     "file": "paint-pond-2-0.json",
+     "image": "paint-pond-2-0.webp",
+     "w": 280,
+     "h": 112,
+     "kb": 16,
+     "memMB": 0.12
+    },
+    {
+     "group": "paint-pond-3",
+     "file": "paint-pond-3-0.json",
+     "image": "paint-pond-3-0.webp",
+     "w": 280,
+     "h": 112,
+     "kb": 16,
+     "memMB": 0.12
     },
     {
      "group": "poljana",
@@ -12192,69 +12947,139 @@
      "memMB": 2.28
     },
     {
-     "group": "khutor-bakery",
-     "file": "khutor-bakery-0.json",
-     "image": "khutor-bakery-0.webp",
-     "w": 504,
-     "h": 1288,
-     "kb": 170,
-     "memMB": 2.48
+     "group": "grown-bakery",
+     "file": "grown-bakery-0.json",
+     "image": "grown-bakery-0.webp",
+     "w": 508,
+     "h": 1120,
+     "kb": 124,
+     "memMB": 2.17
     },
     {
-     "group": "khutor-joinery",
-     "file": "khutor-joinery-0.json",
-     "image": "khutor-joinery-0.webp",
+     "group": "grown-joinery",
+     "file": "grown-joinery-0.json",
+     "image": "grown-joinery-0.webp",
      "w": 704,
-     "h": 1636,
-     "kb": 259,
-     "memMB": 4.39
+     "h": 1540,
+     "kb": 224,
+     "memMB": 4.14
     },
     {
-     "group": "khutor-apiary",
-     "file": "khutor-apiary-0.json",
-     "image": "khutor-apiary-0.webp",
+     "group": "grown-apiary",
+     "file": "grown-apiary-0.json",
+     "image": "grown-apiary-0.webp",
      "w": 768,
-     "h": 1504,
-     "kb": 364,
-     "memMB": 4.41
+     "h": 1240,
+     "kb": 271,
+     "memMB": 3.63
     },
     {
-     "group": "khutor-pond",
-     "file": "khutor-pond-0.json",
-     "image": "khutor-pond-0.webp",
-     "w": 576,
-     "h": 2024,
-     "kb": 264,
-     "memMB": 4.45
+     "group": "grown-pond",
+     "file": "grown-pond-0.json",
+     "image": "grown-pond-0.webp",
+     "w": 832,
+     "h": 1396,
+     "kb": 257,
+     "memMB": 4.43
     },
     {
-     "group": "khutor-pond",
-     "file": "khutor-pond-1.json",
-     "image": "khutor-pond-1.webp",
-     "w": 576,
-     "h": 256,
-     "kb": 63,
-     "memMB": 0.56
+     "group": "lavka-set",
+     "file": "lavka-set-0.json",
+     "image": "lavka-set-0.webp",
+     "w": 788,
+     "h": 396,
+     "kb": 123,
+     "memMB": 1.19
     },
     {
-     "group": "lavka",
-     "file": "lavka-0.json",
-     "image": "lavka-0.webp",
-     "w": 636,
-     "h": 876,
-     "kb": 190,
-     "memMB": 2.13
+     "group": "hog-0",
+     "file": "hog-0-0.json",
+     "image": "hog-0-0.webp",
+     "w": 508,
+     "h": 260,
+     "kb": 50,
+     "memMB": 0.5
+    },
+    {
+     "group": "hog-1",
+     "file": "hog-1-0.json",
+     "image": "hog-1-0.webp",
+     "w": 508,
+     "h": 260,
+     "kb": 51,
+     "memMB": 0.5
+    },
+    {
+     "group": "hog-2",
+     "file": "hog-2-0.json",
+     "image": "hog-2-0.webp",
+     "w": 508,
+     "h": 260,
+     "kb": 50,
+     "memMB": 0.5
+    },
+    {
+     "group": "bear-0",
+     "file": "bear-0-0.json",
+     "image": "bear-0-0.webp",
+     "w": 508,
+     "h": 308,
+     "kb": 40,
+     "memMB": 0.6
+    },
+    {
+     "group": "bear-1",
+     "file": "bear-1-0.json",
+     "image": "bear-1-0.webp",
+     "w": 508,
+     "h": 308,
+     "kb": 39,
+     "memMB": 0.6
+    },
+    {
+     "group": "bear-2",
+     "file": "bear-2-0.json",
+     "image": "bear-2-0.webp",
+     "w": 508,
+     "h": 308,
+     "kb": 40,
+     "memMB": 0.6
+    },
+    {
+     "group": "frog-0",
+     "file": "frog-0-0.json",
+     "image": "frog-0-0.webp",
+     "w": 512,
+     "h": 356,
+     "kb": 52,
+     "memMB": 0.7
+    },
+    {
+     "group": "frog-1",
+     "file": "frog-1-0.json",
+     "image": "frog-1-0.webp",
+     "w": 512,
+     "h": 356,
+     "kb": 52,
+     "memMB": 0.7
+    },
+    {
+     "group": "frog-2",
+     "file": "frog-2-0.json",
+     "image": "frog-2-0.webp",
+     "w": 512,
+     "h": 356,
+     "kb": 53,
+     "memMB": 0.7
     }
    ],
-   "sheetsKB": 2843,
-   "sheetsMemMB": 42.6,
+   "sheetsKB": 3316,
+   "sheetsMemMB": 48.6,
    "groundTiles": 88,
    "groundKB": 1057,
    "groundTileKB": 12,
    "groundTileMemMB": 0.62,
    "groundAllMemMB": 54.6,
-   "grainKB": 185,
-   "grainMemMB": 0.25,
    "uiKB": 1216
   },
   "3": {
@@ -12276,6 +13101,222 @@
      "h": 1228,
      "kb": 286,
      "memMB": 4.5
+    },
+    {
+     "group": "seller-0",
+     "file": "seller-0-0.json",
+     "image": "seller-0-0.webp",
+     "w": 508,
+     "h": 200,
+     "kb": 34,
+     "memMB": 0.39
+    },
+    {
+     "group": "seller-1",
+     "file": "seller-1-0.json",
+     "image": "seller-1-0.webp",
+     "w": 508,
+     "h": 200,
+     "kb": 34,
+     "memMB": 0.39
+    },
+    {
+     "group": "seller-2",
+     "file": "seller-2-0.json",
+     "image": "seller-2-0.webp",
+     "w": 508,
+     "h": 200,
+     "kb": 33,
+     "memMB": 0.39
+    },
+    {
+     "group": "sawyer-0",
+     "file": "sawyer-0-0.json",
+     "image": "sawyer-0-0.webp",
+     "w": 456,
+     "h": 160,
+     "kb": 27,
+     "memMB": 0.28
+    },
+    {
+     "group": "sawyer-1",
+     "file": "sawyer-1-0.json",
+     "image": "sawyer-1-0.webp",
+     "w": 456,
+     "h": 160,
+     "kb": 29,
+     "memMB": 0.28
+    },
+    {
+     "group": "sawyer-2",
+     "file": "sawyer-2-0.json",
+     "image": "sawyer-2-0.webp",
+     "w": 456,
+     "h": 160,
+     "kb": 26,
+     "memMB": 0.28
+    },
+    {
+     "group": "spinner-0",
+     "file": "spinner-0-0.json",
+     "image": "spinner-0-0.webp",
+     "w": 504,
+     "h": 164,
+     "kb": 28,
+     "memMB": 0.32
+    },
+    {
+     "group": "spinner-1",
+     "file": "spinner-1-0.json",
+     "image": "spinner-1-0.webp",
+     "w": 504,
+     "h": 164,
+     "kb": 28,
+     "memMB": 0.32
+    },
+    {
+     "group": "spinner-2",
+     "file": "spinner-2-0.json",
+     "image": "spinner-2-0.webp",
+     "w": 504,
+     "h": 164,
+     "kb": 29,
+     "memMB": 0.32
+    },
+    {
+     "group": "smoker-0",
+     "file": "smoker-0-0.json",
+     "image": "smoker-0-0.webp",
+     "w": 616,
+     "h": 116,
+     "kb": 24,
+     "memMB": 0.27
+    },
+    {
+     "group": "smoker-1",
+     "file": "smoker-1-0.json",
+     "image": "smoker-1-0.webp",
+     "w": 616,
+     "h": 116,
+     "kb": 24,
+     "memMB": 0.27
+    },
+    {
+     "group": "smoker-2",
+     "file": "smoker-2-0.json",
+     "image": "smoker-2-0.webp",
+     "w": 616,
+     "h": 116,
+     "kb": 23,
+     "memMB": 0.27
+    },
+    {
+     "group": "paint-bakery-1",
+     "file": "paint-bakery-1-0.json",
+     "image": "paint-bakery-1-0.webp",
+     "w": 356,
+     "h": 188,
+     "kb": 16,
+     "memMB": 0.26
+    },
+    {
+     "group": "paint-bakery-2",
+     "file": "paint-bakery-2-0.json",
+     "image": "paint-bakery-2-0.webp",
+     "w": 356,
+     "h": 188,
+     "kb": 16,
+     "memMB": 0.26
+    },
+    {
+     "group": "paint-bakery-3",
+     "file": "paint-bakery-3-0.json",
+     "image": "paint-bakery-3-0.webp",
+     "w": 356,
+     "h": 188,
+     "kb": 17,
+     "memMB": 0.26
+    },
+    {
+     "group": "paint-joinery-1",
+     "file": "paint-joinery-1-0.json",
+     "image": "paint-joinery-1-0.webp",
+     "w": 584,
+     "h": 176,
+     "kb": 24,
+     "memMB": 0.39
+    },
+    {
+     "group": "paint-joinery-2",
+     "file": "paint-joinery-2-0.json",
+     "image": "paint-joinery-2-0.webp",
+     "w": 584,
+     "h": 176,
+     "kb": 26,
+     "memMB": 0.39
+    },
+    {
+     "group": "paint-joinery-3",
+     "file": "paint-joinery-3-0.json",
+     "image": "paint-joinery-3-0.webp",
+     "w": 584,
+     "h": 176,
+     "kb": 21,
+     "memMB": 0.39
+    },
+    {
+     "group": "paint-apiary-1",
+     "file": "paint-apiary-1-0.json",
+     "image": "paint-apiary-1-0.webp",
+     "w": 568,
+     "h": 180,
+     "kb": 33,
+     "memMB": 0.39
+    },
+    {
+     "group": "paint-apiary-2",
+     "file": "paint-apiary-2-0.json",
+     "image": "paint-apiary-2-0.webp",
+     "w": 568,
+     "h": 180,
+     "kb": 33,
+     "memMB": 0.39
+    },
+    {
+     "group": "paint-apiary-3",
+     "file": "paint-apiary-3-0.json",
+     "image": "paint-apiary-3-0.webp",
+     "w": 568,
+     "h": 180,
+     "kb": 33,
+     "memMB": 0.39
+    },
+    {
+     "group": "paint-pond-1",
+     "file": "paint-pond-1-0.json",
+     "image": "paint-pond-1-0.webp",
+     "w": 416,
+     "h": 168,
+     "kb": 27,
+     "memMB": 0.27
+    },
+    {
+     "group": "paint-pond-2",
+     "file": "paint-pond-2-0.json",
+     "image": "paint-pond-2-0.webp",
+     "w": 416,
+     "h": 168,
+     "kb": 28,
+     "memMB": 0.27
+    },
+    {
+     "group": "paint-pond-3",
+     "file": "paint-pond-3-0.json",
+     "image": "paint-pond-3-0.webp",
+     "w": 416,
+     "h": 168,
+     "kb": 28,
+     "memMB": 0.27
     },
     {
      "group": "poljana",
@@ -12359,87 +13400,157 @@
      "memMB": 5.2
     },
     {
-     "group": "khutor-bakery",
-     "file": "khutor-bakery-0.json",
-     "image": "khutor-bakery-0.webp",
+     "group": "grown-bakery",
+     "file": "grown-bakery-0.json",
+     "image": "grown-bakery-0.webp",
      "w": 764,
-     "h": 1936,
-     "kb": 314,
-     "memMB": 5.64
+     "h": 1684,
+     "kb": 228,
+     "memMB": 4.91
     },
     {
-     "group": "khutor-joinery",
-     "file": "khutor-joinery-0.json",
-     "image": "khutor-joinery-0.webp",
+     "group": "grown-joinery",
+     "file": "grown-joinery-0.json",
+     "image": "grown-joinery-0.webp",
      "w": 1024,
      "h": 1968,
-     "kb": 318,
+     "kb": 314,
      "memMB": 7.69
     },
     {
-     "group": "khutor-joinery",
-     "file": "khutor-joinery-1.json",
-     "image": "khutor-joinery-1.webp",
-     "w": 1016,
-     "h": 524,
-     "kb": 152,
-     "memMB": 2.03
+     "group": "grown-joinery",
+     "file": "grown-joinery-1.json",
+     "image": "grown-joinery-1.webp",
+     "w": 1024,
+     "h": 344,
+     "kb": 86,
+     "memMB": 1.34
     },
     {
-     "group": "khutor-apiary",
-     "file": "khutor-apiary-0.json",
-     "image": "khutor-apiary-0.webp",
+     "group": "grown-apiary",
+     "file": "grown-apiary-0.json",
+     "image": "grown-apiary-0.webp",
      "w": 1148,
-     "h": 2016,
-     "kb": 555,
-     "memMB": 8.83
+     "h": 1860,
+     "kb": 480,
+     "memMB": 8.15
     },
     {
-     "group": "khutor-apiary",
-     "file": "khutor-apiary-1.json",
-     "image": "khutor-apiary-1.webp",
-     "w": 1124,
-     "h": 236,
-     "kb": 93,
-     "memMB": 1.01
-    },
-    {
-     "group": "khutor-pond",
-     "file": "khutor-pond-0.json",
-     "image": "khutor-pond-0.webp",
+     "group": "grown-pond",
+     "file": "grown-pond-0.json",
+     "image": "grown-pond-0.webp",
      "w": 832,
      "h": 1912,
      "kb": 202,
      "memMB": 6.07
     },
     {
-     "group": "khutor-pond",
-     "file": "khutor-pond-1.json",
-     "image": "khutor-pond-1.webp",
-     "w": 832,
-     "h": 1568,
-     "kb": 396,
-     "memMB": 4.98
+     "group": "grown-pond",
+     "file": "grown-pond-1.json",
+     "image": "grown-pond-1.webp",
+     "w": 828,
+     "h": 1160,
+     "kb": 255,
+     "memMB": 3.66
     },
     {
-     "group": "lavka",
-     "file": "lavka-0.json",
-     "image": "lavka-0.webp",
-     "w": 960,
-     "h": 1316,
-     "kb": 330,
-     "memMB": 4.82
+     "group": "lavka-set",
+     "file": "lavka-set-0.json",
+     "image": "lavka-set-0.webp",
+     "w": 632,
+     "h": 1092,
+     "kb": 222,
+     "memMB": 2.63
+    },
+    {
+     "group": "hog-0",
+     "file": "hog-0-0.json",
+     "image": "hog-0-0.webp",
+     "w": 512,
+     "h": 508,
+     "kb": 90,
+     "memMB": 0.99
+    },
+    {
+     "group": "hog-1",
+     "file": "hog-1-0.json",
+     "image": "hog-1-0.webp",
+     "w": 512,
+     "h": 508,
+     "kb": 91,
+     "memMB": 0.99
+    },
+    {
+     "group": "hog-2",
+     "file": "hog-2-0.json",
+     "image": "hog-2-0.webp",
+     "w": 512,
+     "h": 508,
+     "kb": 90,
+     "memMB": 0.99
+    },
+    {
+     "group": "bear-0",
+     "file": "bear-0-0.json",
+     "image": "bear-0-0.webp",
+     "w": 512,
+     "h": 604,
+     "kb": 71,
+     "memMB": 1.18
+    },
+    {
+     "group": "bear-1",
+     "file": "bear-1-0.json",
+     "image": "bear-1-0.webp",
+     "w": 512,
+     "h": 604,
+     "kb": 70,
+     "memMB": 1.18
+    },
+    {
+     "group": "bear-2",
+     "file": "bear-2-0.json",
+     "image": "bear-2-0.webp",
+     "w": 512,
+     "h": 604,
+     "kb": 71,
+     "memMB": 1.18
+    },
+    {
+     "group": "frog-0",
+     "file": "frog-0-0.json",
+     "image": "frog-0-0.webp",
+     "w": 576,
+     "h": 608,
+     "kb": 94,
+     "memMB": 1.34
+    },
+    {
+     "group": "frog-1",
+     "file": "frog-1-0.json",
+     "image": "frog-1-0.webp",
+     "w": 576,
+     "h": 608,
+     "kb": 94,
+     "memMB": 1.34
+    },
+    {
+     "group": "frog-2",
+     "file": "frog-2-0.json",
+     "image": "frog-2-0.webp",
+     "w": 576,
+     "h": 608,
+     "kb": 94,
+     "memMB": 1.34
     }
    ],
-   "sheetsKB": 5133,
-   "sheetsMemMB": 94.7,
+   "sheetsKB": 5965,
+   "sheetsMemMB": 106.4,
    "groundTiles": 88,
    "groundKB": 1690,
    "groundTileKB": 19,
    "groundTileMemMB": 1.4,
    "groundAllMemMB": 123.2,
-   "grainKB": 399,
-   "grainMemMB": 0.56,
    "uiKB": 2097
   }
  }
