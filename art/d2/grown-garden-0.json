@@ -1,0 +1,782 @@
+{
+ "frames": {
+  "garden2/earth": {
+   "frame": {
+    "x": 0,
+    "y": 532,
+    "w": 638,
+    "h": 210
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 638,
+    "h": 210
+   },
+   "sourceSize": {
+    "w": 638,
+    "h": 210
+   },
+   "anchor": {
+    "x": 0.4953,
+    "y": 0.85714
+   }
+  },
+  "garden2/paling": {
+   "frame": {
+    "x": 0,
+    "y": 1232,
+    "w": 344,
+    "h": 76
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 344,
+    "h": 76
+   },
+   "sourceSize": {
+    "w": 344,
+    "h": 76
+   },
+   "anchor": {
+    "x": 0.05233,
+    "y": 4.26316
+   }
+  },
+  "garden2/trellis": {
+   "frame": {
+    "x": 492,
+    "y": 318,
+    "w": 142,
+    "h": 166
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 142,
+    "h": 166
+   },
+   "sourceSize": {
+    "w": 142,
+    "h": 166
+   },
+   "anchor": {
+    "x": -0.05634,
+    "y": 2.27711
+   }
+  },
+  "garden2/scarecrow": {
+   "frame": {
+    "x": 282,
+    "y": 318,
+    "w": 130,
+    "h": 182
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 130,
+    "h": 182
+   },
+   "sourceSize": {
+    "w": 130,
+    "h": 182
+   },
+   "anchor": {
+    "x": -0.84615,
+    "y": 2.18681
+   }
+  },
+  "garden2/patch1": {
+   "frame": {
+    "x": 0,
+    "y": 1030,
+    "w": 302,
+    "h": 102
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 302,
+    "h": 102
+   },
+   "sourceSize": {
+    "w": 302,
+    "h": 102
+   },
+   "anchor": {
+    "x": -0.05298,
+    "y": 2.45098
+   }
+  },
+  "garden2/giant": {
+   "frame": {
+    "x": 320,
+    "y": 896,
+    "w": 130,
+    "h": 128
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 130,
+    "h": 128
+   },
+   "sourceSize": {
+    "w": 130,
+    "h": 128
+   },
+   "anchor": {
+    "x": -1.43077,
+    "y": 2.34375
+   }
+  },
+  "garden2/glass": {
+   "frame": {
+    "x": 294,
+    "y": 0,
+    "w": 290,
+    "h": 234
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 290,
+    "h": 234
+   },
+   "sourceSize": {
+    "w": 290,
+    "h": 234
+   },
+   "anchor": {
+    "x": 1.08276,
+    "y": 1.31624
+   }
+  },
+  "garden2/seedlings": {
+   "frame": {
+    "x": 0,
+    "y": 744,
+    "w": 218,
+    "h": 150
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 218,
+    "h": 150
+   },
+   "sourceSize": {
+    "w": 218,
+    "h": 150
+   },
+   "anchor": {
+    "x": 1.3578,
+    "y": 1.62667
+   }
+  },
+  "garden2/braids": {
+   "frame": {
+    "x": 248,
+    "y": 1134,
+    "w": 218,
+    "h": 80
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 218,
+    "h": 80
+   },
+   "sourceSize": {
+    "w": 218,
+    "h": 80
+   },
+   "anchor": {
+    "x": 1.30275,
+    "y": 3.55
+   }
+  },
+  "garden2/posts": {
+   "frame": {
+    "x": 0,
+    "y": 318,
+    "w": 280,
+    "h": 212
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 280,
+    "h": 212
+   },
+   "sourceSize": {
+    "w": 280,
+    "h": 212
+   },
+   "anchor": {
+    "x": 1.11429,
+    "y": 1.39623
+   }
+  },
+  "garden2/roof": {
+   "frame": {
+    "x": 304,
+    "y": 1030,
+    "w": 304,
+    "h": 100
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 304,
+    "h": 100
+   },
+   "sourceSize": {
+    "w": 304,
+    "h": 100
+   },
+   "anchor": {
+    "x": 1.06579,
+    "y": 3.68
+   }
+  },
+  "garden2/sign": {
+   "frame": {
+    "x": 202,
+    "y": 1310,
+    "w": 160,
+    "h": 56
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 160,
+    "h": 56
+   },
+   "sourceSize": {
+    "w": 160,
+    "h": 56
+   },
+   "anchor": {
+    "x": 1.525,
+    "y": 7.21429
+   }
+  },
+  "garden2/butt": {
+   "frame": {
+    "x": 414,
+    "y": 318,
+    "w": 76,
+    "h": 172
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 76,
+    "h": 172
+   },
+   "sourceSize": {
+    "w": 76,
+    "h": 172
+   },
+   "anchor": {
+    "x": 0.60526,
+    "y": 1.69767
+   }
+  },
+  "garden2/patch2": {
+   "frame": {
+    "x": 0,
+    "y": 896,
+    "w": 318,
+    "h": 132
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 318,
+    "h": 132
+   },
+   "sourceSize": {
+    "w": 318,
+    "h": 132
+   },
+   "anchor": {
+    "x": 0,
+    "y": 1.10606
+   }
+  },
+  "garden2/hamper": {
+   "frame": {
+    "x": 534,
+    "y": 744,
+    "w": 100,
+    "h": 88
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 88
+   },
+   "sourceSize": {
+    "w": 100,
+    "h": 88
+   },
+   "anchor": {
+    "x": -0.22,
+    "y": 0.65909
+   }
+  },
+  "garden2/crates": {
+   "frame": {
+    "x": 346,
+    "y": 1232,
+    "w": 104,
+    "h": 68
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 104,
+    "h": 68
+   },
+   "sourceSize": {
+    "w": 104,
+    "h": 68
+   },
+   "anchor": {
+    "x": -1.13462,
+    "y": 0.5
+   }
+  },
+  "garden2/marigolds": {
+   "frame": {
+    "x": 364,
+    "y": 1310,
+    "w": 108,
+    "h": 50
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 108,
+    "h": 50
+   },
+   "sourceSize": {
+    "w": 108,
+    "h": 50
+   },
+   "anchor": {
+    "x": -1.98148,
+    "y": 0.68
+   }
+  },
+  "garden2/scaffold": {
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 292,
+    "h": 316
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 292,
+    "h": 316
+   },
+   "sourceSize": {
+    "w": 292,
+    "h": 316
+   },
+   "anchor": {
+    "x": 1.08219,
+    "y": 1.22152
+   }
+  },
+  "garden2/stack": {
+   "frame": {
+    "x": 0,
+    "y": 1310,
+    "w": 200,
+    "h": 66
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 66
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 66
+   },
+   "anchor": {
+    "x": -0.44,
+    "y": -0.57576
+   }
+  },
+  "garden2/panes": {
+   "frame": {
+    "x": 452,
+    "y": 896,
+    "w": 126,
+    "h": 94
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 94
+   },
+   "sourceSize": {
+    "w": 126,
+    "h": 94
+   },
+   "anchor": {
+    "x": -0.38095,
+    "y": 0.70213
+   }
+  },
+  "garden2/planking": {
+   "frame": {
+    "x": 468,
+    "y": 1134,
+    "w": 154,
+    "h": 72
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 154,
+    "h": 72
+   },
+   "sourceSize": {
+    "w": 154,
+    "h": 72
+   },
+   "anchor": {
+    "x": -1.06494,
+    "y": 0.66667
+   }
+  },
+  "garden2/place-back": {
+   "frame": {
+    "x": 220,
+    "y": 744,
+    "w": 312,
+    "h": 146
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 312,
+    "h": 146
+   },
+   "sourceSize": {
+    "w": 312,
+    "h": 146
+   },
+   "anchor": {
+    "x": 0.52564,
+    "y": 0.84932
+   }
+  },
+  "garden2/place-front": {
+   "frame": {
+    "x": 0,
+    "y": 1134,
+    "w": 246,
+    "h": 96
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 246,
+    "h": 96
+   },
+   "sourceSize": {
+    "w": 246,
+    "h": 96
+   },
+   "anchor": {
+    "x": 0.46341,
+    "y": 0.89583
+   }
+  },
+  "garden2/place-hat": {
+   "frame": {
+    "x": 512,
+    "y": 1310,
+    "w": 68,
+    "h": 42
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 68,
+    "h": 42
+   },
+   "sourceSize": {
+    "w": 68,
+    "h": 42
+   },
+   "anchor": {
+    "x": 2.61765,
+    "y": 2.2381
+   }
+  },
+  "picker/shadow": {
+   "frame": {
+    "x": 88,
+    "y": 1378,
+    "w": 92,
+    "h": 20
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 92,
+    "h": 20
+   },
+   "sourceSize": {
+    "w": 92,
+    "h": 20
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.475
+   }
+  },
+  "picker/body": {
+   "frame": {
+    "x": 452,
+    "y": 1232,
+    "w": 76,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 76,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 76,
+    "h": 64
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.84375
+   }
+  },
+  "picker/hat": {
+   "frame": {
+    "x": 0,
+    "y": 1378,
+    "w": 86,
+    "h": 38
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 86,
+    "h": 38
+   },
+   "sourceSize": {
+    "w": 86,
+    "h": 38
+   },
+   "anchor": {
+    "x": 0.48837,
+    "y": 1.68421
+   }
+  },
+  "picker/basket": {
+   "frame": {
+    "x": 530,
+    "y": 1232,
+    "w": 62,
+    "h": 56
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 62,
+    "h": 56
+   },
+   "sourceSize": {
+    "w": 62,
+    "h": 56
+   },
+   "anchor": {
+    "x": 0.54839,
+    "y": 0.33929
+   }
+  },
+  "picker/carrot": {
+   "frame": {
+    "x": 586,
+    "y": 0,
+    "w": 34,
+    "h": 66
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 34,
+    "h": 66
+   },
+   "sourceSize": {
+    "w": 34,
+    "h": 66
+   },
+   "anchor": {
+    "x": 0.47059,
+    "y": 0.37879
+   }
+  },
+  "picker/rad1": {
+   "frame": {
+    "x": 580,
+    "y": 896,
+    "w": 34,
+    "h": 46
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 34,
+    "h": 46
+   },
+   "sourceSize": {
+    "w": 34,
+    "h": 46
+   },
+   "anchor": {
+    "x": 0.55882,
+    "y": 0.56522
+   }
+  },
+  "picker/rad2": {
+   "frame": {
+    "x": 594,
+    "y": 1232,
+    "w": 36,
+    "h": 44
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 36,
+    "h": 44
+   },
+   "sourceSize": {
+    "w": 36,
+    "h": 44
+   },
+   "anchor": {
+    "x": 0.41667,
+    "y": 0.54545
+   }
+  },
+  "picker/rad3": {
+   "frame": {
+    "x": 474,
+    "y": 1310,
+    "w": 36,
+    "h": 44
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 36,
+    "h": 44
+   },
+   "sourceSize": {
+    "w": 36,
+    "h": 44
+   },
+   "anchor": {
+    "x": 0.38889,
+    "y": 0.59091
+   }
+  }
+ },
+ "meta": {
+  "app": "little-by-little tools/bake.cjs",
+  "image": "grown-garden-0.webp",
+  "format": "RGBA8888",
+  "size": {
+   "w": 640,
+   "h": 1420
+  },
+  "scale": "2"
+ }
+}

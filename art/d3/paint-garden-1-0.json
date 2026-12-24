@@ -1,0 +1,38 @@
+{
+ "frames": {
+  "garden2/paint-1": {
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 459,
+    "h": 150
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 459,
+    "h": 150
+   },
+   "sourceSize": {
+    "w": 459,
+    "h": 150
+   },
+   "anchor": {
+    "x": 1.06536,
+    "y": 3.68
+   }
+  }
+ },
+ "meta": {
+  "app": "little-by-little tools/bake.cjs",
+  "image": "paint-garden-1-0.webp",
+  "format": "RGBA8888",
+  "size": {
+   "w": 464,
+   "h": 152
+  },
+  "scale": "3"
+ }
+}

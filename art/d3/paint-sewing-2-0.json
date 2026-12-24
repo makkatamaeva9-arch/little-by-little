@@ -1,0 +1,38 @@
+{
+ "frames": {
+  "sewing2/paint-2": {
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 552,
+    "h": 168
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 552,
+    "h": 168
+   },
+   "sourceSize": {
+    "w": 552,
+    "h": 168
+   },
+   "anchor": {
+    "x": 0.11957,
+    "y": 3.25
+   }
+  }
+ },
+ "meta": {
+  "app": "little-by-little tools/bake.cjs",
+  "image": "paint-sewing-2-0.webp",
+  "format": "RGBA8888",
+  "size": {
+   "w": 556,
+   "h": 172
+  },
+  "scale": "3"
+ }
+}

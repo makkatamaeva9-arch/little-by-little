@@ -1,0 +1,38 @@
+{
+ "frames": {
+  "pottery2/paint-3": {
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 528,
+    "h": 147
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 528,
+    "h": 147
+   },
+   "sourceSize": {
+    "w": 528,
+    "h": 147
+   },
+   "anchor": {
+    "x": 0.92045,
+    "y": 3.69388
+   }
+  }
+ },
+ "meta": {
+  "app": "little-by-little tools/bake.cjs",
+  "image": "paint-pottery-3-0.webp",
+  "format": "RGBA8888",
+  "size": {
+   "w": 532,
+   "h": 152
+  },
+  "scale": "3"
+ }
+}

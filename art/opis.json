@@ -195,6 +195,141 @@
     "3": 0.3
    }
   },
+  "picker-0": {
+   "title": "Заяц-сборщик, помощник огорода, масть «рыжий»: части, отличные от других мастей",
+   "sheets": {
+    "2": [
+     "picker-0-0.json"
+    ],
+    "3": [
+     "picker-0-0.json"
+    ]
+   },
+   "memMB": {
+    "2": 0.1,
+    "3": 0.3
+   }
+  },
+  "picker-1": {
+   "title": "Заяц-сборщик, помощник огорода, масть «шоколадный»: части, отличные от других мастей",
+   "sheets": {
+    "2": [
+     "picker-1-0.json"
+    ],
+    "3": [
+     "picker-1-0.json"
+    ]
+   },
+   "memMB": {
+    "2": 0.1,
+    "3": 0.3
+   }
+  },
+  "picker-2": {
+   "title": "Заяц-сборщик, помощник огорода, масть «пятнистый»: части, отличные от других мастей",
+   "sheets": {
+    "2": [
+     "picker-2-0.json"
+    ],
+    "3": [
+     "picker-2-0.json"
+    ]
+   },
+   "memMB": {
+    "2": 0.1,
+    "3": 0.3
+   }
+  },
+  "stoker-0": {
+   "title": "Барсук-обжигальщик, помощник гончарни, масть «рыжий»: части, отличные от других мастей",
+   "sheets": {
+    "2": [
+     "stoker-0-0.json"
+    ],
+    "3": [
+     "stoker-0-0.json"
+    ]
+   },
+   "memMB": {
+    "2": 0.1,
+    "3": 0.3
+   }
+  },
+  "stoker-1": {
+   "title": "Барсук-обжигальщик, помощник гончарни, масть «шоколадный»: части, отличные от других мастей",
+   "sheets": {
+    "2": [
+     "stoker-1-0.json"
+    ],
+    "3": [
+     "stoker-1-0.json"
+    ]
+   },
+   "memMB": {
+    "2": 0.1,
+    "3": 0.3
+   }
+  },
+  "stoker-2": {
+   "title": "Барсук-обжигальщик, помощник гончарни, масть «медовый»: части, отличные от других мастей",
+   "sheets": {
+    "2": [
+     "stoker-2-0.json"
+    ],
+    "3": [
+     "stoker-2-0.json"
+    ]
+   },
+   "memMB": {
+    "2": 0.1,
+    "3": 0.3
+   }
+  },
+  "tailor-0": {
+   "title": "Енот-портной, помощник швейной, масть «коричный»: части, отличные от других мастей",
+   "sheets": {
+    "2": [
+     "tailor-0-0.json"
+    ],
+    "3": [
+     "tailor-0-0.json"
+    ]
+   },
+   "memMB": {
+    "2": 0.1,
+    "3": 0.3
+   }
+  },
+  "tailor-1": {
+   "title": "Енот-портной, помощник швейной, масть «дымчатый»: части, отличные от других мастей",
+   "sheets": {
+    "2": [
+     "tailor-1-0.json"
+    ],
+    "3": [
+     "tailor-1-0.json"
+    ]
+   },
+   "memMB": {
+    "2": 0.1,
+    "3": 0.3
+   }
+  },
+  "tailor-2": {
+   "title": "Енот-портной, помощник швейной, масть «сливочный»: части, отличные от других мастей",
+   "sheets": {
+    "2": [
+     "tailor-2-0.json"
+    ],
+    "3": [
+     "tailor-2-0.json"
+    ]
+   },
+   "memMB": {
+    "2": 0.1,
+    "3": 0.3
+   }
+  },
   "paint-bakery-1": {
    "title": "Цвет крыши или навеса из лавки (bakery, 1): грузится, когда куплен",
    "sheets": {
@@ -373,6 +508,141 @@
    "memMB": {
     "2": 0.1,
     "3": 0.3
+   }
+  },
+  "paint-garden-1": {
+   "title": "Цвет крыши или навеса из лавки (garden, 1): грузится, когда куплен",
+   "sheets": {
+    "2": [
+     "paint-garden-1-0.json"
+    ],
+    "3": [
+     "paint-garden-1-0.json"
+    ]
+   },
+   "memMB": {
+    "2": 0.1,
+    "3": 0.3
+   }
+  },
+  "paint-garden-2": {
+   "title": "Цвет крыши или навеса из лавки (garden, 2): грузится, когда куплен",
+   "sheets": {
+    "2": [
+     "paint-garden-2-0.json"
+    ],
+    "3": [
+     "paint-garden-2-0.json"
+    ]
+   },
+   "memMB": {
+    "2": 0.1,
+    "3": 0.3
+   }
+  },
+  "paint-garden-3": {
+   "title": "Цвет крыши или навеса из лавки (garden, 3): грузится, когда куплен",
+   "sheets": {
+    "2": [
+     "paint-garden-3-0.json"
+    ],
+    "3": [
+     "paint-garden-3-0.json"
+    ]
+   },
+   "memMB": {
+    "2": 0.1,
+    "3": 0.3
+   }
+  },
+  "paint-pottery-1": {
+   "title": "Цвет крыши или навеса из лавки (pottery, 1): грузится, когда куплен",
+   "sheets": {
+    "2": [
+     "paint-pottery-1-0.json"
+    ],
+    "3": [
+     "paint-pottery-1-0.json"
+    ]
+   },
+   "memMB": {
+    "2": 0.1,
+    "3": 0.3
+   }
+  },
+  "paint-pottery-2": {
+   "title": "Цвет крыши или навеса из лавки (pottery, 2): грузится, когда куплен",
+   "sheets": {
+    "2": [
+     "paint-pottery-2-0.json"
+    ],
+    "3": [
+     "paint-pottery-2-0.json"
+    ]
+   },
+   "memMB": {
+    "2": 0.1,
+    "3": 0.3
+   }
+  },
+  "paint-pottery-3": {
+   "title": "Цвет крыши или навеса из лавки (pottery, 3): грузится, когда куплен",
+   "sheets": {
+    "2": [
+     "paint-pottery-3-0.json"
+    ],
+    "3": [
+     "paint-pottery-3-0.json"
+    ]
+   },
+   "memMB": {
+    "2": 0.1,
+    "3": 0.3
+   }
+  },
+  "paint-sewing-1": {
+   "title": "Цвет крыши или навеса из лавки (sewing, 1): грузится, когда куплен",
+   "sheets": {
+    "2": [
+     "paint-sewing-1-0.json"
+    ],
+    "3": [
+     "paint-sewing-1-0.json"
+    ]
+   },
+   "memMB": {
+    "2": 0.2,
+    "3": 0.4
+   }
+  },
+  "paint-sewing-2": {
+   "title": "Цвет крыши или навеса из лавки (sewing, 2): грузится, когда куплен",
+   "sheets": {
+    "2": [
+     "paint-sewing-2-0.json"
+    ],
+    "3": [
+     "paint-sewing-2-0.json"
+    ]
+   },
+   "memMB": {
+    "2": 0.2,
+    "3": 0.4
+   }
+  },
+  "paint-sewing-3": {
+   "title": "Цвет крыши или навеса из лавки (sewing, 3): грузится, когда куплен",
+   "sheets": {
+    "2": [
+     "paint-sewing-3-0.json"
+    ],
+    "3": [
+     "paint-sewing-3-0.json"
+    ]
+   },
+   "memMB": {
+    "2": 0.2,
+    "3": 0.4
    }
   },
   "poljana": {
@@ -574,6 +844,69 @@
     "3": 2.6
    }
   },
+  "grown-garden": {
+   "title": "Этап 2 «Хутор»: огород 4–6 уровня, его леса и материалы, заяц-сборщик (общее для мастей) и его место сна",
+   "sheets": {
+    "2": [
+     "grown-garden-0.json"
+    ],
+    "3": [
+     "grown-garden-0.json",
+     "grown-garden-1.json"
+    ]
+   },
+   "memMB": {
+    "2": 3.5,
+    "3": 7.8
+   }
+  },
+  "grown-pottery": {
+   "title": "Этап 2 «Хутор»: гончарня 4–6 уровня, её леса и материалы, барсук-обжигальщик (общее для мастей) и его место сна",
+   "sheets": {
+    "2": [
+     "grown-pottery-0.json"
+    ],
+    "3": [
+     "grown-pottery-0.json",
+     "grown-pottery-1.json"
+    ]
+   },
+   "memMB": {
+    "2": 3.4,
+    "3": 7.5
+   }
+  },
+  "grown-sewing": {
+   "title": "Этап 2 «Хутор»: швейная 4–6 уровня, её леса и материалы, бельё на верёвке, енот-портной (общее для мастей) и его место сна",
+   "sheets": {
+    "2": [
+     "grown-sewing-0.json"
+    ],
+    "3": [
+     "grown-sewing-0.json",
+     "grown-sewing-1.json"
+    ]
+   },
+   "memMB": {
+    "2": 3.8,
+    "3": 8.5
+   }
+  },
+  "quiet-set": {
+   "title": "Этап 2 «Хутор»: тишина и починка — шторки, покрывало, ставни, заслонка, трава на тропе, погасшие стёкла, дощечки, значок молотка",
+   "sheets": {
+    "2": [
+     "quiet-set-0.json"
+    ],
+    "3": [
+     "quiet-set-0.json"
+    ]
+   },
+   "memMB": {
+    "2": 0.3,
+    "3": 0.6
+   }
+  },
   "hog-0": {
    "title": "Ёж-плотник, масть «бурый», и его место сна — для мастерской 4–6 уровня: копии картинок группы вида, без слоёв уровней 1–3",
    "sheets": {
@@ -707,6 +1040,141 @@
    "memMB": {
     "2": 0.7,
     "3": 1.3
+   }
+  },
+  "hare-0": {
+   "title": "Заяц-огородник, масть «серый», и его место сна — для мастерской 4–6 уровня: копии картинок группы вида, без слоёв уровней 1–3",
+   "sheets": {
+    "2": [
+     "hare-0-0.json"
+    ],
+    "3": [
+     "hare-0-0.json"
+    ]
+   },
+   "memMB": {
+    "2": 0.7,
+    "3": 1.3
+   }
+  },
+  "hare-1": {
+   "title": "Заяц-огородник, масть «русак», и его место сна — для мастерской 4–6 уровня: копии картинок группы вида, без слоёв уровней 1–3",
+   "sheets": {
+    "2": [
+     "hare-1-0.json"
+    ],
+    "3": [
+     "hare-1-0.json"
+    ]
+   },
+   "memMB": {
+    "2": 0.7,
+    "3": 1.3
+   }
+  },
+  "hare-2": {
+   "title": "Заяц-огородник, масть «беляк», и его место сна — для мастерской 4–6 уровня: копии картинок группы вида, без слоёв уровней 1–3",
+   "sheets": {
+    "2": [
+     "hare-2-0.json"
+    ],
+    "3": [
+     "hare-2-0.json"
+    ]
+   },
+   "memMB": {
+    "2": 0.7,
+    "3": 1.3
+   }
+  },
+  "badger-0": {
+   "title": "Барсук-гончар, масть «серый», и его место сна — для мастерской 4–6 уровня: копии картинок группы вида, без слоёв уровней 1–3",
+   "sheets": {
+    "2": [
+     "badger-0-0.json"
+    ],
+    "3": [
+     "badger-0-0.json"
+    ]
+   },
+   "memMB": {
+    "2": 0.8,
+    "3": 1.6
+   }
+  },
+  "badger-1": {
+   "title": "Барсук-гончар, масть «бурый», и его место сна — для мастерской 4–6 уровня: копии картинок группы вида, без слоёв уровней 1–3",
+   "sheets": {
+    "2": [
+     "badger-1-0.json"
+    ],
+    "3": [
+     "badger-1-0.json"
+    ]
+   },
+   "memMB": {
+    "2": 0.8,
+    "3": 1.6
+   }
+  },
+  "badger-2": {
+   "title": "Барсук-гончар, масть «седой», и его место сна — для мастерской 4–6 уровня: копии картинок группы вида, без слоёв уровней 1–3",
+   "sheets": {
+    "2": [
+     "badger-2-0.json"
+    ],
+    "3": [
+     "badger-2-0.json"
+    ]
+   },
+   "memMB": {
+    "2": 0.8,
+    "3": 1.6
+   }
+  },
+  "raccoon-0": {
+   "title": "Енот-портной, масть «серый», и его место сна — для мастерской 4–6 уровня: копии картинок группы вида, без слоёв уровней 1–3",
+   "sheets": {
+    "2": [
+     "raccoon-0-0.json"
+    ],
+    "3": [
+     "raccoon-0-0.json"
+    ]
+   },
+   "memMB": {
+    "2": 0.4,
+    "3": 0.9
+   }
+  },
+  "raccoon-1": {
+   "title": "Енот-портной, масть «рыжеватый», и его место сна — для мастерской 4–6 уровня: копии картинок группы вида, без слоёв уровней 1–3",
+   "sheets": {
+    "2": [
+     "raccoon-1-0.json"
+    ],
+    "3": [
+     "raccoon-1-0.json"
+    ]
+   },
+   "memMB": {
+    "2": 0.4,
+    "3": 0.9
+   }
+  },
+  "raccoon-2": {
+   "title": "Енот-портной, масть «светлый», и его место сна — для мастерской 4–6 уровня: копии картинок группы вида, без слоёв уровней 1–3",
+   "sheets": {
+    "2": [
+     "raccoon-2-0.json"
+    ],
+    "3": [
+     "raccoon-2-0.json"
+    ]
+   },
+   "memMB": {
+    "2": 0.4,
+    "3": 0.9
    }
   }
  },
@@ -4027,6 +4495,162 @@
        0,
        0
       ]
+     },
+     {
+      "name": "2/earth",
+      "frame": "garden2/earth",
+      "z": 6,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/paling",
+      "frame": "garden2/paling",
+      "z": 7,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/trellis",
+      "frame": "garden2/trellis",
+      "z": 8,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/scarecrow",
+      "frame": "garden2/scarecrow",
+      "z": 9,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/patch1",
+      "frame": "garden2/patch1",
+      "z": 10,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/giant",
+      "frame": "garden2/giant",
+      "z": 11,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/glass",
+      "frame": "garden2/glass",
+      "z": 12,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/seedlings",
+      "frame": "garden2/seedlings",
+      "z": 13,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/braids",
+      "frame": "garden2/braids",
+      "z": 14,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/posts",
+      "frame": "garden2/posts",
+      "z": 15,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/roof",
+      "frame": "garden2/roof",
+      "z": 16,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/sign",
+      "frame": "garden2/sign",
+      "z": 17,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/butt",
+      "frame": "garden2/butt",
+      "z": 18,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/patch2",
+      "frame": "garden2/patch2",
+      "z": 19,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/hamper",
+      "frame": "garden2/hamper",
+      "z": 20,
+      "at": [
+       0,
+       0
+      ],
+      "front": true
+     },
+     {
+      "name": "2/crates",
+      "frame": "garden2/crates",
+      "z": 21,
+      "at": [
+       0,
+       0
+      ],
+      "front": true
+     },
+     {
+      "name": "2/marigolds",
+      "frame": "garden2/marigolds",
+      "z": 22,
+      "at": [
+       0,
+       0
+      ],
+      "front": true
      }
     ],
     "levels": {
@@ -4049,6 +4673,51 @@
       "shovel",
       "bed3",
       "bed4"
+     ],
+     "4": [
+      "2/earth",
+      "2/paling",
+      "2/patch1",
+      "2/glass",
+      "2/seedlings",
+      "2/posts",
+      "2/roof",
+      "2/patch2",
+      "2/hamper"
+     ],
+     "5": [
+      "2/earth",
+      "2/paling",
+      "2/trellis",
+      "2/patch1",
+      "2/glass",
+      "2/seedlings",
+      "2/braids",
+      "2/posts",
+      "2/roof",
+      "2/butt",
+      "2/patch2",
+      "2/hamper",
+      "2/crates"
+     ],
+     "6": [
+      "2/earth",
+      "2/paling",
+      "2/trellis",
+      "2/scarecrow",
+      "2/patch1",
+      "2/giant",
+      "2/glass",
+      "2/seedlings",
+      "2/braids",
+      "2/posts",
+      "2/roof",
+      "2/sign",
+      "2/butt",
+      "2/patch2",
+      "2/hamper",
+      "2/crates",
+      "2/marigolds"
      ]
     },
     "build": {
@@ -4087,6 +4756,121 @@
        {
         "level": 3
        }
+      ],
+      "4": [
+       {
+        "show": 3,
+        "add": [
+         "scaffold",
+         "stack"
+        ]
+       },
+       {
+        "show": 3,
+        "add": [
+         "scaffold",
+         "stack",
+         "panes"
+        ]
+       },
+       {
+        "show": 3,
+        "add": [
+         "scaffold",
+         "stack",
+         "panes",
+         "planking"
+        ]
+       },
+       {
+        "level": 4
+       }
+      ],
+      "5": [
+       {
+        "show": 4,
+        "add": [
+         "scaffold2",
+         "stack2"
+        ]
+       },
+       {
+        "show": 4,
+        "add": [
+         "scaffold2",
+         "stack2",
+         "2/trellis"
+        ]
+       },
+       {
+        "show": 4,
+        "add": [
+         "scaffold2",
+         "stack2",
+         "2/trellis",
+         "2/butt"
+        ]
+       },
+       {
+        "level": 5
+       }
+      ],
+      "6": [
+       {
+        "show": 5,
+        "add": [
+         "scaffold2",
+         "stack2"
+        ]
+       },
+       {
+        "show": 5,
+        "add": [
+         "scaffold2",
+         "stack2",
+         "2/scarecrow"
+        ]
+       },
+       {
+        "show": 5,
+        "add": [
+         "scaffold2",
+         "stack2",
+         "2/scarecrow",
+         "2/giant"
+        ]
+       },
+       {
+        "level": 6
+       }
+      ]
+     },
+     "look2": {
+      "group": "grown-garden",
+      "scaffold": {
+       "frame": "garden2/scaffold",
+       "perch": [
+        -58,
+        -167.5
+       ]
+      },
+      "stack": {
+       "frame": "garden2/stack"
+      },
+      "goods": [
+       {
+        "name": "panes",
+        "frame": "garden2/panes"
+       },
+       {
+        "name": "planking",
+        "frame": "garden2/planking"
+       }
+      ],
+      "masters": [
+       "hare-0",
+       "hare-1",
+       "hare-2"
       ]
      }
     },
@@ -4096,6 +4880,10 @@
       "at": [
        -18,
        -10
+      ],
+      "look2": [
+       -28,
+       -10.25
       ]
      }
     ],
@@ -4187,6 +4975,164 @@
        0,
        0
       ]
+     },
+     {
+      "name": "2/ground",
+      "frame": "pottery2/ground",
+      "z": 7,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/logpile",
+      "frame": "pottery2/logpile",
+      "z": 8,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/room",
+      "frame": "pottery2/room",
+      "z": 9,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/racks",
+      "frame": "pottery2/racks",
+      "z": 10,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/wares",
+      "frame": "pottery2/wares",
+      "z": 11,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/bench",
+      "frame": "pottery2/bench",
+      "z": 12,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/turntable",
+      "frame": "pottery2/turntable",
+      "z": 13,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/posts",
+      "frame": "pottery2/posts",
+      "z": 14,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/roof",
+      "frame": "pottery2/roof",
+      "z": 15,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/sign",
+      "frame": "pottery2/sign",
+      "z": 16,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/oven",
+      "frame": "pottery2/oven",
+      "z": 17,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/mosaic",
+      "frame": "pottery2/mosaic",
+      "z": 18,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/claybin",
+      "frame": "pottery2/claybin",
+      "z": 19,
+      "at": [
+       0,
+       0
+      ],
+      "front": true
+     },
+     {
+      "name": "2/paintdesk",
+      "frame": "pottery2/paintdesk",
+      "z": 20,
+      "at": [
+       0,
+       0
+      ],
+      "front": true
+     },
+     {
+      "name": "2/blooms",
+      "frame": "pottery2/blooms",
+      "z": 21,
+      "at": [
+       0,
+       0
+      ],
+      "front": true
+     },
+     {
+      "name": "2/rawboard",
+      "frame": "pottery2/rawboard",
+      "z": 22,
+      "at": [
+       0,
+       0
+      ],
+      "front": true
+     },
+     {
+      "name": "2/cascade",
+      "frame": "pottery2/cascade",
+      "z": 23,
+      "at": [
+       0,
+       0
+      ],
+      "front": true
      }
     ],
     "levels": {
@@ -4211,6 +5157,52 @@
       "claybox",
       "pots",
       "wheel"
+     ],
+     "4": [
+      "2/ground",
+      "2/room",
+      "2/racks",
+      "2/bench",
+      "2/turntable",
+      "2/posts",
+      "2/roof",
+      "2/oven",
+      "2/claybin",
+      "2/rawboard"
+     ],
+     "5": [
+      "2/ground",
+      "2/logpile",
+      "2/room",
+      "2/racks",
+      "2/wares",
+      "2/bench",
+      "2/turntable",
+      "2/posts",
+      "2/roof",
+      "2/oven",
+      "2/claybin",
+      "2/paintdesk",
+      "2/rawboard"
+     ],
+     "6": [
+      "2/ground",
+      "2/logpile",
+      "2/room",
+      "2/racks",
+      "2/wares",
+      "2/bench",
+      "2/turntable",
+      "2/posts",
+      "2/roof",
+      "2/sign",
+      "2/oven",
+      "2/mosaic",
+      "2/claybin",
+      "2/paintdesk",
+      "2/blooms",
+      "2/rawboard",
+      "2/cascade"
      ]
     },
     "build": {
@@ -4249,6 +5241,121 @@
        {
         "level": 3
        }
+      ],
+      "4": [
+       {
+        "show": 3,
+        "add": [
+         "scaffold",
+         "stack"
+        ]
+       },
+       {
+        "show": 3,
+        "add": [
+         "scaffold",
+         "stack",
+         "bricks"
+        ]
+       },
+       {
+        "show": 3,
+        "add": [
+         "scaffold",
+         "stack",
+         "bricks",
+         "tiles"
+        ]
+       },
+       {
+        "level": 4
+       }
+      ],
+      "5": [
+       {
+        "show": 4,
+        "add": [
+         "scaffold2",
+         "stack2"
+        ]
+       },
+       {
+        "show": 4,
+        "add": [
+         "scaffold2",
+         "stack2",
+         "2/logpile"
+        ]
+       },
+       {
+        "show": 4,
+        "add": [
+         "scaffold2",
+         "stack2",
+         "2/logpile",
+         "2/paintdesk"
+        ]
+       },
+       {
+        "level": 5
+       }
+      ],
+      "6": [
+       {
+        "show": 5,
+        "add": [
+         "scaffold2",
+         "stack2"
+        ]
+       },
+       {
+        "show": 5,
+        "add": [
+         "scaffold2",
+         "stack2",
+         "2/cascade"
+        ]
+       },
+       {
+        "show": 5,
+        "add": [
+         "scaffold2",
+         "stack2",
+         "2/cascade",
+         "2/mosaic"
+        ]
+       },
+       {
+        "level": 6
+       }
+      ]
+     },
+     "look2": {
+      "group": "grown-pottery",
+      "scaffold": {
+       "frame": "pottery2/scaffold",
+       "perch": [
+        -32,
+        -167.5
+       ]
+      },
+      "stack": {
+       "frame": "pottery2/stack"
+      },
+      "goods": [
+       {
+        "name": "bricks",
+        "frame": "pottery2/bricks"
+       },
+       {
+        "name": "tiles",
+        "frame": "pottery2/tiles"
+       }
+      ],
+      "masters": [
+       "badger-0",
+       "badger-1",
+       "badger-2"
       ]
      }
     },
@@ -4258,6 +5365,10 @@
       "at": [
        -32,
        -6
+      ],
+      "look2": [
+       -62,
+       -45.25
       ]
      }
     ],
@@ -4270,6 +5381,15 @@
       ],
       "k": 1,
       "layer": "kiln"
+     },
+     {
+      "kind": "smoke",
+      "at": [
+       120,
+       -183
+      ],
+      "k": 1,
+      "layer": "2/oven"
      }
     ],
     "place": {
@@ -4350,6 +5470,164 @@
        0,
        0
       ]
+     },
+     {
+      "name": "2/ground",
+      "frame": "sewing2/ground",
+      "z": 6,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/rope",
+      "frame": "sewing2/rope",
+      "z": 7,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/flags",
+      "frame": "sewing2/flags",
+      "z": 8,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/room",
+      "frame": "sewing2/room",
+      "z": 9,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/shelves",
+      "frame": "sewing2/shelves",
+      "z": 10,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/ribbons",
+      "frame": "sewing2/ribbons",
+      "z": 11,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/cutdesk",
+      "frame": "sewing2/cutdesk",
+      "z": 12,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/dummy",
+      "frame": "sewing2/dummy",
+      "z": 13,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/posts",
+      "frame": "sewing2/posts",
+      "z": 14,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/roof",
+      "frame": "sewing2/roof",
+      "z": 15,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/topknot",
+      "frame": "sewing2/topknot",
+      "z": 16,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/machine",
+      "frame": "sewing2/machine",
+      "z": 17,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/rolls",
+      "frame": "sewing2/rolls",
+      "z": 18,
+      "at": [
+       0,
+       0
+      ],
+      "front": true
+     },
+     {
+      "name": "2/clock",
+      "frame": "sewing2/clock",
+      "z": 19,
+      "at": [
+       0,
+       0
+      ],
+      "front": true
+     },
+     {
+      "name": "2/tubs",
+      "frame": "sewing2/tubs",
+      "z": 20,
+      "at": [
+       0,
+       0
+      ],
+      "front": true
+     },
+     {
+      "name": "2/whirl",
+      "frame": "sewing2/whirl",
+      "z": 21,
+      "at": [
+       0,
+       0
+      ],
+      "front": true
+     },
+     {
+      "name": "2/yarncart",
+      "frame": "sewing2/yarncart",
+      "z": 22,
+      "at": [
+       0,
+       0
+      ],
+      "front": true
      }
     ],
     "levels": {
@@ -4371,6 +5649,52 @@
       "bolts",
       "table",
       "vats"
+     ],
+     "4": [
+      "2/ground",
+      "2/rope",
+      "2/room",
+      "2/shelves",
+      "2/cutdesk",
+      "2/posts",
+      "2/roof",
+      "2/machine",
+      "2/rolls",
+      "2/tubs"
+     ],
+     "5": [
+      "2/ground",
+      "2/rope",
+      "2/room",
+      "2/shelves",
+      "2/ribbons",
+      "2/cutdesk",
+      "2/dummy",
+      "2/posts",
+      "2/roof",
+      "2/machine",
+      "2/rolls",
+      "2/tubs",
+      "2/yarncart"
+     ],
+     "6": [
+      "2/ground",
+      "2/rope",
+      "2/flags",
+      "2/room",
+      "2/shelves",
+      "2/ribbons",
+      "2/cutdesk",
+      "2/dummy",
+      "2/posts",
+      "2/roof",
+      "2/topknot",
+      "2/machine",
+      "2/rolls",
+      "2/clock",
+      "2/tubs",
+      "2/whirl",
+      "2/yarncart"
      ]
     },
     "build": {
@@ -4409,6 +5733,121 @@
        {
         "level": 3
        }
+      ],
+      "4": [
+       {
+        "show": 3,
+        "add": [
+         "scaffold",
+         "stack"
+        ]
+       },
+       {
+        "show": 3,
+        "add": [
+         "scaffold",
+         "stack",
+         "spools"
+        ]
+       },
+       {
+        "show": 3,
+        "add": [
+         "scaffold",
+         "stack",
+         "spools",
+         "quilt"
+        ]
+       },
+       {
+        "level": 4
+       }
+      ],
+      "5": [
+       {
+        "show": 4,
+        "add": [
+         "scaffold2",
+         "stack2"
+        ]
+       },
+       {
+        "show": 4,
+        "add": [
+         "scaffold2",
+         "stack2",
+         "2/dummy"
+        ]
+       },
+       {
+        "show": 4,
+        "add": [
+         "scaffold2",
+         "stack2",
+         "2/dummy",
+         "2/yarncart"
+        ]
+       },
+       {
+        "level": 5
+       }
+      ],
+      "6": [
+       {
+        "show": 5,
+        "add": [
+         "scaffold2",
+         "stack2"
+        ]
+       },
+       {
+        "show": 5,
+        "add": [
+         "scaffold2",
+         "stack2",
+         "2/whirl"
+        ]
+       },
+       {
+        "show": 5,
+        "add": [
+         "scaffold2",
+         "stack2",
+         "2/whirl",
+         "2/clock"
+        ]
+       },
+       {
+        "level": 6
+       }
+      ]
+     },
+     "look2": {
+      "group": "grown-sewing",
+      "scaffold": {
+       "frame": "sewing2/scaffold",
+       "perch": [
+        114,
+        -165.5
+       ]
+      },
+      "stack": {
+       "frame": "sewing2/stack"
+      },
+      "goods": [
+       {
+        "name": "spools",
+        "frame": "sewing2/spools"
+       },
+       {
+        "name": "quilt",
+        "frame": "sewing2/quilt"
+       }
+      ],
+      "masters": [
+       "raccoon-0",
+       "raccoon-1",
+       "raccoon-2"
       ]
      }
     },
@@ -4418,6 +5857,10 @@
       "at": [
        -50,
        -4
+      ],
+      "look2": [
+       30,
+       -45.25
       ]
      }
     ],
@@ -4461,6 +5904,56 @@
       "k": 1,
       "layer": "line",
       "frame": "sewing/cloth-3"
+     },
+     {
+      "kind": "cloth",
+      "at": [
+       -130,
+       -139.64
+      ],
+      "k": 1,
+      "layer": "2/rope",
+      "frame": "sewing2/wash-0"
+     },
+     {
+      "kind": "cloth",
+      "at": [
+       -102.5,
+       -135.55
+      ],
+      "k": 1,
+      "layer": "2/rope",
+      "frame": "sewing2/wash-1"
+     },
+     {
+      "kind": "cloth",
+      "at": [
+       -80.5,
+       -133.18
+      ],
+      "k": 1,
+      "layer": "2/rope",
+      "frame": "sewing2/wash-2"
+     },
+     {
+      "kind": "cloth",
+      "at": [
+       -56.5,
+       -131.5
+      ],
+      "k": 1,
+      "layer": "2/rope",
+      "frame": "sewing2/wash-3"
+     },
+     {
+      "kind": "cloth",
+      "at": [
+       -29.5,
+       -130.76
+      ],
+      "k": 1,
+      "layer": "2/rope",
+      "frame": "sewing2/wash-4"
      }
     ],
     "place": {
@@ -9199,6 +10692,1639 @@
       ]
      }
     ]
+   },
+   "garden": {
+    "title": "Заяц-сборщик, помощник огорода",
+    "origin": [
+     40,
+     75.75
+    ],
+    "scale": 0.5,
+    "place": {
+     "at": [
+      94,
+      140
+     ],
+     "back": "garden2/place-back",
+     "front": "garden2/place-front",
+     "hat": "garden2/place-hat",
+     "sleep": [
+      27,
+      -51
+     ],
+     "act": [
+      100,
+      6
+     ]
+    },
+    "lie": {
+     "parts": [
+      "footL",
+      "footR",
+      "earL",
+      "earR",
+      "body",
+      "head",
+      "blink",
+      "armL",
+      "armR"
+     ],
+     "rot": {
+      "head": 24,
+      "earL": -8,
+      "earR": 6,
+      "armR": 34,
+      "armL": -24,
+      "footL": -10,
+      "footR": 12
+     },
+     "lean": -84
+    },
+    "work": {
+     "at": [
+      72,
+      -51.25
+     ],
+     "before": "2/patch2"
+    },
+    "coats": [
+     {
+      "name": "рыжий",
+      "group": "picker-0",
+      "parts": [
+       {
+        "name": "shadow",
+        "frame": "picker/shadow",
+        "z": 0,
+        "at": [
+         0,
+         0
+        ]
+       },
+       {
+        "name": "footL",
+        "frame": "picker/0/footL",
+        "z": 1,
+        "at": [
+         -8,
+         -2.75
+        ]
+       },
+       {
+        "name": "footR",
+        "frame": "picker/0/footR",
+        "z": 2,
+        "at": [
+         8,
+         -2.75
+        ]
+       },
+       {
+        "name": "earL",
+        "frame": "picker/0/earL",
+        "z": 3,
+        "at": [
+         -5,
+         -49.75
+        ],
+        "parent": "head"
+       },
+       {
+        "name": "earR",
+        "frame": "picker/0/earR",
+        "z": 4,
+        "at": [
+         5,
+         -49.75
+        ],
+        "parent": "head"
+       },
+       {
+        "name": "body",
+        "frame": "picker/body",
+        "z": 5,
+        "at": [
+         0,
+         -4.75
+        ]
+       },
+       {
+        "name": "head",
+        "frame": "picker/0/head",
+        "z": 6,
+        "at": [
+         0,
+         -27.75
+        ]
+       },
+       {
+        "name": "hat",
+        "frame": "picker/hat",
+        "z": 7,
+        "at": [
+         0,
+         -27.75
+        ],
+        "parent": "head"
+       },
+       {
+        "name": "blink",
+        "frame": "picker/0/blink",
+        "z": 8,
+        "at": [
+         0,
+         -27.75
+        ],
+        "parent": "head",
+        "hidden": true
+       },
+       {
+        "name": "basket",
+        "frame": "picker/basket",
+        "z": 9,
+        "at": [
+         -19,
+         -15.25
+        ],
+        "parent": "armL"
+       },
+       {
+        "name": "armL",
+        "frame": "picker/0/armL",
+        "z": 10,
+        "at": [
+         -11,
+         -25.75
+        ]
+       },
+       {
+        "name": "carrot",
+        "frame": "picker/carrot",
+        "z": 11,
+        "at": [
+         20,
+         -19.25
+        ],
+        "parent": "armR"
+       },
+       {
+        "name": "armR",
+        "frame": "picker/0/armR",
+        "z": 12,
+        "at": [
+         11,
+         -25.75
+        ]
+       },
+       {
+        "name": "rad1",
+        "frame": "picker/rad1",
+        "z": 13,
+        "at": [
+         -26.5,
+         -36.75
+        ],
+        "hidden": true
+       },
+       {
+        "name": "rad2",
+        "frame": "picker/rad2",
+        "z": 14,
+        "at": [
+         -26.5,
+         -63.75
+        ],
+        "hidden": true
+       },
+       {
+        "name": "rad3",
+        "frame": "picker/rad3",
+        "z": 15,
+        "at": [
+         27,
+         -46.75
+        ],
+        "hidden": true
+       }
+      ]
+     },
+     {
+      "name": "шоколадный",
+      "group": "picker-1",
+      "parts": [
+       {
+        "name": "shadow",
+        "frame": "picker/shadow",
+        "z": 0,
+        "at": [
+         0,
+         0
+        ]
+       },
+       {
+        "name": "footL",
+        "frame": "picker/1/footL",
+        "z": 1,
+        "at": [
+         -8,
+         -2.75
+        ]
+       },
+       {
+        "name": "footR",
+        "frame": "picker/1/footR",
+        "z": 2,
+        "at": [
+         8,
+         -2.75
+        ]
+       },
+       {
+        "name": "earL",
+        "frame": "picker/1/earL",
+        "z": 3,
+        "at": [
+         -5,
+         -49.75
+        ],
+        "parent": "head"
+       },
+       {
+        "name": "earR",
+        "frame": "picker/1/earR",
+        "z": 4,
+        "at": [
+         5,
+         -49.75
+        ],
+        "parent": "head"
+       },
+       {
+        "name": "body",
+        "frame": "picker/body",
+        "z": 5,
+        "at": [
+         0,
+         -4.75
+        ]
+       },
+       {
+        "name": "head",
+        "frame": "picker/1/head",
+        "z": 6,
+        "at": [
+         0,
+         -27.75
+        ]
+       },
+       {
+        "name": "hat",
+        "frame": "picker/hat",
+        "z": 7,
+        "at": [
+         0,
+         -27.75
+        ],
+        "parent": "head"
+       },
+       {
+        "name": "blink",
+        "frame": "picker/1/blink",
+        "z": 8,
+        "at": [
+         0,
+         -27.75
+        ],
+        "parent": "head",
+        "hidden": true
+       },
+       {
+        "name": "basket",
+        "frame": "picker/basket",
+        "z": 9,
+        "at": [
+         -19,
+         -15.25
+        ],
+        "parent": "armL"
+       },
+       {
+        "name": "armL",
+        "frame": "picker/1/armL",
+        "z": 10,
+        "at": [
+         -11,
+         -25.75
+        ]
+       },
+       {
+        "name": "carrot",
+        "frame": "picker/carrot",
+        "z": 11,
+        "at": [
+         20,
+         -19.25
+        ],
+        "parent": "armR"
+       },
+       {
+        "name": "armR",
+        "frame": "picker/1/armR",
+        "z": 12,
+        "at": [
+         11,
+         -25.75
+        ]
+       },
+       {
+        "name": "rad1",
+        "frame": "picker/rad1",
+        "z": 13,
+        "at": [
+         -26.5,
+         -36.75
+        ],
+        "hidden": true
+       },
+       {
+        "name": "rad2",
+        "frame": "picker/rad2",
+        "z": 14,
+        "at": [
+         -26.5,
+         -63.75
+        ],
+        "hidden": true
+       },
+       {
+        "name": "rad3",
+        "frame": "picker/rad3",
+        "z": 15,
+        "at": [
+         27,
+         -46.75
+        ],
+        "hidden": true
+       }
+      ]
+     },
+     {
+      "name": "пятнистый",
+      "group": "picker-2",
+      "parts": [
+       {
+        "name": "shadow",
+        "frame": "picker/shadow",
+        "z": 0,
+        "at": [
+         0,
+         0
+        ]
+       },
+       {
+        "name": "footL",
+        "frame": "picker/2/footL",
+        "z": 1,
+        "at": [
+         -8,
+         -2.75
+        ]
+       },
+       {
+        "name": "footR",
+        "frame": "picker/2/footR",
+        "z": 2,
+        "at": [
+         8,
+         -2.75
+        ]
+       },
+       {
+        "name": "earL",
+        "frame": "picker/2/earL",
+        "z": 3,
+        "at": [
+         -5,
+         -49.75
+        ],
+        "parent": "head"
+       },
+       {
+        "name": "earR",
+        "frame": "picker/2/earR",
+        "z": 4,
+        "at": [
+         5,
+         -49.75
+        ],
+        "parent": "head"
+       },
+       {
+        "name": "body",
+        "frame": "picker/body",
+        "z": 5,
+        "at": [
+         0,
+         -4.75
+        ]
+       },
+       {
+        "name": "head",
+        "frame": "picker/2/head",
+        "z": 6,
+        "at": [
+         0,
+         -27.75
+        ]
+       },
+       {
+        "name": "hat",
+        "frame": "picker/hat",
+        "z": 7,
+        "at": [
+         0,
+         -27.75
+        ],
+        "parent": "head"
+       },
+       {
+        "name": "blink",
+        "frame": "picker/2/blink",
+        "z": 8,
+        "at": [
+         0,
+         -27.75
+        ],
+        "parent": "head",
+        "hidden": true
+       },
+       {
+        "name": "basket",
+        "frame": "picker/basket",
+        "z": 9,
+        "at": [
+         -19,
+         -15.25
+        ],
+        "parent": "armL"
+       },
+       {
+        "name": "armL",
+        "frame": "picker/2/armL",
+        "z": 10,
+        "at": [
+         -11,
+         -25.75
+        ]
+       },
+       {
+        "name": "carrot",
+        "frame": "picker/carrot",
+        "z": 11,
+        "at": [
+         20,
+         -19.25
+        ],
+        "parent": "armR"
+       },
+       {
+        "name": "armR",
+        "frame": "picker/2/armR",
+        "z": 12,
+        "at": [
+         11,
+         -25.75
+        ]
+       },
+       {
+        "name": "rad1",
+        "frame": "picker/rad1",
+        "z": 13,
+        "at": [
+         -26.5,
+         -36.75
+        ],
+        "hidden": true
+       },
+       {
+        "name": "rad2",
+        "frame": "picker/rad2",
+        "z": 14,
+        "at": [
+         -26.5,
+         -63.75
+        ],
+        "hidden": true
+       },
+       {
+        "name": "rad3",
+        "frame": "picker/rad3",
+        "z": 15,
+        "at": [
+         27,
+         -46.75
+        ],
+        "hidden": true
+       }
+      ]
+     }
+    ]
+   },
+   "pottery": {
+    "title": "Барсук-обжигальщик, помощник гончарни",
+    "origin": [
+     40,
+     75.75
+    ],
+    "scale": 0.5,
+    "place": {
+     "at": [
+      102,
+      140
+     ],
+     "back": "pottery2/place-back",
+     "front": "pottery2/place-front",
+     "hat": "pottery2/place-hat",
+     "sleep": [
+      17,
+      -52
+     ],
+     "act": [
+      72,
+      6
+     ]
+    },
+    "lie": {
+     "parts": [
+      "footL",
+      "footR",
+      "body",
+      "earL",
+      "earR",
+      "head",
+      "blink",
+      "armL",
+      "armR"
+     ],
+     "rot": {
+      "head": 12,
+      "armR": 30,
+      "armL": -44,
+      "footL": -8,
+      "footR": 10
+     },
+     "lean": -86
+    },
+    "work": {
+     "at": [
+      57,
+      -39.25
+     ],
+     "before": "2/claybin"
+    },
+    "coats": [
+     {
+      "name": "рыжий",
+      "group": "stoker-0",
+      "parts": [
+       {
+        "name": "shadow",
+        "frame": "stoker/shadow",
+        "z": 0,
+        "at": [
+         0,
+         0
+        ]
+       },
+       {
+        "name": "footL",
+        "frame": "stoker/0/footL",
+        "z": 1,
+        "at": [
+         -8,
+         -2.75
+        ]
+       },
+       {
+        "name": "footR",
+        "frame": "stoker/0/footR",
+        "z": 2,
+        "at": [
+         8,
+         -2.75
+        ]
+       },
+       {
+        "name": "body",
+        "frame": "stoker/0/body",
+        "z": 3,
+        "at": [
+         0,
+         -4.25
+        ]
+       },
+       {
+        "name": "earL",
+        "frame": "stoker/0/earL",
+        "z": 4,
+        "at": [
+         -13.5,
+         -48.75
+        ],
+        "parent": "head"
+       },
+       {
+        "name": "earR",
+        "frame": "stoker/0/earR",
+        "z": 5,
+        "at": [
+         13.5,
+         -48.75
+        ],
+        "parent": "head"
+       },
+       {
+        "name": "head",
+        "frame": "stoker/0/head",
+        "z": 6,
+        "at": [
+         0,
+         -27.75
+        ]
+       },
+       {
+        "name": "hat",
+        "frame": "stoker/hat",
+        "z": 7,
+        "at": [
+         0,
+         -27.75
+        ],
+        "parent": "head"
+       },
+       {
+        "name": "blink",
+        "frame": "stoker/0/blink",
+        "z": 8,
+        "at": [
+         0,
+         -27.75
+        ],
+        "parent": "head",
+        "hidden": true
+       },
+       {
+        "name": "tower",
+        "frame": "stoker/tower",
+        "z": 9,
+        "at": [
+         31,
+         -0.75
+        ],
+        "hidden": true
+       },
+       {
+        "name": "peel",
+        "frame": "stoker/peel",
+        "z": 10,
+        "at": [
+         7,
+         -15.75
+        ]
+       },
+       {
+        "name": "raw",
+        "frame": "stoker/raw",
+        "z": 11,
+        "at": [
+         38.5,
+         -20.25
+        ],
+        "parent": "peel"
+       },
+       {
+        "name": "done",
+        "frame": "stoker/done",
+        "z": 12,
+        "at": [
+         38.5,
+         -20.25
+        ],
+        "parent": "peel",
+        "hidden": true
+       },
+       {
+        "name": "cup",
+        "frame": "stoker/cup",
+        "z": 13,
+        "at": [
+         31,
+         -28.75
+        ],
+        "hidden": true
+       },
+       {
+        "name": "armL",
+        "frame": "stoker/0/armL",
+        "z": 14,
+        "at": [
+         -11.5,
+         -25.75
+        ]
+       },
+       {
+        "name": "armR",
+        "frame": "stoker/0/armR",
+        "z": 15,
+        "at": [
+         11.5,
+         -25.75
+        ]
+       }
+      ]
+     },
+     {
+      "name": "шоколадный",
+      "group": "stoker-1",
+      "parts": [
+       {
+        "name": "shadow",
+        "frame": "stoker/shadow",
+        "z": 0,
+        "at": [
+         0,
+         0
+        ]
+       },
+       {
+        "name": "footL",
+        "frame": "stoker/1/footL",
+        "z": 1,
+        "at": [
+         -8,
+         -2.75
+        ]
+       },
+       {
+        "name": "footR",
+        "frame": "stoker/1/footR",
+        "z": 2,
+        "at": [
+         8,
+         -2.75
+        ]
+       },
+       {
+        "name": "body",
+        "frame": "stoker/1/body",
+        "z": 3,
+        "at": [
+         0,
+         -4.25
+        ]
+       },
+       {
+        "name": "earL",
+        "frame": "stoker/1/earL",
+        "z": 4,
+        "at": [
+         -13.5,
+         -48.75
+        ],
+        "parent": "head"
+       },
+       {
+        "name": "earR",
+        "frame": "stoker/1/earR",
+        "z": 5,
+        "at": [
+         13.5,
+         -48.75
+        ],
+        "parent": "head"
+       },
+       {
+        "name": "head",
+        "frame": "stoker/1/head",
+        "z": 6,
+        "at": [
+         0,
+         -27.75
+        ]
+       },
+       {
+        "name": "hat",
+        "frame": "stoker/hat",
+        "z": 7,
+        "at": [
+         0,
+         -27.75
+        ],
+        "parent": "head"
+       },
+       {
+        "name": "blink",
+        "frame": "stoker/1/blink",
+        "z": 8,
+        "at": [
+         0,
+         -27.75
+        ],
+        "parent": "head",
+        "hidden": true
+       },
+       {
+        "name": "tower",
+        "frame": "stoker/tower",
+        "z": 9,
+        "at": [
+         31,
+         -0.75
+        ],
+        "hidden": true
+       },
+       {
+        "name": "peel",
+        "frame": "stoker/peel",
+        "z": 10,
+        "at": [
+         7,
+         -15.75
+        ]
+       },
+       {
+        "name": "raw",
+        "frame": "stoker/raw",
+        "z": 11,
+        "at": [
+         38.5,
+         -20.25
+        ],
+        "parent": "peel"
+       },
+       {
+        "name": "done",
+        "frame": "stoker/done",
+        "z": 12,
+        "at": [
+         38.5,
+         -20.25
+        ],
+        "parent": "peel",
+        "hidden": true
+       },
+       {
+        "name": "cup",
+        "frame": "stoker/cup",
+        "z": 13,
+        "at": [
+         31,
+         -28.75
+        ],
+        "hidden": true
+       },
+       {
+        "name": "armL",
+        "frame": "stoker/1/armL",
+        "z": 14,
+        "at": [
+         -11.5,
+         -25.75
+        ]
+       },
+       {
+        "name": "armR",
+        "frame": "stoker/1/armR",
+        "z": 15,
+        "at": [
+         11.5,
+         -25.75
+        ]
+       }
+      ]
+     },
+     {
+      "name": "медовый",
+      "group": "stoker-2",
+      "parts": [
+       {
+        "name": "shadow",
+        "frame": "stoker/shadow",
+        "z": 0,
+        "at": [
+         0,
+         0
+        ]
+       },
+       {
+        "name": "footL",
+        "frame": "stoker/2/footL",
+        "z": 1,
+        "at": [
+         -8,
+         -2.75
+        ]
+       },
+       {
+        "name": "footR",
+        "frame": "stoker/2/footR",
+        "z": 2,
+        "at": [
+         8,
+         -2.75
+        ]
+       },
+       {
+        "name": "body",
+        "frame": "stoker/2/body",
+        "z": 3,
+        "at": [
+         0,
+         -4.25
+        ]
+       },
+       {
+        "name": "earL",
+        "frame": "stoker/2/earL",
+        "z": 4,
+        "at": [
+         -13.5,
+         -48.75
+        ],
+        "parent": "head"
+       },
+       {
+        "name": "earR",
+        "frame": "stoker/2/earR",
+        "z": 5,
+        "at": [
+         13.5,
+         -48.75
+        ],
+        "parent": "head"
+       },
+       {
+        "name": "head",
+        "frame": "stoker/2/head",
+        "z": 6,
+        "at": [
+         0,
+         -27.75
+        ]
+       },
+       {
+        "name": "hat",
+        "frame": "stoker/hat",
+        "z": 7,
+        "at": [
+         0,
+         -27.75
+        ],
+        "parent": "head"
+       },
+       {
+        "name": "blink",
+        "frame": "stoker/2/blink",
+        "z": 8,
+        "at": [
+         0,
+         -27.75
+        ],
+        "parent": "head",
+        "hidden": true
+       },
+       {
+        "name": "tower",
+        "frame": "stoker/tower",
+        "z": 9,
+        "at": [
+         31,
+         -0.75
+        ],
+        "hidden": true
+       },
+       {
+        "name": "peel",
+        "frame": "stoker/peel",
+        "z": 10,
+        "at": [
+         7,
+         -15.75
+        ]
+       },
+       {
+        "name": "raw",
+        "frame": "stoker/raw",
+        "z": 11,
+        "at": [
+         38.5,
+         -20.25
+        ],
+        "parent": "peel"
+       },
+       {
+        "name": "done",
+        "frame": "stoker/done",
+        "z": 12,
+        "at": [
+         38.5,
+         -20.25
+        ],
+        "parent": "peel",
+        "hidden": true
+       },
+       {
+        "name": "cup",
+        "frame": "stoker/cup",
+        "z": 13,
+        "at": [
+         31,
+         -28.75
+        ],
+        "hidden": true
+       },
+       {
+        "name": "armL",
+        "frame": "stoker/2/armL",
+        "z": 14,
+        "at": [
+         -11.5,
+         -25.75
+        ]
+       },
+       {
+        "name": "armR",
+        "frame": "stoker/2/armR",
+        "z": 15,
+        "at": [
+         11.5,
+         -25.75
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "sewing": {
+    "title": "Енот-портной, помощник швейной",
+    "origin": [
+     40,
+     75.75
+    ],
+    "scale": 0.5,
+    "place": {
+     "at": [
+      102,
+      140
+     ],
+     "back": "sewing2/place-back",
+     "front": "sewing2/place-front",
+     "hat": "sewing2/place-hat",
+     "sleep": [
+      17,
+      -62
+     ],
+     "act": [
+      80,
+      6
+     ]
+    },
+    "lie": {
+     "parts": [
+      "tail",
+      "footL",
+      "footR",
+      "body",
+      "earL",
+      "earR",
+      "head",
+      "blink",
+      "armL",
+      "armR"
+     ],
+     "rot": {
+      "head": 12,
+      "tail": 182,
+      "armR": 30,
+      "armL": -44,
+      "footL": -8,
+      "footR": 10
+     },
+     "lean": -86
+    },
+    "work": {
+     "at": [
+      -58,
+      -39.25
+     ],
+     "before": "2/rolls"
+    },
+    "coats": [
+     {
+      "name": "коричный",
+      "group": "tailor-0",
+      "parts": [
+       {
+        "name": "shadow",
+        "frame": "tailor/shadow",
+        "z": 0,
+        "at": [
+         0,
+         0
+        ]
+       },
+       {
+        "name": "tail",
+        "frame": "tailor/0/tail",
+        "z": 1,
+        "at": [
+         10,
+         -9.75
+        ]
+       },
+       {
+        "name": "footL",
+        "frame": "tailor/0/footL",
+        "z": 2,
+        "at": [
+         -8,
+         -2.75
+        ]
+       },
+       {
+        "name": "footR",
+        "frame": "tailor/0/footR",
+        "z": 3,
+        "at": [
+         8,
+         -2.75
+        ]
+       },
+       {
+        "name": "body",
+        "frame": "tailor/0/body",
+        "z": 4,
+        "at": [
+         0,
+         -4.25
+        ]
+       },
+       {
+        "name": "earL",
+        "frame": "tailor/0/earL",
+        "z": 5,
+        "at": [
+         -12,
+         -48.75
+        ],
+        "parent": "head"
+       },
+       {
+        "name": "earR",
+        "frame": "tailor/0/earR",
+        "z": 6,
+        "at": [
+         12,
+         -48.75
+        ],
+        "parent": "head"
+       },
+       {
+        "name": "head",
+        "frame": "tailor/0/head",
+        "z": 7,
+        "at": [
+         0,
+         -27.75
+        ]
+       },
+       {
+        "name": "hat",
+        "frame": "tailor/hat",
+        "z": 8,
+        "at": [
+         0,
+         -27.75
+        ],
+        "parent": "head"
+       },
+       {
+        "name": "blink",
+        "frame": "tailor/0/blink",
+        "z": 9,
+        "at": [
+         0,
+         -27.75
+        ],
+        "parent": "head",
+        "hidden": true
+       },
+       {
+        "name": "cloth",
+        "frame": "tailor/cloth",
+        "z": 10,
+        "at": [
+         -10,
+         -19.75
+        ]
+       },
+       {
+        "name": "shirt",
+        "frame": "tailor/shirt",
+        "z": 11,
+        "at": [
+         0,
+         -17.75
+        ],
+        "hidden": true
+       },
+       {
+        "name": "long",
+        "frame": "tailor/long",
+        "z": 12,
+        "at": [
+         -23.2,
+         -26.75
+        ],
+        "hidden": true
+       },
+       {
+        "name": "short",
+        "frame": "tailor/short",
+        "z": 13,
+        "at": [
+         -23.2,
+         -26.75
+        ],
+        "hidden": true
+       },
+       {
+        "name": "button",
+        "frame": "tailor/button",
+        "z": 14,
+        "at": [
+         -24.5,
+         -7.75
+        ],
+        "hidden": true
+       },
+       {
+        "name": "armR",
+        "frame": "tailor/0/armR",
+        "z": 15,
+        "at": [
+         11.5,
+         -26.25
+        ]
+       },
+       {
+        "name": "armL",
+        "frame": "tailor/0/armL",
+        "z": 16,
+        "at": [
+         -11.5,
+         -26.25
+        ]
+       }
+      ]
+     },
+     {
+      "name": "дымчатый",
+      "group": "tailor-1",
+      "parts": [
+       {
+        "name": "shadow",
+        "frame": "tailor/shadow",
+        "z": 0,
+        "at": [
+         0,
+         0
+        ]
+       },
+       {
+        "name": "tail",
+        "frame": "tailor/1/tail",
+        "z": 1,
+        "at": [
+         10,
+         -9.75
+        ]
+       },
+       {
+        "name": "footL",
+        "frame": "tailor/1/footL",
+        "z": 2,
+        "at": [
+         -8,
+         -2.75
+        ]
+       },
+       {
+        "name": "footR",
+        "frame": "tailor/1/footR",
+        "z": 3,
+        "at": [
+         8,
+         -2.75
+        ]
+       },
+       {
+        "name": "body",
+        "frame": "tailor/1/body",
+        "z": 4,
+        "at": [
+         0,
+         -4.25
+        ]
+       },
+       {
+        "name": "earL",
+        "frame": "tailor/1/earL",
+        "z": 5,
+        "at": [
+         -12,
+         -48.75
+        ],
+        "parent": "head"
+       },
+       {
+        "name": "earR",
+        "frame": "tailor/1/earR",
+        "z": 6,
+        "at": [
+         12,
+         -48.75
+        ],
+        "parent": "head"
+       },
+       {
+        "name": "head",
+        "frame": "tailor/1/head",
+        "z": 7,
+        "at": [
+         0,
+         -27.75
+        ]
+       },
+       {
+        "name": "hat",
+        "frame": "tailor/hat",
+        "z": 8,
+        "at": [
+         0,
+         -27.75
+        ],
+        "parent": "head"
+       },
+       {
+        "name": "blink",
+        "frame": "tailor/1/blink",
+        "z": 9,
+        "at": [
+         0,
+         -27.75
+        ],
+        "parent": "head",
+        "hidden": true
+       },
+       {
+        "name": "cloth",
+        "frame": "tailor/cloth",
+        "z": 10,
+        "at": [
+         -10,
+         -19.75
+        ]
+       },
+       {
+        "name": "shirt",
+        "frame": "tailor/shirt",
+        "z": 11,
+        "at": [
+         0,
+         -17.75
+        ],
+        "hidden": true
+       },
+       {
+        "name": "long",
+        "frame": "tailor/long",
+        "z": 12,
+        "at": [
+         -23.2,
+         -26.75
+        ],
+        "hidden": true
+       },
+       {
+        "name": "short",
+        "frame": "tailor/short",
+        "z": 13,
+        "at": [
+         -23.2,
+         -26.75
+        ],
+        "hidden": true
+       },
+       {
+        "name": "button",
+        "frame": "tailor/button",
+        "z": 14,
+        "at": [
+         -24.5,
+         -7.75
+        ],
+        "hidden": true
+       },
+       {
+        "name": "armR",
+        "frame": "tailor/1/armR",
+        "z": 15,
+        "at": [
+         11.5,
+         -26.25
+        ]
+       },
+       {
+        "name": "armL",
+        "frame": "tailor/1/armL",
+        "z": 16,
+        "at": [
+         -11.5,
+         -26.25
+        ]
+       }
+      ]
+     },
+     {
+      "name": "сливочный",
+      "group": "tailor-2",
+      "parts": [
+       {
+        "name": "shadow",
+        "frame": "tailor/shadow",
+        "z": 0,
+        "at": [
+         0,
+         0
+        ]
+       },
+       {
+        "name": "tail",
+        "frame": "tailor/2/tail",
+        "z": 1,
+        "at": [
+         10,
+         -9.75
+        ]
+       },
+       {
+        "name": "footL",
+        "frame": "tailor/2/footL",
+        "z": 2,
+        "at": [
+         -8,
+         -2.75
+        ]
+       },
+       {
+        "name": "footR",
+        "frame": "tailor/2/footR",
+        "z": 3,
+        "at": [
+         8,
+         -2.75
+        ]
+       },
+       {
+        "name": "body",
+        "frame": "tailor/2/body",
+        "z": 4,
+        "at": [
+         0,
+         -4.25
+        ]
+       },
+       {
+        "name": "earL",
+        "frame": "tailor/2/earL",
+        "z": 5,
+        "at": [
+         -12,
+         -48.75
+        ],
+        "parent": "head"
+       },
+       {
+        "name": "earR",
+        "frame": "tailor/2/earR",
+        "z": 6,
+        "at": [
+         12,
+         -48.75
+        ],
+        "parent": "head"
+       },
+       {
+        "name": "head",
+        "frame": "tailor/2/head",
+        "z": 7,
+        "at": [
+         0,
+         -27.75
+        ]
+       },
+       {
+        "name": "hat",
+        "frame": "tailor/hat",
+        "z": 8,
+        "at": [
+         0,
+         -27.75
+        ],
+        "parent": "head"
+       },
+       {
+        "name": "blink",
+        "frame": "tailor/2/blink",
+        "z": 9,
+        "at": [
+         0,
+         -27.75
+        ],
+        "parent": "head",
+        "hidden": true
+       },
+       {
+        "name": "cloth",
+        "frame": "tailor/cloth",
+        "z": 10,
+        "at": [
+         -10,
+         -19.75
+        ]
+       },
+       {
+        "name": "shirt",
+        "frame": "tailor/shirt",
+        "z": 11,
+        "at": [
+         0,
+         -17.75
+        ],
+        "hidden": true
+       },
+       {
+        "name": "long",
+        "frame": "tailor/long",
+        "z": 12,
+        "at": [
+         -23.2,
+         -26.75
+        ],
+        "hidden": true
+       },
+       {
+        "name": "short",
+        "frame": "tailor/short",
+        "z": 13,
+        "at": [
+         -23.2,
+         -26.75
+        ],
+        "hidden": true
+       },
+       {
+        "name": "button",
+        "frame": "tailor/button",
+        "z": 14,
+        "at": [
+         -24.5,
+         -7.75
+        ],
+        "hidden": true
+       },
+       {
+        "name": "armR",
+        "frame": "tailor/2/armR",
+        "z": 15,
+        "at": [
+         11.5,
+         -26.25
+        ]
+       },
+       {
+        "name": "armL",
+        "frame": "tailor/2/armL",
+        "z": 16,
+        "at": [
+         -11.5,
+         -26.25
+        ]
+       }
+      ]
+     }
+    ]
    }
   },
   "shop": {
@@ -9334,6 +12460,520 @@
       "paint-pond-1",
       "paint-pond-2",
       "paint-pond-3"
+     ]
+    },
+    "garden": {
+     "layer": "2/roof",
+     "frames": [
+      "garden2/paint-1",
+      "garden2/paint-2",
+      "garden2/paint-3"
+     ],
+     "groups": [
+      "paint-garden-1",
+      "paint-garden-2",
+      "paint-garden-3"
+     ]
+    },
+    "pottery": {
+     "layer": "2/roof",
+     "frames": [
+      "pottery2/paint-1",
+      "pottery2/paint-2",
+      "pottery2/paint-3"
+     ],
+     "groups": [
+      "paint-pottery-1",
+      "paint-pottery-2",
+      "paint-pottery-3"
+     ]
+    },
+    "sewing": {
+     "layer": "2/roof",
+     "frames": [
+      "sewing2/paint-1",
+      "sewing2/paint-2",
+      "sewing2/paint-3"
+     ],
+     "groups": [
+      "paint-sewing-1",
+      "paint-sewing-2",
+      "paint-sewing-3"
+     ]
+    }
+   }
+  },
+  "quiet": {
+   "patch": {
+    "item": "quiet/patch-s",
+    "shop": "quiet/patch-m"
+   },
+   "mark": "quiet/mark",
+   "grass": [
+    "quiet/grass-0",
+    "quiet/grass-1",
+    "quiet/grass-2",
+    "quiet/grass-3"
+   ],
+   "items": {
+    "pots": {
+     "tilt": -5,
+     "patch": [
+      14.6,
+      -12,
+      -12
+     ]
+    },
+    "signpost": {
+     "tilt": 8,
+     "patch": [
+      7.5,
+      -38.4,
+      62
+     ]
+    },
+    "flowerbed": {
+     "tilt": 4,
+     "patch": [
+      1,
+      -0.6,
+      -4
+     ]
+    },
+    "mailbox": {
+     "tilt": -8,
+     "patch": [
+      7.8,
+      -35,
+      -13
+     ]
+    },
+    "birdhouse": {
+     "tilt": 8,
+     "patch": [
+      -7.8,
+      -62,
+      -43
+     ]
+    },
+    "stumplight": {
+     "tilt": 5,
+     "patch": [
+      -3,
+      -7.4,
+      -10
+     ],
+     "off": "quiet/off-stump"
+    },
+    "fence": {
+     "tilt": 5,
+     "patch": [
+      -18.6,
+      -14.6,
+      -10
+     ]
+    },
+    "lamp": {
+     "tilt": 7,
+     "patch": [
+      -5.7,
+      -26,
+      80
+     ],
+     "off": "quiet/off-lamp"
+    },
+    "bench": {
+     "tilt": -6,
+     "patch": [
+      -9,
+      -11.6,
+      -8
+     ]
+    },
+    "barrel": {
+     "tilt": 6,
+     "patch": [
+      0,
+      -12.6,
+      -10
+     ]
+    },
+    "arch": {
+     "tilt": 4,
+     "patch": [
+      19.2,
+      -11.6,
+      82
+     ]
+    },
+    "table": {
+     "tilt": -6,
+     "patch": [
+      0,
+      -7.4,
+      -7
+     ]
+    }
+   },
+   "shops": {
+    "bakery": {
+     "patch": [
+      [
+       88,
+       151.4,
+       -4
+      ],
+      [
+       90,
+       33,
+       -12
+      ]
+     ],
+     "hush": [
+      [
+       {
+        "frame": "quiet/cover",
+        "at": [
+         84,
+         132.6
+        ]
+       },
+       {
+        "frame": "quiet/damper",
+        "at": [
+         192,
+         152
+        ],
+        "k": 0.53
+       }
+      ],
+      [
+       {
+        "frame": "quiet/curtain",
+        "at": [
+         40.9,
+         66
+        ],
+        "k": 0.94
+       },
+       {
+        "frame": "quiet/curtain",
+        "at": [
+         85.1,
+         66
+        ],
+        "k": 0.94
+       },
+       {
+        "frame": "quiet/damper",
+        "at": [
+         192,
+         122
+        ],
+        "k": 0.77
+       }
+      ]
+     ]
+    },
+    "pond": {
+     "patch": [
+      [
+       122,
+       160,
+       -4
+      ],
+      [
+       97,
+       44,
+       10
+      ]
+     ],
+     "hush": [
+      [],
+      [
+       {
+        "frame": "quiet/curtain",
+        "at": [
+         48.5,
+         72
+        ]
+       },
+       {
+        "frame": "quiet/curtain",
+        "at": [
+         95.5,
+         72
+        ]
+       },
+       {
+        "frame": "quiet/off-pond",
+        "at": [
+         0,
+         0
+        ],
+        "from": 5
+       }
+      ]
+     ]
+    },
+    "joinery": {
+     "patch": [
+      [
+       84,
+       120,
+       -7
+      ],
+      [
+       112,
+       40,
+       -9
+      ]
+     ],
+     "hush": [
+      [
+       {
+        "frame": "quiet/cover",
+        "at": [
+         123,
+         104
+        ]
+       }
+      ],
+      [
+       {
+        "frame": "quiet/shutters",
+        "at": [
+         139,
+         82
+        ]
+       },
+       {
+        "frame": "quiet/curtain",
+        "at": [
+         46.5,
+         64
+        ]
+       },
+       {
+        "frame": "quiet/curtain",
+        "at": [
+         93.5,
+         64
+        ]
+       },
+       {
+        "frame": "quiet/off-joinery",
+        "at": [
+         0,
+         0
+        ],
+        "from": 5
+       }
+      ]
+     ]
+    },
+    "apiary": {
+     "patch": [
+      [
+       113,
+       92,
+       -7
+      ],
+      [
+       284,
+       46,
+       10
+      ]
+     ],
+     "hush": [
+      [
+       {
+        "frame": "quiet/cover",
+        "at": [
+         118,
+         176
+        ]
+       }
+      ],
+      [
+       {
+        "frame": "quiet/curtain",
+        "at": [
+         189.9,
+         71
+        ],
+        "k": 0.96
+       },
+       {
+        "frame": "quiet/curtain",
+        "at": [
+         235,
+         71
+        ],
+        "k": 0.96
+       },
+       {
+        "frame": "quiet/curtain",
+        "at": [
+         280.1,
+         71
+        ],
+        "k": 0.96
+       }
+      ]
+     ]
+    },
+    "garden": {
+     "patch": [
+      [
+       70,
+       96.8,
+       -3
+      ],
+      [
+       100,
+       43,
+       -10
+      ]
+     ],
+     "hush": [
+      [],
+      [
+       {
+        "frame": "quiet/curtain",
+        "at": [
+         49.1,
+         66
+        ],
+        "k": 1.1
+       },
+       {
+        "frame": "quiet/curtain",
+        "at": [
+         100.8,
+         66
+        ],
+        "k": 1.1
+       }
+      ]
+     ]
+    },
+    "pottery": {
+     "patch": [
+      [
+       80,
+       177,
+       -7
+      ],
+      [
+       112,
+       43,
+       9
+      ]
+     ],
+     "hush": [
+      [
+       {
+        "frame": "quiet/cover",
+        "at": [
+         235,
+         158
+        ]
+       },
+       {
+        "frame": "quiet/damper",
+        "at": [
+         236,
+         132
+        ],
+        "k": 0.73,
+        "from": 2
+       }
+      ],
+      [
+       {
+        "frame": "quiet/curtain",
+        "at": [
+         38.9,
+         68
+        ],
+        "k": 0.98
+       },
+       {
+        "frame": "quiet/curtain",
+        "at": [
+         85,
+         68
+        ],
+        "k": 0.98
+       },
+       {
+        "frame": "quiet/curtain",
+        "at": [
+         131.1,
+         68
+        ],
+        "k": 0.98
+       },
+       {
+        "frame": "quiet/damper",
+        "at": [
+         266,
+         141
+        ]
+       }
+      ]
+     ]
+    },
+    "sewing": {
+     "patch": [
+      [
+       62,
+       184,
+       -6
+      ],
+      [
+       274,
+       46,
+       14
+      ]
+     ],
+     "hush": [
+      [
+       {
+        "frame": "quiet/cover",
+        "at": [
+         176,
+         146
+        ]
+       }
+      ],
+      [
+       {
+        "frame": "quiet/curtain",
+        "at": [
+         187.9,
+         72
+        ],
+        "k": 0.96
+       },
+       {
+        "frame": "quiet/curtain",
+        "at": [
+         233,
+         72
+        ],
+        "k": 0.96
+       },
+       {
+        "frame": "quiet/curtain",
+        "at": [
+         278.1,
+         72
+        ],
+        "k": 0.96
+       }
+      ]
      ]
     }
    }
@@ -11801,7 +15441,39 @@
        282,
        254
       ]
-     ]
+     ],
+     "look2": {
+      "door": [
+       [
+        330,
+        190
+       ],
+       [
+        -4,
+        166
+       ]
+      ],
+      "yard": [
+       [
+        228,
+        292
+       ],
+       [
+        288,
+        292
+       ]
+      ],
+      "first": [
+       [
+        228,
+        256
+       ],
+       [
+        288,
+        256
+       ]
+      ]
+     }
     },
     "pottery": {
      "door": [
@@ -11833,7 +15505,39 @@
        310,
        254
       ]
-     ]
+     ],
+     "look2": {
+      "door": [
+       [
+        332,
+        190
+       ],
+       [
+        -4,
+        190
+       ]
+      ],
+      "yard": [
+       [
+        260,
+        292
+       ],
+       [
+        312,
+        292
+       ]
+      ],
+      "first": [
+       [
+        260,
+        256
+       ],
+       [
+        312,
+        256
+       ]
+      ]
+     }
     },
     "sewing": {
      "door": [
@@ -11865,7 +15569,39 @@
        272,
        254
       ]
-     ]
+     ],
+     "look2": {
+      "door": [
+       [
+        332,
+        190
+       ],
+       [
+        -8,
+        190
+       ]
+      ],
+      "yard": [
+       [
+        230,
+        292
+       ],
+       [
+        288,
+        292
+       ]
+      ],
+      "first": [
+       [
+        230,
+        256
+       ],
+       [
+        288,
+        256
+       ]
+      ]
+     }
     }
    },
    "yard": [
@@ -12074,6 +15810,773 @@
       399.5
      ]
     }
+   ]
+  },
+  "quiet": {
+   "street": 77,
+   "grass": [
+    [
+     417.9,
+     164.1,
+     1,
+     1
+    ],
+    [
+     375.4,
+     178.1,
+     1,
+     0
+    ],
+    [
+     373.4,
+     188.4,
+     2,
+     0
+    ],
+    [
+     404,
+     216.3,
+     0,
+     1
+    ],
+    [
+     370.7,
+     235,
+     2,
+     0
+    ],
+    [
+     387.1,
+     243.1,
+     0,
+     0
+    ],
+    [
+     418.3,
+     264.5,
+     1,
+     1
+    ],
+    [
+     405.7,
+     283.4,
+     0,
+     0
+    ],
+    [
+     373.6,
+     290.7,
+     0,
+     0
+    ],
+    [
+     376,
+     307.6,
+     1,
+     1
+    ],
+    [
+     410.8,
+     324.3,
+     0,
+     0
+    ],
+    [
+     397.9,
+     352.6,
+     0,
+     0
+    ],
+    [
+     428,
+     371.5,
+     1,
+     1
+    ],
+    [
+     422.4,
+     378.6,
+     1,
+     0
+    ],
+    [
+     419.3,
+     401.5,
+     2,
+     0
+    ],
+    [
+     369.9,
+     421.4,
+     0,
+     1
+    ],
+    [
+     428.7,
+     568.6,
+     0,
+     1
+    ],
+    [
+     377.6,
+     591.6,
+     1,
+     0
+    ],
+    [
+     407.2,
+     598.7,
+     0,
+     0
+    ],
+    [
+     373.8,
+     622.7,
+     1,
+     1
+    ],
+    [
+     421.4,
+     629.4,
+     3,
+     0
+    ],
+    [
+     411.1,
+     656.8,
+     0,
+     0
+    ],
+    [
+     425.4,
+     665.2,
+     1,
+     1
+    ],
+    [
+     429.2,
+     694,
+     2,
+     0
+    ],
+    [
+     428.6,
+     701.7,
+     1,
+     0
+    ],
+    [
+     378.1,
+     720.6,
+     0,
+     1
+    ],
+    [
+     430.2,
+     732.9,
+     1,
+     0
+    ],
+    [
+     376.6,
+     751.6,
+     1,
+     0
+    ],
+    [
+     424.9,
+     768.8,
+     1,
+     1
+    ],
+    [
+     377.8,
+     782.3,
+     2,
+     0
+    ],
+    [
+     412,
+     801.5,
+     0,
+     0
+    ],
+    [
+     376.3,
+     830.9,
+     3,
+     1
+    ],
+    [
+     421.1,
+     836.8,
+     0,
+     0
+    ],
+    [
+     373.1,
+     855.3,
+     0,
+     0
+    ],
+    [
+     410.6,
+     869.9,
+     0,
+     1
+    ],
+    [
+     431.4,
+     885.4,
+     1,
+     0
+    ],
+    [
+     389.9,
+     908.4,
+     0,
+     0
+    ],
+    [
+     369.3,
+     927.4,
+     1,
+     1
+    ],
+    [
+     426.4,
+     936.8,
+     3,
+     0
+    ],
+    [
+     388.4,
+     952.2,
+     0,
+     0
+    ],
+    [
+     395.1,
+     974.8,
+     0,
+     1
+    ],
+    [
+     406.9,
+     996.8,
+     0,
+     0
+    ],
+    [
+     428.5,
+     1004.5,
+     3,
+     0
+    ],
+    [
+     411.2,
+     1023.8,
+     0,
+     1
+    ],
+    [
+     426.7,
+     1037.8,
+     0,
+     0
+    ],
+    [
+     376.5,
+     1061,
+     2,
+     0
+    ],
+    [
+     423.3,
+     1085.6,
+     3,
+     1
+    ],
+    [
+     372.5,
+     1100.9,
+     1,
+     0
+    ],
+    [
+     381.3,
+     1110.3,
+     3,
+     0
+    ],
+    [
+     375.4,
+     1136,
+     0,
+     1
+    ],
+    [
+     397,
+     1153.8,
+     0,
+     0
+    ],
+    [
+     397,
+     1157.2,
+     0,
+     0
+    ],
+    [
+     374.5,
+     1186.6,
+     1,
+     1
+    ],
+    [
+     426.9,
+     1203.3,
+     1,
+     0
+    ],
+    [
+     425.1,
+     1215,
+     3,
+     0
+    ],
+    [
+     369,
+     1238.9,
+     0,
+     1
+    ],
+    [
+     389.9,
+     1247.7,
+     0,
+     0
+    ],
+    [
+     371.1,
+     1259.7,
+     1,
+     0
+    ],
+    [
+     390.2,
+     1286.3,
+     0,
+     1
+    ],
+    [
+     379.4,
+     1296.7,
+     0,
+     0
+    ],
+    [
+     419.2,
+     1314.5,
+     1,
+     0
+    ],
+    [
+     419.3,
+     1337.3,
+     1,
+     1
+    ],
+    [
+     390,
+     1345.3,
+     0,
+     0
+    ],
+    [
+     379.7,
+     1364.3,
+     0,
+     0
+    ],
+    [
+     428.6,
+     1384,
+     1,
+     1
+    ],
+    [
+     378.4,
+     1405.4,
+     3,
+     0
+    ],
+    [
+     408.1,
+     1412.7,
+     0,
+     0
+    ],
+    [
+     423.8,
+     1437,
+     1,
+     1
+    ],
+    [
+     427.6,
+     1445.1,
+     1,
+     0
+    ],
+    [
+     410.6,
+     1472.9,
+     0,
+     0
+    ],
+    [
+     390.3,
+     1488.1,
+     0,
+     1
+    ],
+    [
+     392.1,
+     1505.3,
+     0,
+     0
+    ],
+    [
+     373.7,
+     1523.3,
+     1,
+     0
+    ],
+    [
+     373.1,
+     1531.8,
+     3,
+     1
+    ],
+    [
+     431.1,
+     1551.3,
+     1,
+     0
+    ],
+    [
+     378.6,
+     1569.3,
+     2,
+     0
+    ],
+    [
+     401.9,
+     1583.7,
+     0,
+     1
+    ],
+    [
+     388.4,
+     1599.6,
+     0,
+     0
+    ],
+    [
+     429.2,
+     1621.5,
+     1,
+     0
+    ],
+    [
+     378,
+     1643.3,
+     3,
+     1
+    ],
+    [
+     399.5,
+     1656.9,
+     0,
+     0
+    ],
+    [
+     403.4,
+     1672.2,
+     0,
+     0
+    ],
+    [
+     421.4,
+     1693.4,
+     0,
+     1
+    ],
+    [
+     378.5,
+     1714.6,
+     1,
+     0
+    ],
+    [
+     395.4,
+     1731.6,
+     0,
+     0
+    ],
+    [
+     407.4,
+     1747.1,
+     0,
+     1
+    ],
+    [
+     421.5,
+     1759.1,
+     2,
+     0
+    ],
+    [
+     406,
+     1777.5,
+     0,
+     0
+    ],
+    [
+     426.6,
+     1785.4,
+     1,
+     1
+    ],
+    [
+     379.8,
+     1803.9,
+     1,
+     0
+    ],
+    [
+     422.4,
+     1821.1,
+     1,
+     0
+    ],
+    [
+     394.3,
+     1844.5,
+     0,
+     1
+    ],
+    [
+     410.8,
+     1866.6,
+     0,
+     0
+    ],
+    [
+     373.5,
+     1872.1,
+     3,
+     0
+    ],
+    [
+     395.2,
+     1892.2,
+     0,
+     1
+    ],
+    [
+     430.1,
+     1909.6,
+     1,
+     0
+    ],
+    [
+     382.7,
+     1924.9,
+     1,
+     0
+    ],
+    [
+     410.3,
+     1942.4,
+     0,
+     1
+    ],
+    [
+     425.3,
+     1959.9,
+     0,
+     0
+    ],
+    [
+     391.3,
+     1984.9,
+     0,
+     0
+    ],
+    [
+     403.7,
+     2002,
+     0,
+     1
+    ],
+    [
+     406.7,
+     2017.6,
+     0,
+     0
+    ],
+    [
+     426.9,
+     2030.3,
+     0,
+     0
+    ],
+    [
+     387,
+     2044.4,
+     0,
+     1
+    ],
+    [
+     407,
+     2058.4,
+     0,
+     0
+    ],
+    [
+     417.7,
+     2086.8,
+     1,
+     0
+    ],
+    [
+     394.8,
+     2096.6,
+     0,
+     1
+    ],
+    [
+     391,
+     2115.4,
+     0,
+     0
+    ],
+    [
+     386.9,
+     2139.6,
+     0,
+     0
+    ],
+    [
+     393.5,
+     2156.9,
+     0,
+     1
+    ],
+    [
+     408.7,
+     2171,
+     0,
+     0
+    ],
+    [
+     407.6,
+     2189.8,
+     0,
+     0
+    ],
+    [
+     424.5,
+     2194.5,
+     1,
+     1
+    ],
+    [
+     380.6,
+     2218.8,
+     0,
+     0
+    ],
+    [
+     421.4,
+     2229.2,
+     2,
+     0
+    ],
+    [
+     426.9,
+     2255.3,
+     3,
+     1
+    ],
+    [
+     382.5,
+     2264.8,
+     1,
+     0
+    ],
+    [
+     409.2,
+     2285.3,
+     0,
+     0
+    ],
+    [
+     425.5,
+     2301.1,
+     1,
+     1
+    ],
+    [
+     424.1,
+     2319.4,
+     3,
+     0
+    ],
+    [
+     371.4,
+     2334.4,
+     2,
+     0
+    ],
+    [
+     370.1,
+     2353.4,
+     3,
+     1
+    ],
+    [
+     403,
+     2366.1,
+     0,
+     0
+    ],
+    [
+     419.4,
+     2389.4,
+     0,
+     0
+    ],
+    [
+     422.9,
+     2402.5,
+     1,
+     1
+    ],
+    [
+     376.9,
+     2424.6,
+     1,
+     0
+    ],
+    [
+     423.6,
+     2442.8,
+     0,
+     0
+    ]
    ]
   },
   "street": {
@@ -12474,6 +16977,51 @@
     "h": 160,
     "slice": null
    },
+   "ui/pt-garden2-0": {
+    "w": 160,
+    "h": 160,
+    "slice": null
+   },
+   "ui/pt-garden2-1": {
+    "w": 160,
+    "h": 160,
+    "slice": null
+   },
+   "ui/pt-garden2-2": {
+    "w": 160,
+    "h": 160,
+    "slice": null
+   },
+   "ui/pt-pottery2-0": {
+    "w": 160,
+    "h": 160,
+    "slice": null
+   },
+   "ui/pt-pottery2-1": {
+    "w": 160,
+    "h": 160,
+    "slice": null
+   },
+   "ui/pt-pottery2-2": {
+    "w": 160,
+    "h": 160,
+    "slice": null
+   },
+   "ui/pt-sewing2-0": {
+    "w": 160,
+    "h": 160,
+    "slice": null
+   },
+   "ui/pt-sewing2-1": {
+    "w": 160,
+    "h": 160,
+    "slice": null
+   },
+   "ui/pt-sewing2-2": {
+    "w": 160,
+    "h": 160,
+    "slice": null
+   },
    "ui/dc-pots": {
     "w": 68,
     "h": 84,
@@ -12628,6 +17176,66 @@
     "w": 146,
     "h": 60,
     "slice": null
+   },
+   "ui/dc-paint-garden-0": {
+    "w": 152,
+    "h": 56,
+    "slice": null
+   },
+   "ui/dc-paint-garden-1": {
+    "w": 152,
+    "h": 56,
+    "slice": null
+   },
+   "ui/dc-paint-garden-2": {
+    "w": 152,
+    "h": 56,
+    "slice": null
+   },
+   "ui/dc-paint-garden-3": {
+    "w": 152,
+    "h": 56,
+    "slice": null
+   },
+   "ui/dc-paint-pottery-0": {
+    "w": 174,
+    "h": 50,
+    "slice": null
+   },
+   "ui/dc-paint-pottery-1": {
+    "w": 174,
+    "h": 50,
+    "slice": null
+   },
+   "ui/dc-paint-pottery-2": {
+    "w": 174,
+    "h": 50,
+    "slice": null
+   },
+   "ui/dc-paint-pottery-3": {
+    "w": 174,
+    "h": 50,
+    "slice": null
+   },
+   "ui/dc-paint-sewing-0": {
+    "w": 182,
+    "h": 54,
+    "slice": null
+   },
+   "ui/dc-paint-sewing-1": {
+    "w": 182,
+    "h": 54,
+    "slice": null
+   },
+   "ui/dc-paint-sewing-2": {
+    "w": 182,
+    "h": 54,
+    "slice": null
+   },
+   "ui/dc-paint-sewing-3": {
+    "w": 182,
+    "h": 54,
+    "slice": null
    }
   }
  },
@@ -12758,6 +17366,87 @@
      "memMB": 0.12
     },
     {
+     "group": "picker-0",
+     "file": "picker-0-0.json",
+     "image": "picker-0-0.webp",
+     "w": 384,
+     "h": 80,
+     "kb": 12,
+     "memMB": 0.12
+    },
+    {
+     "group": "picker-1",
+     "file": "picker-1-0.json",
+     "image": "picker-1-0.webp",
+     "w": 384,
+     "h": 80,
+     "kb": 12,
+     "memMB": 0.12
+    },
+    {
+     "group": "picker-2",
+     "file": "picker-2-0.json",
+     "image": "picker-2-0.webp",
+     "w": 384,
+     "h": 80,
+     "kb": 12,
+     "memMB": 0.12
+    },
+    {
+     "group": "stoker-0",
+     "file": "stoker-0-0.json",
+     "image": "stoker-0-0.webp",
+     "w": 448,
+     "h": 72,
+     "kb": 14,
+     "memMB": 0.12
+    },
+    {
+     "group": "stoker-1",
+     "file": "stoker-1-0.json",
+     "image": "stoker-1-0.webp",
+     "w": 448,
+     "h": 72,
+     "kb": 14,
+     "memMB": 0.12
+    },
+    {
+     "group": "stoker-2",
+     "file": "stoker-2-0.json",
+     "image": "stoker-2-0.webp",
+     "w": 448,
+     "h": 72,
+     "kb": 14,
+     "memMB": 0.12
+    },
+    {
+     "group": "tailor-0",
+     "file": "tailor-0-0.json",
+     "image": "tailor-0-0.webp",
+     "w": 512,
+     "h": 76,
+     "kb": 17,
+     "memMB": 0.15
+    },
+    {
+     "group": "tailor-1",
+     "file": "tailor-1-0.json",
+     "image": "tailor-1-0.webp",
+     "w": 512,
+     "h": 76,
+     "kb": 17,
+     "memMB": 0.15
+    },
+    {
+     "group": "tailor-2",
+     "file": "tailor-2-0.json",
+     "image": "tailor-2-0.webp",
+     "w": 512,
+     "h": 76,
+     "kb": 17,
+     "memMB": 0.15
+    },
+    {
      "group": "paint-bakery-1",
      "file": "paint-bakery-1-0.json",
      "image": "paint-bakery-1-0.webp",
@@ -12864,6 +17553,87 @@
      "h": 112,
      "kb": 16,
      "memMB": 0.12
+    },
+    {
+     "group": "paint-garden-1",
+     "file": "paint-garden-1-0.json",
+     "image": "paint-garden-1-0.webp",
+     "w": 308,
+     "h": 104,
+     "kb": 11,
+     "memMB": 0.12
+    },
+    {
+     "group": "paint-garden-2",
+     "file": "paint-garden-2-0.json",
+     "image": "paint-garden-2-0.webp",
+     "w": 308,
+     "h": 104,
+     "kb": 12,
+     "memMB": 0.12
+    },
+    {
+     "group": "paint-garden-3",
+     "file": "paint-garden-3-0.json",
+     "image": "paint-garden-3-0.webp",
+     "w": 308,
+     "h": 104,
+     "kb": 11,
+     "memMB": 0.12
+    },
+    {
+     "group": "paint-pottery-1",
+     "file": "paint-pottery-1-0.json",
+     "image": "paint-pottery-1-0.webp",
+     "w": 356,
+     "h": 100,
+     "kb": 14,
+     "memMB": 0.14
+    },
+    {
+     "group": "paint-pottery-2",
+     "file": "paint-pottery-2-0.json",
+     "image": "paint-pottery-2-0.webp",
+     "w": 356,
+     "h": 100,
+     "kb": 14,
+     "memMB": 0.14
+    },
+    {
+     "group": "paint-pottery-3",
+     "file": "paint-pottery-3-0.json",
+     "image": "paint-pottery-3-0.webp",
+     "w": 356,
+     "h": 100,
+     "kb": 15,
+     "memMB": 0.14
+    },
+    {
+     "group": "paint-sewing-1",
+     "file": "paint-sewing-1-0.json",
+     "image": "paint-sewing-1-0.webp",
+     "w": 372,
+     "h": 116,
+     "kb": 20,
+     "memMB": 0.16
+    },
+    {
+     "group": "paint-sewing-2",
+     "file": "paint-sewing-2-0.json",
+     "image": "paint-sewing-2-0.webp",
+     "w": 372,
+     "h": 116,
+     "kb": 20,
+     "memMB": 0.16
+    },
+    {
+     "group": "paint-sewing-3",
+     "file": "paint-sewing-3-0.json",
+     "image": "paint-sewing-3-0.webp",
+     "w": 372,
+     "h": 116,
+     "kb": 20,
+     "memMB": 0.16
     },
     {
      "group": "poljana",
@@ -12992,6 +17762,42 @@
      "memMB": 1.19
     },
     {
+     "group": "grown-garden",
+     "file": "grown-garden-0.json",
+     "image": "grown-garden-0.webp",
+     "w": 640,
+     "h": 1420,
+     "kb": 233,
+     "memMB": 3.47
+    },
+    {
+     "group": "grown-pottery",
+     "file": "grown-pottery-0.json",
+     "image": "grown-pottery-0.webp",
+     "w": 636,
+     "h": 1388,
+     "kb": 207,
+     "memMB": 3.37
+    },
+    {
+     "group": "grown-sewing",
+     "file": "grown-sewing-0.json",
+     "image": "grown-sewing-0.webp",
+     "w": 704,
+     "h": 1416,
+     "kb": 238,
+     "memMB": 3.8
+    },
+    {
+     "group": "quiet-set",
+     "file": "quiet-set-0.json",
+     "image": "quiet-set-0.webp",
+     "w": 484,
+     "h": 140,
+     "kb": 35,
+     "memMB": 0.26
+    },
+    {
      "group": "hog-0",
      "file": "hog-0-0.json",
      "image": "hog-0-0.webp",
@@ -13071,16 +17877,97 @@
      "h": 356,
      "kb": 53,
      "memMB": 0.7
+    },
+    {
+     "group": "hare-0",
+     "file": "hare-0-0.json",
+     "image": "hare-0-0.webp",
+     "w": 512,
+     "h": 376,
+     "kb": 45,
+     "memMB": 0.73
+    },
+    {
+     "group": "hare-1",
+     "file": "hare-1-0.json",
+     "image": "hare-1-0.webp",
+     "w": 512,
+     "h": 376,
+     "kb": 45,
+     "memMB": 0.73
+    },
+    {
+     "group": "hare-2",
+     "file": "hare-2-0.json",
+     "image": "hare-2-0.webp",
+     "w": 512,
+     "h": 376,
+     "kb": 46,
+     "memMB": 0.73
+    },
+    {
+     "group": "badger-0",
+     "file": "badger-0-0.json",
+     "image": "badger-0-0.webp",
+     "w": 488,
+     "h": 432,
+     "kb": 47,
+     "memMB": 0.8
+    },
+    {
+     "group": "badger-1",
+     "file": "badger-1-0.json",
+     "image": "badger-1-0.webp",
+     "w": 488,
+     "h": 432,
+     "kb": 47,
+     "memMB": 0.8
+    },
+    {
+     "group": "badger-2",
+     "file": "badger-2-0.json",
+     "image": "badger-2-0.webp",
+     "w": 488,
+     "h": 432,
+     "kb": 47,
+     "memMB": 0.8
+    },
+    {
+     "group": "raccoon-0",
+     "file": "raccoon-0-0.json",
+     "image": "raccoon-0-0.webp",
+     "w": 564,
+     "h": 204,
+     "kb": 41,
+     "memMB": 0.44
+    },
+    {
+     "group": "raccoon-1",
+     "file": "raccoon-1-0.json",
+     "image": "raccoon-1-0.webp",
+     "w": 564,
+     "h": 204,
+     "kb": 41,
+     "memMB": 0.44
+    },
+    {
+     "group": "raccoon-2",
+     "file": "raccoon-2-0.json",
+     "image": "raccoon-2-0.webp",
+     "w": 564,
+     "h": 204,
+     "kb": 41,
+     "memMB": 0.44
     }
    ],
-   "sheetsKB": 3316,
-   "sheetsMemMB": 48.6,
+   "sheetsKB": 4696,
+   "sheetsMemMB": 67.8,
    "groundTiles": 88,
    "groundKB": 1057,
    "groundTileKB": 12,
    "groundTileMemMB": 0.62,
    "groundAllMemMB": 54.6,
-   "uiKB": 1216
+   "uiKB": 1614
   },
   "3": {
    "sheets": [
@@ -13211,6 +18098,87 @@
      "memMB": 0.27
     },
     {
+     "group": "picker-0",
+     "file": "picker-0-0.json",
+     "image": "picker-0-0.webp",
+     "w": 568,
+     "h": 116,
+     "kb": 22,
+     "memMB": 0.25
+    },
+    {
+     "group": "picker-1",
+     "file": "picker-1-0.json",
+     "image": "picker-1-0.webp",
+     "w": 568,
+     "h": 116,
+     "kb": 21,
+     "memMB": 0.25
+    },
+    {
+     "group": "picker-2",
+     "file": "picker-2-0.json",
+     "image": "picker-2-0.webp",
+     "w": 568,
+     "h": 116,
+     "kb": 22,
+     "memMB": 0.25
+    },
+    {
+     "group": "stoker-0",
+     "file": "stoker-0-0.json",
+     "image": "stoker-0-0.webp",
+     "w": 672,
+     "h": 112,
+     "kb": 25,
+     "memMB": 0.29
+    },
+    {
+     "group": "stoker-1",
+     "file": "stoker-1-0.json",
+     "image": "stoker-1-0.webp",
+     "w": 672,
+     "h": 112,
+     "kb": 25,
+     "memMB": 0.29
+    },
+    {
+     "group": "stoker-2",
+     "file": "stoker-2-0.json",
+     "image": "stoker-2-0.webp",
+     "w": 672,
+     "h": 112,
+     "kb": 25,
+     "memMB": 0.29
+    },
+    {
+     "group": "tailor-0",
+     "file": "tailor-0-0.json",
+     "image": "tailor-0-0.webp",
+     "w": 472,
+     "h": 172,
+     "kb": 29,
+     "memMB": 0.31
+    },
+    {
+     "group": "tailor-1",
+     "file": "tailor-1-0.json",
+     "image": "tailor-1-0.webp",
+     "w": 472,
+     "h": 172,
+     "kb": 29,
+     "memMB": 0.31
+    },
+    {
+     "group": "tailor-2",
+     "file": "tailor-2-0.json",
+     "image": "tailor-2-0.webp",
+     "w": 472,
+     "h": 172,
+     "kb": 29,
+     "memMB": 0.31
+    },
+    {
      "group": "paint-bakery-1",
      "file": "paint-bakery-1-0.json",
      "image": "paint-bakery-1-0.webp",
@@ -13317,6 +18285,87 @@
      "h": 168,
      "kb": 28,
      "memMB": 0.27
+    },
+    {
+     "group": "paint-garden-1",
+     "file": "paint-garden-1-0.json",
+     "image": "paint-garden-1-0.webp",
+     "w": 464,
+     "h": 152,
+     "kb": 20,
+     "memMB": 0.27
+    },
+    {
+     "group": "paint-garden-2",
+     "file": "paint-garden-2-0.json",
+     "image": "paint-garden-2-0.webp",
+     "w": 464,
+     "h": 152,
+     "kb": 21,
+     "memMB": 0.27
+    },
+    {
+     "group": "paint-garden-3",
+     "file": "paint-garden-3-0.json",
+     "image": "paint-garden-3-0.webp",
+     "w": 464,
+     "h": 152,
+     "kb": 20,
+     "memMB": 0.27
+    },
+    {
+     "group": "paint-pottery-1",
+     "file": "paint-pottery-1-0.json",
+     "image": "paint-pottery-1-0.webp",
+     "w": 532,
+     "h": 152,
+     "kb": 25,
+     "memMB": 0.31
+    },
+    {
+     "group": "paint-pottery-2",
+     "file": "paint-pottery-2-0.json",
+     "image": "paint-pottery-2-0.webp",
+     "w": 532,
+     "h": 152,
+     "kb": 25,
+     "memMB": 0.31
+    },
+    {
+     "group": "paint-pottery-3",
+     "file": "paint-pottery-3-0.json",
+     "image": "paint-pottery-3-0.webp",
+     "w": 532,
+     "h": 152,
+     "kb": 26,
+     "memMB": 0.31
+    },
+    {
+     "group": "paint-sewing-1",
+     "file": "paint-sewing-1-0.json",
+     "image": "paint-sewing-1-0.webp",
+     "w": 556,
+     "h": 172,
+     "kb": 34,
+     "memMB": 0.36
+    },
+    {
+     "group": "paint-sewing-2",
+     "file": "paint-sewing-2-0.json",
+     "image": "paint-sewing-2-0.webp",
+     "w": 556,
+     "h": 172,
+     "kb": 34,
+     "memMB": 0.36
+    },
+    {
+     "group": "paint-sewing-3",
+     "file": "paint-sewing-3-0.json",
+     "image": "paint-sewing-3-0.webp",
+     "w": 556,
+     "h": 172,
+     "kb": 35,
+     "memMB": 0.36
     },
     {
      "group": "poljana",
@@ -13463,6 +18512,69 @@
      "memMB": 2.63
     },
     {
+     "group": "grown-garden",
+     "file": "grown-garden-0.json",
+     "image": "grown-garden-0.webp",
+     "w": 960,
+     "h": 1968,
+     "kb": 371,
+     "memMB": 7.21
+    },
+    {
+     "group": "grown-garden",
+     "file": "grown-garden-1.json",
+     "image": "grown-garden-1.webp",
+     "w": 880,
+     "h": 168,
+     "kb": 39,
+     "memMB": 0.56
+    },
+    {
+     "group": "grown-pottery",
+     "file": "grown-pottery-0.json",
+     "image": "grown-pottery-0.webp",
+     "w": 956,
+     "h": 2004,
+     "kb": 353,
+     "memMB": 7.31
+    },
+    {
+     "group": "grown-pottery",
+     "file": "grown-pottery-1.json",
+     "image": "grown-pottery-1.webp",
+     "w": 700,
+     "h": 68,
+     "kb": 19,
+     "memMB": 0.18
+    },
+    {
+     "group": "grown-sewing",
+     "file": "grown-sewing-0.json",
+     "image": "grown-sewing-0.webp",
+     "w": 1088,
+     "h": 2032,
+     "kb": 389,
+     "memMB": 8.43
+    },
+    {
+     "group": "grown-sewing",
+     "file": "grown-sewing-1.json",
+     "image": "grown-sewing-1.webp",
+     "w": 444,
+     "h": 68,
+     "kb": 11,
+     "memMB": 0.12
+    },
+    {
+     "group": "quiet-set",
+     "file": "quiet-set-0.json",
+     "image": "quiet-set-0.webp",
+     "w": 728,
+     "h": 208,
+     "kb": 61,
+     "memMB": 0.58
+    },
+    {
      "group": "hog-0",
      "file": "hog-0-0.json",
      "image": "hog-0-0.webp",
@@ -13542,16 +18654,97 @@
      "h": 608,
      "kb": 94,
      "memMB": 1.34
+    },
+    {
+     "group": "hare-0",
+     "file": "hare-0-0.json",
+     "image": "hare-0-0.webp",
+     "w": 552,
+     "h": 624,
+     "kb": 80,
+     "memMB": 1.31
+    },
+    {
+     "group": "hare-1",
+     "file": "hare-1-0.json",
+     "image": "hare-1-0.webp",
+     "w": 552,
+     "h": 624,
+     "kb": 80,
+     "memMB": 1.31
+    },
+    {
+     "group": "hare-2",
+     "file": "hare-2-0.json",
+     "image": "hare-2-0.webp",
+     "w": 552,
+     "h": 624,
+     "kb": 80,
+     "memMB": 1.31
+    },
+    {
+     "group": "badger-0",
+     "file": "badger-0-0.json",
+     "image": "badger-0-0.webp",
+     "w": 576,
+     "h": 716,
+     "kb": 82,
+     "memMB": 1.57
+    },
+    {
+     "group": "badger-1",
+     "file": "badger-1-0.json",
+     "image": "badger-1-0.webp",
+     "w": 576,
+     "h": 716,
+     "kb": 82,
+     "memMB": 1.57
+    },
+    {
+     "group": "badger-2",
+     "file": "badger-2-0.json",
+     "image": "badger-2-0.webp",
+     "w": 576,
+     "h": 716,
+     "kb": 82,
+     "memMB": 1.57
+    },
+    {
+     "group": "raccoon-0",
+     "file": "raccoon-0-0.json",
+     "image": "raccoon-0-0.webp",
+     "w": 508,
+     "h": 452,
+     "kb": 69,
+     "memMB": 0.88
+    },
+    {
+     "group": "raccoon-1",
+     "file": "raccoon-1-0.json",
+     "image": "raccoon-1-0.webp",
+     "w": 508,
+     "h": 452,
+     "kb": 69,
+     "memMB": 0.88
+    },
+    {
+     "group": "raccoon-2",
+     "file": "raccoon-2-0.json",
+     "image": "raccoon-2-0.webp",
+     "w": 508,
+     "h": 452,
+     "kb": 69,
+     "memMB": 0.88
     }
    ],
-   "sheetsKB": 5965,
-   "sheetsMemMB": 106.4,
+   "sheetsKB": 8366,
+   "sheetsMemMB": 147.4,
    "groundTiles": 88,
    "groundKB": 1690,
    "groundTileKB": 19,
    "groundTileMemMB": 1.4,
    "groundAllMemMB": 123.2,
-   "uiKB": 2097
+   "uiKB": 2794
   }
  }
 }
