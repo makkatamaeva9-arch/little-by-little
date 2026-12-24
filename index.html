@@ -12,7 +12,17 @@
 <link rel="icon" type="image/png" sizes="192x192" href="/little-by-little/icons/icon-192.png">
 <link rel="apple-touch-icon" href="/little-by-little/icons/apple-touch-icon.png">
 <title>Little by little</title>
-  <script type="module" crossorigin src="/little-by-little/assets/index-DxsMi3ic.js"></script>
+<!-- Экран загрузки (замечание Baudi 23.12.2026): виден с первой отрисовки, до кода, картинок и шрифтов игры; стили игры подключаются после него
+     (vite.config.ts). Что и когда он закрывает — src/loading.ts, src/game/useLoading.ts. Кот — из игры: cat() в art/style-final.html. Страница — до 14 КБ. -->
+<style>html,body{background:#b9c98f;margin:0;overflow:hidden}#loading{height:100vh;z-index:10;background:#b9c98f;height:100lvh;position:absolute;top:0;left:0;right:0;overflow:hidden}#loading[hidden]{display:none}#loading.ld-low{z-index:1}#loading.ld-off{opacity:0;pointer-events:none;transition:opacity .4s ease-in}.ld{width:320px;height:480px;margin:-240px -160px;transition:scale .5s,translate .5s;position:absolute;top:48%;left:50%}@media (min-width:400px){.ld{scale:1.1}}@media (max-height:540px){.ld{scale:.85}}@media (max-height:430px){.ld{scale:.65}}.ld-again .ld{transition:none;animation:.4s .6s backwards ld-in}.ld svg{stroke-linejoin:round;stroke-linecap:round;position:absolute;overflow:visible}.ld path{vector-effect:non-scaling-stroke}.ld-back{width:320px;height:430px}.o{stroke:#6b4a30;stroke-width:2.4px}.t{fill:none;stroke-width:4.4px}.ld-cat{transform-origin:0 0;position:absolute;top:140px;left:-22px;scale:.92}.ld-cat svg{fill:none;stroke:#6b4a30;stroke-width:2.1px}.m{fill:none;stroke:#c1824a;stroke-width:2.8px}.w{stroke-width:1.2px}.ld-tail{transform-origin:104px 122px;animation:8s ease-in-out .8s infinite ld-tail}.ld-hd{transform-origin:80px 90px;animation:8s .8s infinite ld-hd;position:absolute}.ld-ear{transform-origin:100px 46px;animation:8s .8s infinite ld-ear}.ld-lid{opacity:0;animation:8s .8s infinite ld-lid}.ld-tea{animation:8s ease-in-out .8s infinite ld-tea}.ld-cat .ld-steam{stroke:#fffaf0;stroke-width:3px;opacity:.9;animation:8s .8s infinite ld-steam}.ld-path i{opacity:0;transition:transform .4s cubic-bezier(.3,1.6,.5,1),opacity .16s;position:absolute;transform:translateY(-18px)rotate(-5deg)}.ld-path .on{opacity:1;transform:none}.ld-path svg{fill:#c9a274;stroke:#6b4a30;stroke-width:2.1px;width:100%;height:100%}.ld-path i:nth-child(3n) svg{fill:#bb9163}.ld-path i:nth-child(4n+1) svg{fill:#d3ae7e}.ld-say{text-align:center;color:#4a3626;margin:0;font:700 17px/1.3 ui-rounded,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;position:absolute;top:444px;left:-24px;right:-24px}.ld-low .ld-say{font-size:calc(15.5px/var(--k,1));left:-400px;right:-400px}@keyframes ld-tea{0%,3%,40%,to{transform:none}13%,21%,29%{transform:translateY(-22px)}17%,25%{transform:translateY(-24px)}}@keyframes ld-hd{0%,5%,38%,to{transform:none}14%,29%{transform:translateY(-1px)rotate(-3deg)}}@keyframes ld-lid{0%,8%,33%,69%,72%,to{opacity:0}12%,30%,70%,71%{opacity:1}}@keyframes ld-steam{0%,52%,76%,to{opacity:.9;transform:none}6%,64%,88%{opacity:0;transform:translateY(-7px)}7%,42%,65%,89%{opacity:0;transform:translateY(5px)}}@keyframes ld-tail{0%,42%,60%,to{transform:none}48%,55%{transform:rotate(9deg)}51%{transform:rotate(2deg)}}@keyframes ld-ear{0%,76%,80%,84%,to{transform:none}78%,82%{transform:rotate(9deg)}}@keyframes ld-in{0%{opacity:0}}@media (prefers-reduced-motion:reduce){.ld *{animation:none!important}.ld *,.ld{transition:none!important}}[data-calm] .ld *{animation:none!important}[data-calm] .ld *,[data-calm] .ld{transition:none!important}</style>
+<script>
+// до кода игры: «меньше движения», подпись при слабой сети и без неё
+try{if(localStorage.getItem('lbl:calm')==='1')document.documentElement.dataset.calm=''}catch(e){}
+function ldSay(t){document.querySelector('.ld-say').textContent=t}
+ldSlow=setTimeout(ldSay,6000,'Интернет слабый — карта ещё едет');
+addEventListener('error',function(e){if(e.target.tagName==='SCRIPT'){clearTimeout(ldSlow);ldSay('Нет связи. Откройте игру ещё раз, когда появится интернет.')}},true);
+</script>
+  <script type="module" crossorigin src="/little-by-little/assets/index-4u8J9KHK.js"></script>
   <link rel="modulepreload" crossorigin href="/little-by-little/assets/CanvasPool-DzuCm1vb.js">
   <link rel="modulepreload" crossorigin href="/little-by-little/assets/Filter-Df5X-QNT.js">
   <link rel="modulepreload" crossorigin href="/little-by-little/assets/canvasUtils-U4WZZEj-.js">
@@ -22,9 +32,68 @@
   <link rel="modulepreload" crossorigin href="/little-by-little/assets/getTextureBatchBindGroup-CEQHRttu.js">
   <link rel="modulepreload" crossorigin href="/little-by-little/assets/GraphicsContext-B4Vuf2rj.js">
   <link rel="modulepreload" crossorigin href="/little-by-little/assets/getTexelRangeRects-IEiH1ojj.js">
-  <link rel="stylesheet" crossorigin href="/little-by-little/assets/index-B5X_mLRX.css">
-<meta name="lbl-build" content="8ed03d9c643b"></head>
+<meta name="lbl-build" content="6e62f7f854b4"></head>
 <body>
+<div id="loading"><div class="ld">
+<div aria-hidden="true">
+<svg class="ld-back" viewBox="0 0 320 430"><defs>
+<symbol id="ld-p" viewBox="0 0 100 17" preserveAspectRatio="none"><path d="M2 3Q30 1 60 2.5T98 2Q100 8 98 14Q70 16 40 14.5T2 14.5Q0 8 2 3Z"/><path d="M8 8v.1M92 8v.1M20 6h26M54 11.5h24" opacity=".6"/></symbol>
+<path id="ld-t" d="M23.7-28.5v.1m-.1 10q.6 9 0 17M39-28q-1 12 0 21q1 6 7 4.5M32-20q7-1 14 0M56-28q-1 12 0 21q1 6 7 4.5M49-20q7-1 14 0M69-28.5q1 13 .6 27M78-10.5Q87-12 93-13.8Q92-20 85.5-20Q78-19 77.5-10T85-1.9Q90-1.7 93.5-4.3"/>
+<g id="ld-w"><path d="M3-28.5Q4-14 3-2.5Q10-3.5 18-2.3M108-28.5Q107-14 108.2-2M108-13Q112-18 117-17.3Q122-16 121.8-10T115-2.6Q111-2.3 108.2-4M127-17.5Q128-9 134-6M140.5-18Q138-6 133 1.5T124 7M156-28.5q1 13 .6 27"/><use href="#ld-t"/><use href="#ld-t" x="138.8"/></g>
+<path id="ld-k" d="M0-27Q8-34 16-27Q27-28 27-17Q36-10 28-1Q29 10 17 9Q8 16-1 10Q-13 14-17 6Q-29 5-26-6Q-33-16-21-20Q-17-32 0-27Z"/>
+<path id="ld-s" d="M0-140Q10-114 30-96Q22-90 14-93Q26-70 46-56Q36-47 24-51Q34-30 56-14Q50-2 36-5Q2 12-36-5Q-52-2-56-14Q-34-30-24-51Q-36-47-46-56Q-26-70-14-93Q-22-90-30-96Q-10-114 0-140Z"/>
+<path id="ld-g" d="M0 0q-2-8-6-11M2 0q0-9 1-13M4 0q2-7 6-10"/>
+<linearGradient id="ld-u" x2="0" y2="1"><stop stop-color="#e5d7ab" stop-opacity="0"/><stop offset=".22" stop-color="#e5d7ab"/></linearGradient><linearGradient id="ld-v" x2="0" y2="1"><stop stop-color="#cfc091" stop-opacity="0"/><stop offset=".3" stop-color="#cfc091"/></linearGradient></defs>
+<path d="M-40 300Q-56 214 70 200Q190 184 300 206Q392 226 366 320Q330 420 170 424Q-20 420-40 300Z" fill="#c9d9a3" opacity=".8"/>
+<g class="o" opacity=".5" fill="#93b286"><use href="#ld-s" transform="translate(108 168)scale(.6)" fill="#83aa90"/><use href="#ld-s" transform="translate(228 166)scale(.62)" fill="#83aa90"/><use href="#ld-k" transform="translate(142 160)scale(.8)"/><use href="#ld-k" transform="translate(188 160)scale(.76)"/><use href="#ld-k" transform="translate(-14 172)"/><use href="#ld-k" transform="translate(330 178)"/></g>
+<path d="M97 408Q113 364 124 320Q134 262 140 226Q146 190 158 168L186 168Q192 200 198 232Q206 270 224 320Q238 362 243 408Q247 421 232 423Q170 432 106 423Q92 420 97 408Z" fill="url(#ld-u)" stroke="url(#ld-v)" stroke-width="3"/>
+<g fill="#3b2a24" opacity=".13"><ellipse cx="40" cy="190" rx="44" ry="8"/><ellipse cx="286" cy="192" rx="42" ry="8"/><ellipse cx="236" cy="252" rx="18" ry="4"/><ellipse cx="56" cy="312" rx="56" ry="9"/></g>
+<g class="o"><path d="M280 140h13q0 30 4 48q-10 5-21 0Q281 170 280 140Z" fill="#a87b50"/>
+<use href="#ld-s" x="34" y="172" fill="#6f9c84"/>
+<g fill="#7fa377"><use href="#ld-k" transform="translate(266 132)scale(1.2)"/><use href="#ld-k" transform="translate(310 128)scale(-1.3 1.2)"/><use href="#ld-k" transform="translate(292 94)scale(1.5)" fill="#8db183"/></g>
+<g fill="#86ab78"><use href="#ld-k" transform="translate(112 174)scale(.8 .6)"/><use href="#ld-k" transform="translate(214 172)scale(-.8 .62)"/></g></g>
+<path d="M14 76q20 9 42 0M0 117q32 12 68 0M304 66q8-7 16 0m-12 18q8-6 15 1M262 126q7-6 13 0m30-6q8-6 14 0M102 168q6-5 11 0m88 0q6-5 12-1" fill="none" stroke="#4f7458" stroke-width="2" opacity=".55"/>
+<path d="M113 170v.1m9 3v.1m-7 9v.1m91-2v.1m9-11v.1" stroke="#d9604f" stroke-width="5.2"/>
+<g class="o"><path d="M91 50q8-3 15 0l1 200q-8 4-17 0ZM229 50q8-3 15 0l1 200q-8 4-17 0Z" fill="#b98d5c"/><path d="M27 39Q90 34 160 36T294 38Q298 70 293 101Q160 107 26 102Q22 70 27 39Z" fill="#dcb988"/></g>
+<path d="M36 50h42m150 0h54M38 92h26m66 2h74m56-2h24M94 130q2 20 0 40m8 30v34M233 126q2 30 0 50m7 20v40" fill="none" stroke="#a87b50" stroke-width="1.7" opacity=".75"/>
+<path d="M36 45v.1m248 0v.1M36 96v.1m248 0v.1" stroke="#6b4a30" stroke-width="5"/>
+<g class="t" transform="translate(43 86)"><use href="#ld-w" y="1.5" stroke="#f3e0bd"/><use href="#ld-w" stroke="#5a3a26"/></g>
+<g class="o"><path d="M12 270q40-9 84 0l5 38q-46 13-94 0Z" fill="#a87b50"/><path d="M11 270q43-18 86 0q-43 18-86 0Z" fill="#e8cd9e"/></g><path d="M20 286v13m12-6v12m46-15v14m12-20v11" fill="none" stroke="#7d5735" stroke-width="1.6" opacity=".6"/>
+<g fill="none" stroke="#8da668" stroke-width="2"><use href="#ld-g" x="124" y="262"/><use href="#ld-g" x="260" y="300"/><use href="#ld-g" x="40" y="330"/><use href="#ld-g" x="286" y="372"/><use href="#ld-g" x="214" y="254"/><use href="#ld-g" x="-10" y="-60"/><use href="#ld-g" x="250" y="-90"/><use href="#ld-g" x="70" y="-130"/><use href="#ld-g" x="320" y="-30"/><use href="#ld-g" x="-20" y="460"/><use href="#ld-g" x="300" y="500"/><use href="#ld-g" x="120" y="540"/><use href="#ld-g" x="210" y="610"/><use href="#ld-g" x="30" y="620"/></g>
+<path d="M70 346v.1m5 3v.1m-2 5v.1m-6 0v.1m-2-5v.1" stroke="#fffaf0" stroke-width="6"/><path d="M282 324v.1m5 3v.1m-2 5v.1m-6 0v.1m-2-5v.1" stroke="#e79a8c" stroke-width="6"/><path d="M70 351v.1M282 329v.1" stroke="#f0c95f" stroke-width="5"/>
+</svg>
+<div class="ld-cat">
+<svg class="ld-tail"><path d="M100 124C106 131 118 134 124 132S138 117 138 106S130 89 124 90S119 97 121 100S125 113 123 116S108 118 104 118S99 121 100 124Z" fill="#e2a66e"/><path d="M118 95Q124 100 135 96Q131 88 124 90Q119 92 118 95Z" fill="#fbf0dc" stroke="none"/><path d="M124 108q7-2 13 1M119 120q8 0 12 6M110 119q2 6 3 11" class="m"/></svg>
+<svg><path d="M63 88Q52 104 51 121Q50 139 66 141Q80 143 94 141Q110 139 109 121Q108 104 97 88Z" fill="#e2a66e"/><path d="M52.5 113q5-1.5 8 1M52 122q5-1.5 8 1M107.5 113q-5-1.5-8 1M108 122q-5-1.5-8 1" class="m"/><path d="M67 98H93L98 124Q99 135 95 139Q80 143 65 139Q61 135 62 124Z" fill="#f7f0e2"/><g fill="#fbf0dc"><ellipse cx="66" cy="149" rx="9.5" ry="8.5"/><ellipse cx="94" cy="149" rx="9.5" ry="8.5"/></g><path d="M63 151v5M69 151v5M91 151v5M97 151v5" class="w"/></svg>
+<div class="ld-hd">
+<svg class="ld-ear"><path d="M115 53Q122 25 111 17Q99 22 86 38Z" fill="#e2a66e"/><path d="M110 46Q113 30 108 25Q101 29 94 39Z" fill="#eeb0a4" stroke="none"/></svg>
+<svg><path d="M45 53Q38 25 49 17Q61 22 74 38Z" fill="#e2a66e"/><path d="M50 46Q47 30 52 25Q59 29 66 39Z" fill="#eeb0a4" stroke="none"/><path d="M80 31Q105 31 116 48Q123 59 121 69L128 71L121 76L126 82L116 84Q106 94 80 94Q54 94 44 84L34 82L39 76L32 71L39 69Q37 59 44 48Q55 31 80 31Z" fill="#e2a66e"/><path d="M116 50Q122 59 120 69L126 71L120 76L124 81L116 83Q106 93 80 93Q62 93 53 88Q98 90 110 74Q116 62 116 50Z" fill="#5b3b3a" opacity=".13" stroke="none"/><ellipse cx="80" cy="81" rx="15.5" ry="10.5" fill="#fbf0dc" stroke="none"/><path d="M72 34l2 10M80 34v11M88 34l-2 10" class="m"/>
+<g id="ld-e"><path d="M40 57.5q7-1.5 10 1.5M40.5 64.5q6-.5 9 2" class="m"/><ellipse cx="51" cy="78" rx="6" ry="3.5" fill="#ea968a" opacity=".55" stroke="none"/><path d="M45 72q-9-3.5-17-3M45 77q-8 .5-15 4.5" class="w"/><ellipse cx="63" cy="68" rx="3" ry="3.9" fill="#3a2c27" stroke="none"/></g><use href="#ld-e" transform="matrix(-1 0 0 1 160 0)"/>
+<path d="M62 66.5v.1M96 66.5v.1" stroke="#fff"/><path d="M80 76.3q-3.5 4.6-7.5 1.5M80 76.3q3.5 4.6 7.5 1.5" class="w"/><path d="M76.6 72.6h6.8l-3.4 3.7Z" fill="#d8887a" class="w"/>
+<g transform="rotate(-8 80 30)"><path d="M57 31Q48 21 59 14Q62 4 77 8Q86 1 96 8Q110 7 107 19Q114 26 105 31Z" fill="#fbf6ea"/><path d="M68 13q-3 7-1 13M80 10q1 8 0 17M93 13q3 7 1 13" class="w"/><path d="M61 27H99Q102 27 102 31V34Q102 37.5 99 37.5H61Q58 37.5 58 34V31Q58 27 61 27Z" fill="#f4ecd9"/></g></svg>
+<svg class="ld-lid"><path d="M57 63h12v11h-12zM91 63h12v11h-12z" fill="#e2a66e" stroke="none"/><path d="M58 68.5q5 4 10 0M92 68.5q5 4 10 0"/></svg>
+</div>
+<svg class="ld-tea"><path d="M67 104h26l-2 16q-.5 4-4.5 4h-13q-4 0-4.5-4Z" fill="#d9775f"/><ellipse cx="80" cy="104" rx="13" ry="3.5" fill="#a8703f"/><path d="M74 112v7" stroke="#f0a58f"/><g fill="#e2a66e"><ellipse cx="60" cy="110" rx="6.8" ry="13" transform="rotate(-38 60 110)"/><ellipse cx="100" cy="110" rx="6.8" ry="13" transform="rotate(38 100 110)"/></g></svg>
+<svg class="ld-steam"><path d="M74 100q-4-4 0-8t0-8M86 100q-4-4 0-8t0-8"/></svg>
+</div>
+<div class="ld-path">
+<i class="on" style="left:102px;top:394px;width:134px;height:19px;rotate:-1.2deg"><svg><use href="#ld-p"/></svg></i>
+<i style="left:112px;top:373px;width:121px;height:18px;rotate:0.9deg"><svg><use href="#ld-p"/></svg></i>
+<i style="left:116px;top:354px;width:109px;height:17px;rotate:-0.5deg"><svg><use href="#ld-p"/></svg></i>
+<i style="left:125px;top:335px;width:99px;height:17px;rotate:1.3deg"><svg><use href="#ld-p"/></svg></i>
+<i style="left:127px;top:317px;width:91px;height:16px;rotate:-0.9deg"><svg><use href="#ld-p"/></svg></i>
+<i style="left:132px;top:299px;width:84px;height:15px;rotate:0.6deg"><svg><use href="#ld-p"/></svg></i>
+<i style="left:133px;top:283px;width:76px;height:14px;rotate:-1.2deg"><svg><use href="#ld-p"/></svg></i>
+<i style="left:139px;top:267px;width:68px;height:13px;rotate:0.9deg"><svg><use href="#ld-p"/></svg></i>
+<i style="left:139px;top:252px;width:59px;height:12px;rotate:-0.5deg"><svg><use href="#ld-p"/></svg></i>
+<i style="left:145px;top:238px;width:53px;height:12px;rotate:1.3deg"><svg><use href="#ld-p"/></svg></i>
+<i style="left:143px;top:225px;width:49px;height:11px;rotate:-0.9deg"><svg><use href="#ld-p"/></svg></i>
+<i style="left:147px;top:213px;width:44px;height:10px;rotate:0.6deg"><svg><use href="#ld-p"/></svg></i>
+</div>
+</div>
+<p class="ld-say" role="status">Открываем поляну…</p>
+</div></div>
+<link rel="stylesheet" crossorigin href="/little-by-little/assets/index-BgB_SFVM.css">
 <div id="root"></div>
 </body>
 </html>

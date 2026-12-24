@@ -1,0 +1,326 @@
+{
+ "frames": {
+  "pond2/bank": {
+   "frame": {
+    "x": 0,
+    "y": 518,
+    "w": 768,
+    "h": 390
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 768,
+    "h": 390
+   },
+   "sourceSize": {
+    "w": 768,
+    "h": 390
+   },
+   "anchor": {
+    "x": 0.50391,
+    "y": 0.93846
+   }
+  },
+  "pond2/water": {
+   "frame": {
+    "x": 0,
+    "y": 910,
+    "w": 741,
+    "h": 378
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 741,
+    "h": 378
+   },
+   "sourceSize": {
+    "w": 741,
+    "h": 378
+   },
+   "anchor": {
+    "x": 0.50607,
+    "y": 0.95238
+   }
+  },
+  "pond2/pebbles": {
+   "frame": {
+    "x": 0,
+    "y": 1290,
+    "w": 441,
+    "h": 348
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 441,
+    "h": 348
+   },
+   "sourceSize": {
+    "w": 441,
+    "h": 348
+   },
+   "anchor": {
+    "x": 0.13605,
+    "y": 0.90517
+   }
+  },
+  "pond2/shed": {
+   "frame": {
+    "x": 443,
+    "y": 1290,
+    "w": 273,
+    "h": 306
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 273,
+    "h": 306
+   },
+   "sourceSize": {
+    "w": 273,
+    "h": 306
+   },
+   "anchor": {
+    "x": -0.52747,
+    "y": 1.85294
+   }
+  },
+  "pond2/deck": {
+   "frame": {
+    "x": 0,
+    "y": 1640,
+    "w": 549,
+    "h": 270
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 549,
+    "h": 270
+   },
+   "sourceSize": {
+    "w": 549,
+    "h": 270
+   },
+   "anchor": {
+    "x": 0.97268,
+    "y": 1.14444
+   }
+  },
+  "pond2/barrel": {
+   "frame": {
+    "x": 685,
+    "y": 1640,
+    "w": 117,
+    "h": 159
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 117,
+    "h": 159
+   },
+   "sourceSize": {
+    "w": 117,
+    "h": 159
+   },
+   "anchor": {
+    "x": 3.94872,
+    "y": 1.9434
+   }
+  },
+  "pond2/posts": {
+   "frame": {
+    "x": 431,
+    "y": 0,
+    "w": 342,
+    "h": 348
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 342,
+    "h": 348
+   },
+   "sourceSize": {
+    "w": 342,
+    "h": 348
+   },
+   "anchor": {
+    "x": 1.44737,
+    "y": 1.35345
+   }
+  },
+  "pond2/lantern": {
+   "frame": {
+    "x": 775,
+    "y": 0,
+    "w": 54,
+    "h": 96
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 54,
+    "h": 96
+   },
+   "sourceSize": {
+    "w": 54,
+    "h": 96
+   },
+   "anchor": {
+    "x": 3.16667,
+    "y": 4.59375
+   }
+  },
+  "pond2/bucket": {
+   "frame": {
+    "x": 770,
+    "y": 518,
+    "w": 57,
+    "h": 75
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 57,
+    "h": 75
+   },
+   "sourceSize": {
+    "w": 57,
+    "h": 75
+   },
+   "anchor": {
+    "x": 4.21053,
+    "y": 2.8
+   }
+  },
+  "pond2/reeds": {
+   "frame": {
+    "x": 551,
+    "y": 1640,
+    "w": 132,
+    "h": 225
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 132,
+    "h": 225
+   },
+   "sourceSize": {
+    "w": 132,
+    "h": 225
+   },
+   "anchor": {
+    "x": -2.09091,
+    "y": 1
+   }
+  },
+  "pond2/scaffold": {
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 429,
+    "h": 516
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 429,
+    "h": 516
+   },
+   "sourceSize": {
+    "w": 429,
+    "h": 516
+   },
+   "anchor": {
+    "x": 1.25874,
+    "y": 1.15116
+   }
+  },
+  "smoker/body": {
+   "frame": {
+    "x": 718,
+    "y": 1290,
+    "w": 111,
+    "h": 108
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 111,
+    "h": 108
+   },
+   "sourceSize": {
+    "w": 111,
+    "h": 108
+   },
+   "anchor": {
+    "x": 0.51351,
+    "y": 0.84722
+   }
+  },
+  "smoker/rack": {
+   "frame": {
+    "x": 743,
+    "y": 910,
+    "w": 84,
+    "h": 81
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 84,
+    "h": 81
+   },
+   "sourceSize": {
+    "w": 84,
+    "h": 81
+   },
+   "anchor": {
+    "x": 0.16071,
+    "y": 0.83333
+   }
+  }
+ },
+ "meta": {
+  "app": "little-by-little tools/bake.cjs",
+  "image": "khutor-pond-0.webp",
+  "format": "RGBA8888",
+  "size": {
+   "w": 832,
+   "h": 1912
+  },
+  "scale": "3"
+ }
+}

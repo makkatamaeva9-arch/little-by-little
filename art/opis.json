@@ -168,6 +168,39 @@
     "3": 9.7
    }
   },
+  "khutor-apiary": {
+   "title": "Этап 2 «Хутор»: пасека 4–6 уровня, её леса и материалы, цвета крыши, медведь-медогон в трёх мастях и его место сна",
+   "sheets": {
+    "2": [
+     "khutor-apiary-0.json"
+    ],
+    "3": [
+     "khutor-apiary-0.json",
+     "khutor-apiary-1.json"
+    ]
+   },
+   "memMB": {
+    "2": 4.4,
+    "3": 9.8
+   }
+  },
+  "khutor-pond": {
+   "title": "Этап 2 «Хутор»: пруд 4–6 уровня, его леса и материалы, цвета крыши, лягушка-коптильщик в трёх мастях и её место сна",
+   "sheets": {
+    "2": [
+     "khutor-pond-0.json",
+     "khutor-pond-1.json"
+    ],
+    "3": [
+     "khutor-pond-0.json",
+     "khutor-pond-1.json"
+    ]
+   },
+   "memMB": {
+    "2": 5,
+    "3": 11.1
+   }
+  },
   "lavka": {
    "title": "Этап 2 «Хутор»: лавка — двенадцать украшений, мощение тропинки, метки мест, цвета навеса пекарни и крыши столярки",
    "sheets": {
@@ -1963,6 +1996,216 @@
        0,
        0
       ]
+     },
+     {
+      "name": "2/earth",
+      "frame": "apiary2/earth",
+      "z": 6,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/sunflowers",
+      "frame": "apiary2/sunflowers",
+      "z": 7,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/house",
+      "frame": "apiary2/house",
+      "z": 8,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/shelf",
+      "frame": "apiary2/shelf",
+      "z": 9,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/wattle",
+      "frame": "apiary2/wattle",
+      "z": 10,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/deck",
+      "frame": "apiary2/deck",
+      "z": 11,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/hive1",
+      "frame": "apiary2/hive1",
+      "z": 12,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/hive2",
+      "frame": "apiary2/hive2",
+      "z": 13,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/hive3",
+      "frame": "apiary2/hive3",
+      "z": 14,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/herbs",
+      "frame": "apiary2/herbs",
+      "z": 15,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/posts",
+      "frame": "apiary2/posts",
+      "z": 16,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/roof",
+      "frame": "apiary2/roof",
+      "z": 17,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/vane",
+      "frame": "apiary2/vane",
+      "z": 18,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/sign",
+      "frame": "apiary2/sign",
+      "z": 19,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/flowers",
+      "frame": "apiary2/flowers",
+      "z": 20,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/lav",
+      "frame": "apiary2/lav",
+      "z": 21,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/step",
+      "frame": "apiary2/step",
+      "z": 22,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/extractor",
+      "frame": "apiary2/extractor",
+      "z": 23,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/bucket",
+      "frame": "apiary2/bucket",
+      "z": 24,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/smoker",
+      "frame": "apiary2/smoker",
+      "z": 25,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/table",
+      "frame": "apiary2/table",
+      "z": 26,
+      "at": [
+       0,
+       0
+      ],
+      "front": true
+     },
+     {
+      "name": "2/skep",
+      "frame": "apiary2/skep",
+      "z": 27,
+      "at": [
+       0,
+       0
+      ],
+      "front": true
+     },
+     {
+      "name": "2/keg",
+      "frame": "apiary2/keg",
+      "z": 28,
+      "at": [
+       0,
+       0
+      ],
+      "front": true
      }
     ],
     "levels": {
@@ -1983,6 +2226,69 @@
       "lav",
       "table",
       "skep"
+     ],
+     "4": [
+      "2/earth",
+      "2/sunflowers",
+      "2/wattle",
+      "2/deck",
+      "2/hive1",
+      "2/hive2",
+      "2/hive3",
+      "2/posts",
+      "2/roof",
+      "2/lav",
+      "2/step",
+      "2/extractor",
+      "2/bucket",
+      "2/table",
+      "2/skep"
+     ],
+     "5": [
+      "2/earth",
+      "2/sunflowers",
+      "2/shelf",
+      "2/wattle",
+      "2/deck",
+      "2/hive1",
+      "2/hive2",
+      "2/hive3",
+      "2/herbs",
+      "2/posts",
+      "2/roof",
+      "2/flowers",
+      "2/lav",
+      "2/step",
+      "2/extractor",
+      "2/bucket",
+      "2/smoker",
+      "2/table",
+      "2/skep"
+     ],
+     "6": [
+      "2/earth",
+      "2/sunflowers",
+      "2/house",
+      "2/shelf",
+      "2/wattle",
+      "2/deck",
+      "2/hive1",
+      "2/hive2",
+      "2/hive3",
+      "2/herbs",
+      "2/posts",
+      "2/roof",
+      "2/vane",
+      "2/sign",
+      "2/flowers",
+      "2/lav",
+      "2/step",
+      "2/extractor",
+      "2/bucket",
+      "2/smoker",
+      "2/table",
+      "2/skep",
+      "2/keg"
      ]
     },
     "build": {
@@ -2021,6 +2327,191 @@
        {
         "level": 3
        }
+      ],
+      "4": [
+       {
+        "show": 3,
+        "add": [
+         "scaffold",
+         "stack"
+        ]
+       },
+       {
+        "show": 3,
+        "add": [
+         "scaffold",
+         "stack",
+         "poles"
+        ]
+       },
+       {
+        "show": 3,
+        "add": [
+         "scaffold",
+         "stack",
+         "poles",
+         "straw"
+        ]
+       },
+       {
+        "level": 4
+       }
+      ],
+      "5": [
+       {
+        "show": 4,
+        "add": [
+         "scaffold2",
+         "stack2"
+        ]
+       },
+       {
+        "show": 4,
+        "add": [
+         "scaffold2",
+         "stack2",
+         "2/shelf"
+        ]
+       },
+       {
+        "show": 4,
+        "add": [
+         "scaffold2",
+         "stack2",
+         "2/shelf",
+         "2/smoker"
+        ]
+       },
+       {
+        "level": 5
+       }
+      ],
+      "6": [
+       {
+        "show": 5,
+        "add": [
+         "scaffold2",
+         "stack2"
+        ]
+       },
+       {
+        "show": 5,
+        "add": [
+         "scaffold2",
+         "stack2",
+         "2/house"
+        ]
+       },
+       {
+        "show": 5,
+        "add": [
+         "scaffold2",
+         "stack2",
+         "2/house",
+         "2/keg"
+        ]
+       },
+       {
+        "level": 6
+       }
+      ]
+     },
+     "look2": {
+      "group": "khutor-apiary",
+      "scaffold": {
+       "frame": "apiary2/scaffold",
+       "perch": [
+        111,
+        -124.5
+       ]
+      },
+      "stack": {
+       "frame": "apiary2/stack"
+      },
+      "goods": [
+       {
+        "name": "poles",
+        "frame": "apiary2/poles"
+       },
+       {
+        "name": "straw",
+        "frame": "apiary2/straw"
+       }
+      ],
+      "bees": [
+       {
+        "at": [
+         13,
+         -141
+        ],
+        "layer": "2/hive1"
+       },
+       {
+        "at": [
+         46,
+         -93
+        ],
+        "layer": "2/hive1"
+       },
+       {
+        "at": [
+         25,
+         -77
+        ],
+        "layer": "2/hive1"
+       },
+       {
+        "at": [
+         69,
+         -143
+        ],
+        "layer": "2/hive2"
+       },
+       {
+        "at": [
+         95,
+         -89
+        ],
+        "layer": "2/hive2"
+       },
+       {
+        "at": [
+         119,
+         -139
+        ],
+        "layer": "2/hive3"
+       },
+       {
+        "at": [
+         149,
+         -99
+        ],
+        "layer": "2/hive3"
+       },
+       {
+        "at": [
+         -11,
+         -71
+        ],
+        "layer": "2/lav",
+        "flower": true
+       },
+       {
+        "at": [
+         -113,
+         -153
+        ],
+        "layer": "2/sunflowers",
+        "flower": true
+       },
+       {
+        "at": [
+         135,
+         -65
+        ],
+        "layer": "2/flowers",
+        "flower": true
+       }
       ]
      }
     },
@@ -2030,6 +2521,10 @@
       "at": [
        18,
        -0.25
+      ],
+      "look2": [
+       29,
+       -5.25
       ]
      }
     ],
@@ -2224,6 +2719,242 @@
        0,
        0
       ]
+     },
+     {
+      "name": "2/earth",
+      "frame": "pond2/earth",
+      "z": 11,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/bank",
+      "frame": "pond2/bank",
+      "z": 12,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/water",
+      "frame": "pond2/water",
+      "z": 13,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/lilies",
+      "frame": "pond2/lilies",
+      "z": 14,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/lotus",
+      "frame": "pond2/lotus",
+      "z": 15,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/pebbles",
+      "frame": "pond2/pebbles",
+      "z": 16,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/net",
+      "frame": "pond2/net",
+      "z": 17,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/shed",
+      "frame": "pond2/shed",
+      "z": 18,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/firewood",
+      "frame": "pond2/firewood",
+      "z": 19,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/deck",
+      "frame": "pond2/deck",
+      "z": 20,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/rail",
+      "frame": "pond2/rail",
+      "z": 21,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/bench",
+      "frame": "pond2/bench",
+      "z": 22,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/fishline",
+      "frame": "pond2/fishline",
+      "z": 23,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/barrel",
+      "frame": "pond2/barrel",
+      "z": 24,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/baskets",
+      "frame": "pond2/baskets",
+      "z": 25,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/posts",
+      "frame": "pond2/posts",
+      "z": 26,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/roof",
+      "frame": "pond2/roof",
+      "z": 27,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/lantern",
+      "frame": "pond2/lantern",
+      "z": 28,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/sign",
+      "frame": "pond2/sign",
+      "z": 29,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/bucket",
+      "frame": "pond2/bucket",
+      "z": 30,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/duck",
+      "frame": "pond2/duck",
+      "z": 31,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/ducklings",
+      "frame": "pond2/ducklings",
+      "z": 32,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/reeds",
+      "frame": "pond2/reeds",
+      "z": 33,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/irises",
+      "frame": "pond2/irises",
+      "z": 34,
+      "at": [
+       0,
+       0
+      ]
+     },
+     {
+      "name": "2/boat",
+      "frame": "pond2/boat",
+      "z": 35,
+      "at": [
+       0,
+       0
+      ],
+      "front": true
+     },
+     {
+      "name": "2/raft",
+      "frame": "pond2/raft",
+      "z": 36,
+      "at": [
+       0,
+       0
+      ],
+      "front": true
      }
     ],
     "levels": {
@@ -2257,6 +2988,75 @@
       "bucket",
       "boat",
       "smokehouse"
+     ],
+     "4": [
+      "2/earth",
+      "2/bank",
+      "2/water",
+      "2/lilies",
+      "2/pebbles",
+      "2/shed",
+      "2/deck",
+      "2/rail",
+      "2/bench",
+      "2/fishline",
+      "2/posts",
+      "2/roof",
+      "2/bucket",
+      "2/duck",
+      "2/reeds",
+      "2/boat"
+     ],
+     "5": [
+      "2/earth",
+      "2/bank",
+      "2/water",
+      "2/lilies",
+      "2/pebbles",
+      "2/net",
+      "2/shed",
+      "2/firewood",
+      "2/deck",
+      "2/rail",
+      "2/bench",
+      "2/fishline",
+      "2/barrel",
+      "2/baskets",
+      "2/posts",
+      "2/roof",
+      "2/lantern",
+      "2/bucket",
+      "2/duck",
+      "2/reeds",
+      "2/boat"
+     ],
+     "6": [
+      "2/earth",
+      "2/bank",
+      "2/water",
+      "2/lilies",
+      "2/lotus",
+      "2/pebbles",
+      "2/net",
+      "2/shed",
+      "2/firewood",
+      "2/deck",
+      "2/rail",
+      "2/bench",
+      "2/fishline",
+      "2/barrel",
+      "2/baskets",
+      "2/posts",
+      "2/roof",
+      "2/lantern",
+      "2/sign",
+      "2/bucket",
+      "2/duck",
+      "2/ducklings",
+      "2/reeds",
+      "2/irises",
+      "2/boat",
+      "2/raft"
      ]
     },
     "build": {
@@ -2295,7 +3095,217 @@
        {
         "level": 3
        }
+      ],
+      "4": [
+       {
+        "show": 3,
+        "add": [
+         "scaffold",
+         "stack"
+        ]
+       },
+       {
+        "show": 3,
+        "add": [
+         "scaffold",
+         "stack",
+         "rocks"
+        ]
+       },
+       {
+        "show": 3,
+        "add": [
+         "scaffold",
+         "stack",
+         "rocks",
+         "sheaves"
+        ]
+       },
+       {
+        "level": 4
+       }
+      ],
+      "5": [
+       {
+        "show": 4,
+        "add": [
+         "scaffold2",
+         "stack2"
+        ]
+       },
+       {
+        "show": 4,
+        "add": [
+         "scaffold2",
+         "stack2",
+         "2/net"
+        ]
+       },
+       {
+        "show": 4,
+        "add": [
+         "scaffold2",
+         "stack2",
+         "2/net",
+         "2/barrel",
+         "2/baskets"
+        ]
+       },
+       {
+        "level": 5
+       }
+      ],
+      "6": [
+       {
+        "show": 5,
+        "add": [
+         "scaffold2",
+         "stack2"
+        ]
+       },
+       {
+        "show": 5,
+        "add": [
+         "scaffold2",
+         "stack2",
+         "2/sign"
+        ]
+       },
+       {
+        "show": 5,
+        "add": [
+         "scaffold2",
+         "stack2",
+         "2/sign",
+         "2/raft"
+        ]
+       },
+       {
+        "level": 6
+       }
       ]
+     },
+     "look2": {
+      "group": "khutor-pond",
+      "scaffold": {
+       "frame": "pond2/scaffold",
+       "perch": [
+        -83,
+        -158.5
+       ]
+      },
+      "stack": {
+       "frame": "pond2/stack"
+      },
+      "goods": [
+       {
+        "name": "rocks",
+        "frame": "pond2/rocks"
+       },
+       {
+        "name": "sheaves",
+        "frame": "pond2/sheaves"
+       }
+      ],
+      "float": [
+       25,
+       -59
+      ],
+      "fish": {
+       "layer": "2/water",
+       "water": [
+        [
+         -121,
+         -51
+        ],
+        [
+         -107,
+         -87
+        ],
+        [
+         -71,
+         -111
+        ],
+        [
+         -21,
+         -114
+        ],
+        [
+         16,
+         -91
+        ],
+        [
+         57,
+         -79
+        ],
+        [
+         95,
+         -77
+        ],
+        [
+         116,
+         -57
+        ],
+        [
+         114,
+         -27
+        ],
+        [
+         83,
+         -6
+        ],
+        [
+         27,
+         1
+        ],
+        [
+         -39,
+         -1
+        ],
+        [
+         -93,
+         -13
+        ]
+       ],
+       "area": {
+        "c": [
+         13,
+         -43
+        ],
+        "r": [
+         84,
+         26
+        ]
+       },
+       "fish": [
+        {
+         "frame": "pond/fish-0",
+         "k": 1,
+         "len": 18
+        },
+        {
+         "frame": "pond/fish-1",
+         "k": 1,
+         "len": 15
+        },
+        {
+         "frame": "pond/fish-1",
+         "k": 0.8,
+         "len": 12
+        },
+        {
+         "frame": "pond/fish-0",
+         "k": 0.8,
+         "len": 14.4
+        }
+       ],
+       "alpha": 0.4,
+       "ripple": "pond/ripple",
+       "float": [
+        25,
+        -50.5
+       ]
+      }
      }
     },
     "workers": [
@@ -2304,6 +3314,10 @@
       "at": [
        -70,
        -58.25
+      ],
+      "look2": [
+       -32,
+       -51.25
       ]
      }
     ],
@@ -2316,6 +3330,25 @@
       ],
       "k": 1,
       "layer": "smokehouse"
+     },
+     {
+      "kind": "smoke",
+      "at": [
+       72,
+       -189
+      ],
+      "k": 1,
+      "layer": "2/shed"
+     },
+     {
+      "kind": "fire",
+      "at": [
+       88.5,
+       -96.5
+      ],
+      "k": 0.62,
+      "layer": "2/shed",
+      "z": 18.5
      }
     ],
     "place": {
@@ -6547,6 +7580,1105 @@
       ]
      }
     ]
+   },
+   "apiary": {
+    "title": "Медведь-медогон, помощник пасеки",
+    "origin": [
+     40,
+     75.75
+    ],
+    "scale": 0.5,
+    "place": {
+     "at": [
+      92,
+      140
+     ],
+     "back": "apiary2/place-back",
+     "front": "apiary2/place-front",
+     "hat": "apiary2/place-hat",
+     "sleep": [
+      31,
+      -32
+     ],
+     "act": [
+      98,
+      6
+     ]
+    },
+    "lie": {
+     "parts": [
+      "footL",
+      "footR",
+      "body",
+      "earL",
+      "earR",
+      "head",
+      "blink",
+      "armL",
+      "armR"
+     ],
+     "rot": {
+      "head": 32,
+      "armR": 30,
+      "armL": -14,
+      "footL": -8,
+      "footR": 12
+     },
+     "lean": -82
+    },
+    "work": {
+     "at": [
+      -97.5,
+      -31.75
+     ],
+     "before": "2/smoker"
+    },
+    "coats": [
+     {
+      "name": "коричный",
+      "parts": [
+       {
+        "name": "shadow",
+        "frame": "spinner/shadow",
+        "z": 0,
+        "at": [
+         0,
+         0
+        ]
+       },
+       {
+        "name": "veil",
+        "frame": "spinner/veil",
+        "z": 1,
+        "at": [
+         0,
+         -29.75
+        ]
+       },
+       {
+        "name": "footL",
+        "frame": "spinner/0/footL",
+        "z": 2,
+        "at": [
+         -7,
+         -2.75
+        ]
+       },
+       {
+        "name": "footR",
+        "frame": "spinner/0/footR",
+        "z": 3,
+        "at": [
+         7,
+         -2.75
+        ]
+       },
+       {
+        "name": "body",
+        "frame": "spinner/0/body",
+        "z": 4,
+        "at": [
+         0,
+         -4.75
+        ]
+       },
+       {
+        "name": "earL",
+        "frame": "spinner/0/earL",
+        "z": 5,
+        "at": [
+         -15,
+         -56.75
+        ],
+        "parent": "head"
+       },
+       {
+        "name": "earR",
+        "frame": "spinner/0/earR",
+        "z": 6,
+        "at": [
+         15,
+         -56.75
+        ],
+        "parent": "head"
+       },
+       {
+        "name": "head",
+        "frame": "spinner/0/head",
+        "z": 7,
+        "at": [
+         0,
+         -29.75
+        ]
+       },
+       {
+        "name": "blink",
+        "frame": "spinner/0/blink",
+        "z": 8,
+        "at": [
+         0,
+         -29.75
+        ],
+        "parent": "head",
+        "hidden": true
+       },
+       {
+        "name": "hat",
+        "frame": "spinner/hat",
+        "z": 9,
+        "at": [
+         0,
+         -29.75
+        ],
+        "parent": "head"
+       },
+       {
+        "name": "comb",
+        "frame": "spinner/comb",
+        "z": 10,
+        "at": [
+         -16.5,
+         -16.25
+        ],
+        "parent": "armL"
+       },
+       {
+        "name": "armL",
+        "frame": "spinner/0/armL",
+        "z": 11,
+        "at": [
+         -11.5,
+         -27.25
+        ]
+       },
+       {
+        "name": "kite",
+        "frame": "spinner/kite",
+        "z": 12,
+        "at": [
+         21.5,
+         -32.75
+        ],
+        "hidden": true
+       },
+       {
+        "name": "armR",
+        "frame": "spinner/0/armR",
+        "z": 13,
+        "at": [
+         10.25,
+         -27.25
+        ]
+       },
+       {
+        "name": "crank",
+        "frame": "spinner/crank",
+        "z": 14,
+        "at": [
+         22.5,
+         -30.25
+        ],
+        "hidden": true
+       },
+       {
+        "name": "honey",
+        "frame": "spinner/honey",
+        "z": 15,
+        "at": [
+         47.5,
+         2.75
+        ],
+        "hidden": true
+       }
+      ]
+     },
+     {
+      "name": "дымчатый",
+      "parts": [
+       {
+        "name": "shadow",
+        "frame": "spinner/shadow",
+        "z": 0,
+        "at": [
+         0,
+         0
+        ]
+       },
+       {
+        "name": "veil",
+        "frame": "spinner/veil",
+        "z": 1,
+        "at": [
+         0,
+         -29.75
+        ]
+       },
+       {
+        "name": "footL",
+        "frame": "spinner/1/footL",
+        "z": 2,
+        "at": [
+         -7,
+         -2.75
+        ]
+       },
+       {
+        "name": "footR",
+        "frame": "spinner/1/footR",
+        "z": 3,
+        "at": [
+         7,
+         -2.75
+        ]
+       },
+       {
+        "name": "body",
+        "frame": "spinner/1/body",
+        "z": 4,
+        "at": [
+         0,
+         -4.75
+        ]
+       },
+       {
+        "name": "earL",
+        "frame": "spinner/1/earL",
+        "z": 5,
+        "at": [
+         -15,
+         -56.75
+        ],
+        "parent": "head"
+       },
+       {
+        "name": "earR",
+        "frame": "spinner/1/earR",
+        "z": 6,
+        "at": [
+         15,
+         -56.75
+        ],
+        "parent": "head"
+       },
+       {
+        "name": "head",
+        "frame": "spinner/1/head",
+        "z": 7,
+        "at": [
+         0,
+         -29.75
+        ]
+       },
+       {
+        "name": "blink",
+        "frame": "spinner/1/blink",
+        "z": 8,
+        "at": [
+         0,
+         -29.75
+        ],
+        "parent": "head",
+        "hidden": true
+       },
+       {
+        "name": "hat",
+        "frame": "spinner/hat",
+        "z": 9,
+        "at": [
+         0,
+         -29.75
+        ],
+        "parent": "head"
+       },
+       {
+        "name": "comb",
+        "frame": "spinner/comb",
+        "z": 10,
+        "at": [
+         -16.5,
+         -16.25
+        ],
+        "parent": "armL"
+       },
+       {
+        "name": "armL",
+        "frame": "spinner/1/armL",
+        "z": 11,
+        "at": [
+         -11.5,
+         -27.25
+        ]
+       },
+       {
+        "name": "kite",
+        "frame": "spinner/kite",
+        "z": 12,
+        "at": [
+         21.5,
+         -32.75
+        ],
+        "hidden": true
+       },
+       {
+        "name": "armR",
+        "frame": "spinner/1/armR",
+        "z": 13,
+        "at": [
+         10.25,
+         -27.25
+        ]
+       },
+       {
+        "name": "crank",
+        "frame": "spinner/crank",
+        "z": 14,
+        "at": [
+         22.5,
+         -30.25
+        ],
+        "hidden": true
+       },
+       {
+        "name": "honey",
+        "frame": "spinner/honey",
+        "z": 15,
+        "at": [
+         47.5,
+         2.75
+        ],
+        "hidden": true
+       }
+      ]
+     },
+     {
+      "name": "снежный",
+      "parts": [
+       {
+        "name": "shadow",
+        "frame": "spinner/shadow",
+        "z": 0,
+        "at": [
+         0,
+         0
+        ]
+       },
+       {
+        "name": "veil",
+        "frame": "spinner/veil",
+        "z": 1,
+        "at": [
+         0,
+         -29.75
+        ]
+       },
+       {
+        "name": "footL",
+        "frame": "spinner/2/footL",
+        "z": 2,
+        "at": [
+         -7,
+         -2.75
+        ]
+       },
+       {
+        "name": "footR",
+        "frame": "spinner/2/footR",
+        "z": 3,
+        "at": [
+         7,
+         -2.75
+        ]
+       },
+       {
+        "name": "body",
+        "frame": "spinner/2/body",
+        "z": 4,
+        "at": [
+         0,
+         -4.75
+        ]
+       },
+       {
+        "name": "earL",
+        "frame": "spinner/2/earL",
+        "z": 5,
+        "at": [
+         -15,
+         -56.75
+        ],
+        "parent": "head"
+       },
+       {
+        "name": "earR",
+        "frame": "spinner/2/earR",
+        "z": 6,
+        "at": [
+         15,
+         -56.75
+        ],
+        "parent": "head"
+       },
+       {
+        "name": "head",
+        "frame": "spinner/2/head",
+        "z": 7,
+        "at": [
+         0,
+         -29.75
+        ]
+       },
+       {
+        "name": "blink",
+        "frame": "spinner/2/blink",
+        "z": 8,
+        "at": [
+         0,
+         -29.75
+        ],
+        "parent": "head",
+        "hidden": true
+       },
+       {
+        "name": "hat",
+        "frame": "spinner/hat",
+        "z": 9,
+        "at": [
+         0,
+         -29.75
+        ],
+        "parent": "head"
+       },
+       {
+        "name": "comb",
+        "frame": "spinner/comb",
+        "z": 10,
+        "at": [
+         -16.5,
+         -16.25
+        ],
+        "parent": "armL"
+       },
+       {
+        "name": "armL",
+        "frame": "spinner/2/armL",
+        "z": 11,
+        "at": [
+         -11.5,
+         -27.25
+        ]
+       },
+       {
+        "name": "kite",
+        "frame": "spinner/kite",
+        "z": 12,
+        "at": [
+         21.5,
+         -32.75
+        ],
+        "hidden": true
+       },
+       {
+        "name": "armR",
+        "frame": "spinner/2/armR",
+        "z": 13,
+        "at": [
+         10.25,
+         -27.25
+        ]
+       },
+       {
+        "name": "crank",
+        "frame": "spinner/crank",
+        "z": 14,
+        "at": [
+         22.5,
+         -30.25
+        ],
+        "hidden": true
+       },
+       {
+        "name": "honey",
+        "frame": "spinner/honey",
+        "z": 15,
+        "at": [
+         47.5,
+         2.75
+        ],
+        "hidden": true
+       }
+      ]
+     }
+    ]
+   },
+   "pond": {
+    "title": "Лягушка-коптильщик, помощник пруда",
+    "origin": [
+     40,
+     75.75
+    ],
+    "scale": 0.5,
+    "place": {
+     "at": [
+      92,
+      140
+     ],
+     "back": "pond2/place-back",
+     "front": "pond2/place-front",
+     "sleep": [
+      31,
+      -27
+     ],
+     "act": [
+      106,
+      6
+     ]
+    },
+    "lie": {
+     "parts": [
+      "legL",
+      "legR",
+      "body",
+      "knot",
+      "head",
+      "hat",
+      "blink",
+      "armL",
+      "armR"
+     ],
+     "rot": {
+      "head": 46,
+      "armR": 50,
+      "armL": -128,
+      "legL": -30,
+      "legR": 24
+     },
+     "lean": -84
+    },
+    "work": {
+     "at": [
+      27,
+      -95.25
+     ],
+     "before": "2/deck"
+    },
+    "coats": [
+     {
+      "name": "янтарная",
+      "parts": [
+       {
+        "name": "shadow",
+        "frame": "smoker/shadow",
+        "z": 0,
+        "at": [
+         0,
+         0
+        ]
+       },
+       {
+        "name": "legL",
+        "frame": "smoker/0/legL",
+        "z": 1,
+        "at": [
+         -11.5,
+         -5.75
+        ]
+       },
+       {
+        "name": "legR",
+        "frame": "smoker/0/legR",
+        "z": 2,
+        "at": [
+         11.5,
+         -5.75
+        ]
+       },
+       {
+        "name": "body",
+        "frame": "smoker/body",
+        "z": 3,
+        "at": [
+         0,
+         -5.25
+        ]
+       },
+       {
+        "name": "knot",
+        "frame": "smoker/knot",
+        "z": 4,
+        "at": [
+         0,
+         -29.75
+        ],
+        "parent": "head"
+       },
+       {
+        "name": "head",
+        "frame": "smoker/0/head",
+        "z": 5,
+        "at": [
+         0,
+         -29.75
+        ]
+       },
+       {
+        "name": "hat",
+        "frame": "smoker/hat",
+        "z": 6,
+        "at": [
+         0,
+         -29.75
+        ],
+        "parent": "head"
+       },
+       {
+        "name": "blink",
+        "frame": "smoker/0/blink",
+        "z": 7,
+        "at": [
+         0,
+         -29.75
+        ],
+        "parent": "head",
+        "hidden": true
+       },
+       {
+        "name": "blow",
+        "frame": "smoker/0/blow",
+        "z": 8,
+        "at": [
+         0,
+         -29.75
+        ],
+        "parent": "head",
+        "hidden": true
+       },
+       {
+        "name": "cup",
+        "frame": "smoker/cup",
+        "z": 9,
+        "at": [
+         -17.25,
+         -15
+        ],
+        "parent": "armL",
+        "hidden": true
+       },
+       {
+        "name": "armL",
+        "frame": "smoker/0/armL",
+        "z": 10,
+        "at": [
+         -11.4,
+         -27
+        ]
+       },
+       {
+        "name": "rack",
+        "frame": "smoker/rack",
+        "z": 11,
+        "at": [
+         17.5,
+         -14.25
+        ],
+        "parent": "armR"
+       },
+       {
+        "name": "wand",
+        "frame": "smoker/wand",
+        "z": 12,
+        "at": [
+         17.5,
+         -14.25
+        ],
+        "parent": "armR",
+        "hidden": true
+       },
+       {
+        "name": "armR",
+        "frame": "smoker/0/armR",
+        "z": 13,
+        "at": [
+         11.5,
+         -26.75
+        ]
+       },
+       {
+        "name": "bub1",
+        "frame": "smoker/bub1",
+        "z": 14,
+        "at": [
+         24,
+         -45.75
+        ],
+        "hidden": true
+       },
+       {
+        "name": "bub2",
+        "frame": "smoker/bub2",
+        "z": 15,
+        "at": [
+         33,
+         -54.75
+        ],
+        "hidden": true
+       },
+       {
+        "name": "bub3",
+        "frame": "smoker/bub3",
+        "z": 16,
+        "at": [
+         27,
+         -63.75
+        ],
+        "hidden": true
+       }
+      ]
+     },
+     {
+      "name": "ореховая",
+      "parts": [
+       {
+        "name": "shadow",
+        "frame": "smoker/shadow",
+        "z": 0,
+        "at": [
+         0,
+         0
+        ]
+       },
+       {
+        "name": "legL",
+        "frame": "smoker/1/legL",
+        "z": 1,
+        "at": [
+         -11.5,
+         -5.75
+        ]
+       },
+       {
+        "name": "legR",
+        "frame": "smoker/1/legR",
+        "z": 2,
+        "at": [
+         11.5,
+         -5.75
+        ]
+       },
+       {
+        "name": "body",
+        "frame": "smoker/body",
+        "z": 3,
+        "at": [
+         0,
+         -5.25
+        ]
+       },
+       {
+        "name": "knot",
+        "frame": "smoker/knot",
+        "z": 4,
+        "at": [
+         0,
+         -29.75
+        ],
+        "parent": "head"
+       },
+       {
+        "name": "head",
+        "frame": "smoker/1/head",
+        "z": 5,
+        "at": [
+         0,
+         -29.75
+        ]
+       },
+       {
+        "name": "hat",
+        "frame": "smoker/hat",
+        "z": 6,
+        "at": [
+         0,
+         -29.75
+        ],
+        "parent": "head"
+       },
+       {
+        "name": "blink",
+        "frame": "smoker/1/blink",
+        "z": 7,
+        "at": [
+         0,
+         -29.75
+        ],
+        "parent": "head",
+        "hidden": true
+       },
+       {
+        "name": "blow",
+        "frame": "smoker/1/blow",
+        "z": 8,
+        "at": [
+         0,
+         -29.75
+        ],
+        "parent": "head",
+        "hidden": true
+       },
+       {
+        "name": "cup",
+        "frame": "smoker/cup",
+        "z": 9,
+        "at": [
+         -17.25,
+         -15
+        ],
+        "parent": "armL",
+        "hidden": true
+       },
+       {
+        "name": "armL",
+        "frame": "smoker/1/armL",
+        "z": 10,
+        "at": [
+         -11.4,
+         -27
+        ]
+       },
+       {
+        "name": "rack",
+        "frame": "smoker/rack",
+        "z": 11,
+        "at": [
+         17.5,
+         -14.25
+        ],
+        "parent": "armR"
+       },
+       {
+        "name": "wand",
+        "frame": "smoker/wand",
+        "z": 12,
+        "at": [
+         17.5,
+         -14.25
+        ],
+        "parent": "armR",
+        "hidden": true
+       },
+       {
+        "name": "armR",
+        "frame": "smoker/1/armR",
+        "z": 13,
+        "at": [
+         11.5,
+         -26.75
+        ]
+       },
+       {
+        "name": "bub1",
+        "frame": "smoker/bub1",
+        "z": 14,
+        "at": [
+         24,
+         -45.75
+        ],
+        "hidden": true
+       },
+       {
+        "name": "bub2",
+        "frame": "smoker/bub2",
+        "z": 15,
+        "at": [
+         33,
+         -54.75
+        ],
+        "hidden": true
+       },
+       {
+        "name": "bub3",
+        "frame": "smoker/bub3",
+        "z": 16,
+        "at": [
+         27,
+         -63.75
+        ],
+        "hidden": true
+       }
+      ]
+     },
+     {
+      "name": "малахитовая",
+      "parts": [
+       {
+        "name": "shadow",
+        "frame": "smoker/shadow",
+        "z": 0,
+        "at": [
+         0,
+         0
+        ]
+       },
+       {
+        "name": "legL",
+        "frame": "smoker/2/legL",
+        "z": 1,
+        "at": [
+         -11.5,
+         -5.75
+        ]
+       },
+       {
+        "name": "legR",
+        "frame": "smoker/2/legR",
+        "z": 2,
+        "at": [
+         11.5,
+         -5.75
+        ]
+       },
+       {
+        "name": "body",
+        "frame": "smoker/body",
+        "z": 3,
+        "at": [
+         0,
+         -5.25
+        ]
+       },
+       {
+        "name": "knot",
+        "frame": "smoker/knot",
+        "z": 4,
+        "at": [
+         0,
+         -29.75
+        ],
+        "parent": "head"
+       },
+       {
+        "name": "head",
+        "frame": "smoker/2/head",
+        "z": 5,
+        "at": [
+         0,
+         -29.75
+        ]
+       },
+       {
+        "name": "hat",
+        "frame": "smoker/hat",
+        "z": 6,
+        "at": [
+         0,
+         -29.75
+        ],
+        "parent": "head"
+       },
+       {
+        "name": "blink",
+        "frame": "smoker/2/blink",
+        "z": 7,
+        "at": [
+         0,
+         -29.75
+        ],
+        "parent": "head",
+        "hidden": true
+       },
+       {
+        "name": "blow",
+        "frame": "smoker/2/blow",
+        "z": 8,
+        "at": [
+         0,
+         -29.75
+        ],
+        "parent": "head",
+        "hidden": true
+       },
+       {
+        "name": "cup",
+        "frame": "smoker/cup",
+        "z": 9,
+        "at": [
+         -17.25,
+         -15
+        ],
+        "parent": "armL",
+        "hidden": true
+       },
+       {
+        "name": "armL",
+        "frame": "smoker/2/armL",
+        "z": 10,
+        "at": [
+         -11.4,
+         -27
+        ]
+       },
+       {
+        "name": "rack",
+        "frame": "smoker/rack",
+        "z": 11,
+        "at": [
+         17.5,
+         -14.25
+        ],
+        "parent": "armR"
+       },
+       {
+        "name": "wand",
+        "frame": "smoker/wand",
+        "z": 12,
+        "at": [
+         17.5,
+         -14.25
+        ],
+        "parent": "armR",
+        "hidden": true
+       },
+       {
+        "name": "armR",
+        "frame": "smoker/2/armR",
+        "z": 13,
+        "at": [
+         11.5,
+         -26.75
+        ]
+       },
+       {
+        "name": "bub1",
+        "frame": "smoker/bub1",
+        "z": 14,
+        "at": [
+         24,
+         -45.75
+        ],
+        "hidden": true
+       },
+       {
+        "name": "bub2",
+        "frame": "smoker/bub2",
+        "z": 15,
+        "at": [
+         33,
+         -54.75
+        ],
+        "hidden": true
+       },
+       {
+        "name": "bub3",
+        "frame": "smoker/bub3",
+        "z": 16,
+        "at": [
+         27,
+         -63.75
+        ],
+        "hidden": true
+       }
+      ]
+     }
+    ]
    }
   },
   "shop": {
@@ -6646,6 +8778,22 @@
       "lavka/paint-joinery-1",
       "lavka/paint-joinery-2",
       "lavka/paint-joinery-3"
+     ]
+    },
+    "apiary": {
+     "layer": "2/roof",
+     "frames": [
+      "apiary2/paint-1",
+      "apiary2/paint-2",
+      "apiary2/paint-3"
+     ]
+    },
+    "pond": {
+     "layer": "2/roof",
+     "frames": [
+      "pond2/paint-1",
+      "pond2/paint-2",
+      "pond2/paint-3"
      ]
     }
    }
@@ -7276,6 +9424,11 @@
   "cols": 4,
   "files": "d{D}/world/r{строка}c{столбец}.webp",
   "note": "Плитка (строка r, столбец c) покрывает x от box[0] + c·tile, y от box[1] + r·tile; картинка шире на overlap с каждой стороны и ставится в (x − overlap, y − overlap).",
+  "above": {
+   "rows": 3,
+   "files": "d{D}/world/u/r{ряд вверх от рамки}c{столбец}.webp",
+   "note": "Лес выше рамки мира: карта опускается из-под таблички запасов, и верхние делянки видно целиком. Для плиток это строки −1, −2 …"
+  },
   "open": {
    "y0": -170,
    "y1": 1760,
@@ -8878,7 +11031,7 @@
      ],
      [
       226.4,
-      7.4
+      33.8
      ]
     ],
     "g1": [
@@ -8980,7 +11133,39 @@
        48,
        172
       ]
-     ]
+     ],
+     "look2": {
+      "door": [
+       [
+        322,
+        212
+       ],
+       [
+        -10,
+        190
+       ]
+      ],
+      "yard": [
+       [
+        206,
+        292
+       ],
+       [
+        264,
+        292
+       ]
+      ],
+      "first": [
+       [
+        206,
+        254
+       ],
+       [
+        264,
+        254
+       ]
+      ]
+     }
     },
     "apiary": {
      "door": [
@@ -9012,7 +11197,39 @@
        298,
        254
       ]
-     ]
+     ],
+     "look2": {
+      "door": [
+       [
+        328,
+        190
+       ],
+       [
+        -4,
+        190
+       ]
+      ],
+      "yard": [
+       [
+        208,
+        292
+       ],
+       [
+        270,
+        292
+       ]
+      ],
+      "first": [
+       [
+        244,
+        256
+       ],
+       [
+        302,
+        256
+       ]
+      ]
+     }
     },
     "garden": {
      "door": [
@@ -9687,6 +11904,36 @@
     "h": 160,
     "slice": null
    },
+   "ui/pt-pond2-0": {
+    "w": 160,
+    "h": 160,
+    "slice": null
+   },
+   "ui/pt-pond2-1": {
+    "w": 160,
+    "h": 160,
+    "slice": null
+   },
+   "ui/pt-pond2-2": {
+    "w": 160,
+    "h": 160,
+    "slice": null
+   },
+   "ui/pt-apiary2-0": {
+    "w": 160,
+    "h": 160,
+    "slice": null
+   },
+   "ui/pt-apiary2-1": {
+    "w": 160,
+    "h": 160,
+    "slice": null
+   },
+   "ui/pt-apiary2-2": {
+    "w": 160,
+    "h": 160,
+    "slice": null
+   },
    "ui/dc-pots": {
     "w": 68,
     "h": 84,
@@ -9800,6 +12047,46 @@
    "ui/dc-paint-joinery-3": {
     "w": 196,
     "h": 62,
+    "slice": null
+   },
+   "ui/dc-paint-apiary-0": {
+    "w": 188,
+    "h": 60,
+    "slice": null
+   },
+   "ui/dc-paint-apiary-1": {
+    "w": 188,
+    "h": 60,
+    "slice": null
+   },
+   "ui/dc-paint-apiary-2": {
+    "w": 188,
+    "h": 60,
+    "slice": null
+   },
+   "ui/dc-paint-apiary-3": {
+    "w": 188,
+    "h": 60,
+    "slice": null
+   },
+   "ui/dc-paint-pond-0": {
+    "w": 146,
+    "h": 60,
+    "slice": null
+   },
+   "ui/dc-paint-pond-1": {
+    "w": 146,
+    "h": 60,
+    "slice": null
+   },
+   "ui/dc-paint-pond-2": {
+    "w": 146,
+    "h": 60,
+    "slice": null
+   },
+   "ui/dc-paint-pond-3": {
+    "w": 146,
+    "h": 60,
     "slice": null
    }
   }
@@ -9923,6 +12210,33 @@
      "memMB": 4.39
     },
     {
+     "group": "khutor-apiary",
+     "file": "khutor-apiary-0.json",
+     "image": "khutor-apiary-0.webp",
+     "w": 768,
+     "h": 1504,
+     "kb": 364,
+     "memMB": 4.41
+    },
+    {
+     "group": "khutor-pond",
+     "file": "khutor-pond-0.json",
+     "image": "khutor-pond-0.webp",
+     "w": 576,
+     "h": 2024,
+     "kb": 264,
+     "memMB": 4.45
+    },
+    {
+     "group": "khutor-pond",
+     "file": "khutor-pond-1.json",
+     "image": "khutor-pond-1.webp",
+     "w": 576,
+     "h": 256,
+     "kb": 63,
+     "memMB": 0.56
+    },
+    {
      "group": "lavka",
      "file": "lavka-0.json",
      "image": "lavka-0.webp",
@@ -9932,8 +12246,8 @@
      "memMB": 2.13
     }
    ],
-   "sheetsKB": 2151,
-   "sheetsMemMB": 33.2,
+   "sheetsKB": 2843,
+   "sheetsMemMB": 42.6,
    "groundTiles": 88,
    "groundKB": 1057,
    "groundTileKB": 12,
@@ -9941,7 +12255,7 @@
    "groundAllMemMB": 54.6,
    "grainKB": 185,
    "grainMemMB": 0.25,
-   "uiKB": 927
+   "uiKB": 1216
   },
   "3": {
    "sheets": [
@@ -10072,6 +12386,42 @@
      "memMB": 2.03
     },
     {
+     "group": "khutor-apiary",
+     "file": "khutor-apiary-0.json",
+     "image": "khutor-apiary-0.webp",
+     "w": 1148,
+     "h": 2016,
+     "kb": 555,
+     "memMB": 8.83
+    },
+    {
+     "group": "khutor-apiary",
+     "file": "khutor-apiary-1.json",
+     "image": "khutor-apiary-1.webp",
+     "w": 1124,
+     "h": 236,
+     "kb": 93,
+     "memMB": 1.01
+    },
+    {
+     "group": "khutor-pond",
+     "file": "khutor-pond-0.json",
+     "image": "khutor-pond-0.webp",
+     "w": 832,
+     "h": 1912,
+     "kb": 202,
+     "memMB": 6.07
+    },
+    {
+     "group": "khutor-pond",
+     "file": "khutor-pond-1.json",
+     "image": "khutor-pond-1.webp",
+     "w": 832,
+     "h": 1568,
+     "kb": 396,
+     "memMB": 4.98
+    },
+    {
      "group": "lavka",
      "file": "lavka-0.json",
      "image": "lavka-0.webp",
@@ -10081,8 +12431,8 @@
      "memMB": 4.82
     }
    ],
-   "sheetsKB": 3887,
-   "sheetsMemMB": 73.8,
+   "sheetsKB": 5133,
+   "sheetsMemMB": 94.7,
    "groundTiles": 88,
    "groundKB": 1690,
    "groundTileKB": 19,
@@ -10090,7 +12440,7 @@
    "groundAllMemMB": 123.2,
    "grainKB": 399,
    "grainMemMB": 0.56,
-   "uiKB": 1592
+   "uiKB": 2097
   }
  }
 }
