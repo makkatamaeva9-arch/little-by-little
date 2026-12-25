@@ -1,0 +1,86 @@
+{
+ "frames": {
+  "rare/hog-moon/back": {
+   "frame": {
+    "x": 182,
+    "y": 0,
+    "w": 150,
+    "h": 132
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 150,
+    "h": 132
+   },
+   "sourceSize": {
+    "w": 150,
+    "h": 132
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.75
+   }
+  },
+  "rare/hog-moon/hood": {
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 180,
+    "h": 156
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 180,
+    "h": 156
+   },
+   "sourceSize": {
+    "w": 180,
+    "h": 156
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.80769
+   }
+  },
+  "rare/hog-moon/head": {
+   "frame": {
+    "x": 334,
+    "y": 0,
+    "w": 126,
+    "h": 108
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 108
+   },
+   "sourceSize": {
+    "w": 126,
+    "h": 108
+   },
+   "anchor": {
+    "x": 0.47619,
+    "y": 0.83333
+   }
+  }
+ },
+ "meta": {
+  "app": "little-by-little tools/bake.cjs",
+  "image": "hog-moon-0.webp",
+  "format": "RGBA8888",
+  "size": {
+   "w": 464,
+   "h": 160
+  },
+  "scale": "3"
+ }
+}

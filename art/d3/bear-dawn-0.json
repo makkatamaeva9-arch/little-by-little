@@ -1,0 +1,230 @@
+{
+ "frames": {
+  "rare/bear-dawn/footL": {
+   "frame": {
+    "x": 59,
+    "y": 119,
+    "w": 57,
+    "h": 39
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 57,
+    "h": 39
+   },
+   "sourceSize": {
+    "w": 57,
+    "h": 39
+   },
+   "anchor": {
+    "x": 0.52632,
+    "y": 0.46154
+   }
+  },
+  "rare/bear-dawn/footR": {
+   "frame": {
+    "x": 0,
+    "y": 119,
+    "w": 57,
+    "h": 42
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 57,
+    "h": 42
+   },
+   "sourceSize": {
+    "w": 57,
+    "h": 42
+   },
+   "anchor": {
+    "x": 0.52632,
+    "y": 0.5
+   }
+  },
+  "rare/bear-dawn/body": {
+   "frame": {
+    "x": 152,
+    "y": 0,
+    "w": 126,
+    "h": 108
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 108
+   },
+   "sourceSize": {
+    "w": 126,
+    "h": 108
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.86111
+   }
+  },
+  "rare/bear-dawn/earL": {
+   "frame": {
+    "x": 330,
+    "y": 0,
+    "w": 57,
+    "h": 57
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 57,
+    "h": 57
+   },
+   "sourceSize": {
+    "w": 57,
+    "h": 57
+   },
+   "anchor": {
+    "x": 0.52632,
+    "y": 0.57895
+   }
+  },
+  "rare/bear-dawn/earR": {
+   "frame": {
+    "x": 389,
+    "y": 0,
+    "w": 57,
+    "h": 57
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 57,
+    "h": 57
+   },
+   "sourceSize": {
+    "w": 57,
+    "h": 57
+   },
+   "anchor": {
+    "x": 0.42105,
+    "y": 0.57895
+   }
+  },
+  "rare/bear-dawn/head": {
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 150,
+    "h": 117
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 150,
+    "h": 117
+   },
+   "sourceSize": {
+    "w": 150,
+    "h": 117
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.87179
+   }
+  },
+  "rare/bear-dawn/blink": {
+   "frame": {
+    "x": 118,
+    "y": 119,
+    "w": 69,
+    "h": 24
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 69,
+    "h": 24
+   },
+   "sourceSize": {
+    "w": 69,
+    "h": 24
+   },
+   "anchor": {
+    "x": 0.47826,
+    "y": 2.125
+   }
+  },
+  "rare/bear-dawn/armL": {
+   "frame": {
+    "x": 280,
+    "y": 0,
+    "w": 48,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 48,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 48,
+    "h": 60
+   },
+   "anchor": {
+    "x": 0.65625,
+    "y": 0.175
+   }
+  },
+  "rare/bear-dawn/armR": {
+   "frame": {
+    "x": 448,
+    "y": 0,
+    "w": 54,
+    "h": 45
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 54,
+    "h": 45
+   },
+   "sourceSize": {
+    "w": 54,
+    "h": 45
+   },
+   "anchor": {
+    "x": 0.18056,
+    "y": 0.36667
+   }
+  }
+ },
+ "meta": {
+  "app": "little-by-little tools/bake.cjs",
+  "image": "bear-dawn-0.webp",
+  "format": "RGBA8888",
+  "size": {
+   "w": 504,
+   "h": 164
+  },
+  "scale": "3"
+ }
+}

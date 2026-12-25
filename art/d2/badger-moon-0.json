@@ -1,0 +1,230 @@
+{
+ "frames": {
+  "rare/badger-moon/footL": {
+   "frame": {
+    "x": 312,
+    "y": 0,
+    "w": 38,
+    "h": 26
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 38,
+    "h": 26
+   },
+   "sourceSize": {
+    "w": 38,
+    "h": 26
+   },
+   "anchor": {
+    "x": 0.52632,
+    "y": 0.46154
+   }
+  },
+  "rare/badger-moon/footR": {
+   "frame": {
+    "x": 352,
+    "y": 0,
+    "w": 38,
+    "h": 26
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 38,
+    "h": 26
+   },
+   "sourceSize": {
+    "w": 38,
+    "h": 26
+   },
+   "anchor": {
+    "x": 0.52632,
+    "y": 0.46154
+   }
+  },
+  "rare/badger-moon/body": {
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 88,
+    "h": 70
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 88,
+    "h": 70
+   },
+   "sourceSize": {
+    "w": 88,
+    "h": 70
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.87143
+   }
+  },
+  "rare/badger-moon/earL": {
+   "frame": {
+    "x": 244,
+    "y": 0,
+    "w": 32,
+    "h": 32
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 32,
+    "h": 32
+   },
+   "sourceSize": {
+    "w": 32,
+    "h": 32
+   },
+   "anchor": {
+    "x": 0.46875,
+    "y": 0.5
+   }
+  },
+  "rare/badger-moon/earR": {
+   "frame": {
+    "x": 278,
+    "y": 0,
+    "w": 32,
+    "h": 30
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 32,
+    "h": 30
+   },
+   "sourceSize": {
+    "w": 32,
+    "h": 30
+   },
+   "anchor": {
+    "x": 0.46875,
+    "y": 0.46667
+   }
+  },
+  "rare/badger-moon/head": {
+   "frame": {
+    "x": 90,
+    "y": 0,
+    "w": 86,
+    "h": 68
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 86,
+    "h": 68
+   },
+   "sourceSize": {
+    "w": 86,
+    "h": 68
+   },
+   "anchor": {
+    "x": 0.48837,
+    "y": 0.85294
+   }
+  },
+  "rare/badger-moon/blink": {
+   "frame": {
+    "x": 392,
+    "y": 0,
+    "w": 44,
+    "h": 16
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 44,
+    "h": 16
+   },
+   "sourceSize": {
+    "w": 44,
+    "h": 16
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 2
+   }
+  },
+  "rare/badger-moon/armL": {
+   "frame": {
+    "x": 178,
+    "y": 0,
+    "w": 30,
+    "h": 40
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 30,
+    "h": 40
+   },
+   "sourceSize": {
+    "w": 30,
+    "h": 40
+   },
+   "anchor": {
+    "x": 0.7,
+    "y": 0.15
+   }
+  },
+  "rare/badger-moon/armR": {
+   "frame": {
+    "x": 210,
+    "y": 0,
+    "w": 32,
+    "h": 36
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 32,
+    "h": 36
+   },
+   "sourceSize": {
+    "w": 32,
+    "h": 36
+   },
+   "anchor": {
+    "x": 0.28125,
+    "y": 0.22222
+   }
+  }
+ },
+ "meta": {
+  "app": "little-by-little tools/bake.cjs",
+  "image": "badger-moon-0.webp",
+  "format": "RGBA8888",
+  "size": {
+   "w": 440,
+   "h": 72
+  },
+  "scale": "2"
+ }
+}

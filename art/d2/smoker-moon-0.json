@@ -1,0 +1,182 @@
+{
+ "frames": {
+  "rare/smoker-moon/legL": {
+   "frame": {
+    "x": 188,
+    "y": 0,
+    "w": 40,
+    "h": 44
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 40,
+    "h": 44
+   },
+   "sourceSize": {
+    "w": 40,
+    "h": 44
+   },
+   "anchor": {
+    "x": 0.575,
+    "y": 0.54545
+   }
+  },
+  "rare/smoker-moon/legR": {
+   "frame": {
+    "x": 144,
+    "y": 0,
+    "w": 42,
+    "h": 44
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 42,
+    "h": 44
+   },
+   "sourceSize": {
+    "w": 42,
+    "h": 44
+   },
+   "anchor": {
+    "x": 0.45238,
+    "y": 0.54545
+   }
+  },
+  "rare/smoker-moon/head": {
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 106,
+    "h": 74
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 106,
+    "h": 74
+   },
+   "sourceSize": {
+    "w": 106,
+    "h": 74
+   },
+   "anchor": {
+    "x": 0.49057,
+    "y": 0.86486
+   }
+  },
+  "rare/smoker-moon/blink": {
+   "frame": {
+    "x": 352,
+    "y": 0,
+    "w": 62,
+    "h": 16
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 62,
+    "h": 16
+   },
+   "sourceSize": {
+    "w": 62,
+    "h": 16
+   },
+   "anchor": {
+    "x": 0.48387,
+    "y": 3.125
+   }
+  },
+  "rare/smoker-moon/blow": {
+   "frame": {
+    "x": 266,
+    "y": 0,
+    "w": 84,
+    "h": 36
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 84,
+    "h": 36
+   },
+   "sourceSize": {
+    "w": 84,
+    "h": 36
+   },
+   "anchor": {
+    "x": 0.47619,
+    "y": 0.77778
+   }
+  },
+  "rare/smoker-moon/armL": {
+   "frame": {
+    "x": 230,
+    "y": 0,
+    "w": 34,
+    "h": 44
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 34,
+    "h": 44
+   },
+   "sourceSize": {
+    "w": 34,
+    "h": 44
+   },
+   "anchor": {
+    "x": 0.68235,
+    "y": 0.21591
+   }
+  },
+  "rare/smoker-moon/armR": {
+   "frame": {
+    "x": 108,
+    "y": 0,
+    "w": 34,
+    "h": 46
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 34,
+    "h": 46
+   },
+   "sourceSize": {
+    "w": 34,
+    "h": 46
+   },
+   "anchor": {
+    "x": 0.32353,
+    "y": 0.26087
+   }
+  }
+ },
+ "meta": {
+  "app": "little-by-little tools/bake.cjs",
+  "image": "smoker-moon-0.webp",
+  "format": "RGBA8888",
+  "size": {
+   "w": 416,
+   "h": 76
+  },
+  "scale": "2"
+ }
+}

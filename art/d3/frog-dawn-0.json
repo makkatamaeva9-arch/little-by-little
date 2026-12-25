@@ -1,0 +1,182 @@
+{
+ "frames": {
+  "rare/frog-dawn/legL": {
+   "frame": {
+    "x": 339,
+    "y": 0,
+    "w": 60,
+    "h": 69
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 60,
+    "h": 69
+   },
+   "sourceSize": {
+    "w": 60,
+    "h": 69
+   },
+   "anchor": {
+    "x": 0.575,
+    "y": 0.52174
+   }
+  },
+  "rare/frog-dawn/legR": {
+   "frame": {
+    "x": 274,
+    "y": 0,
+    "w": 63,
+    "h": 69
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 63,
+    "h": 69
+   },
+   "sourceSize": {
+    "w": 63,
+    "h": 69
+   },
+   "anchor": {
+    "x": 0.45238,
+    "y": 0.56522
+   }
+  },
+  "rare/frog-dawn/body": {
+   "frame": {
+    "x": 161,
+    "y": 0,
+    "w": 111,
+    "h": 105
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 111,
+    "h": 105
+   },
+   "sourceSize": {
+    "w": 111,
+    "h": 105
+   },
+   "anchor": {
+    "x": 0.51351,
+    "y": 0.87143
+   }
+  },
+  "rare/frog-dawn/head": {
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 159,
+    "h": 111
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 159,
+    "h": 111
+   },
+   "sourceSize": {
+    "w": 159,
+    "h": 111
+   },
+   "anchor": {
+    "x": 0.49057,
+    "y": 0.86486
+   }
+  },
+  "rare/frog-dawn/blink": {
+   "frame": {
+    "x": 498,
+    "y": 0,
+    "w": 93,
+    "h": 24
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 93,
+    "h": 24
+   },
+   "sourceSize": {
+    "w": 93,
+    "h": 24
+   },
+   "anchor": {
+    "x": 0.48387,
+    "y": 3.125
+   }
+  },
+  "rare/frog-dawn/armL": {
+   "frame": {
+    "x": 448,
+    "y": 0,
+    "w": 48,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 48,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 48,
+    "h": 60
+   },
+   "anchor": {
+    "x": 0.725,
+    "y": 0.1375
+   }
+  },
+  "rare/frog-dawn/armR": {
+   "frame": {
+    "x": 401,
+    "y": 0,
+    "w": 45,
+    "h": 63
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 45,
+    "h": 63
+   },
+   "sourceSize": {
+    "w": 45,
+    "h": 63
+   },
+   "anchor": {
+    "x": 0.23333,
+    "y": 0.19048
+   }
+  }
+ },
+ "meta": {
+  "app": "little-by-little tools/bake.cjs",
+  "image": "frog-dawn-0.webp",
+  "format": "RGBA8888",
+  "size": {
+   "w": 596,
+   "h": 116
+  },
+  "scale": "3"
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "frames": {
+  "rare/hog-night/back": {
+   "frame": {
+    "x": 122,
+    "y": 0,
+    "w": 100,
+    "h": 86
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 86
+   },
+   "sourceSize": {
+    "w": 100,
+    "h": 86
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.76744
+   }
+  },
+  "rare/hog-night/hood": {
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 120,
+    "h": 102
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 120,
+    "h": 102
+   },
+   "sourceSize": {
+    "w": 120,
+    "h": 102
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.80392
+   }
+  },
+  "rare/hog-night/head": {
+   "frame": {
+    "x": 224,
+    "y": 0,
+    "w": 84,
+    "h": 72
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 84,
+    "h": 72
+   },
+   "sourceSize": {
+    "w": 84,
+    "h": 72
+   },
+   "anchor": {
+    "x": 0.47619,
+    "y": 0.83333
+   }
+  }
+ },
+ "meta": {
+  "app": "little-by-little tools/bake.cjs",
+  "image": "hog-night-0.webp",
+  "format": "RGBA8888",
+  "size": {
+   "w": 312,
+   "h": 104
+  },
+  "scale": "2"
+ }
+}

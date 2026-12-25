@@ -1,0 +1,254 @@
+{
+ "frames": {
+  "rare/tailor-moon/tail": {
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 93,
+    "h": 111
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 93,
+    "h": 111
+   },
+   "sourceSize": {
+    "w": 93,
+    "h": 111
+   },
+   "anchor": {
+    "x": 0.22581,
+    "y": 0.81081
+   }
+  },
+  "rare/tailor-moon/footL": {
+   "frame": {
+    "x": 171,
+    "y": 113,
+    "w": 57,
+    "h": 39
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 57,
+    "h": 39
+   },
+   "sourceSize": {
+    "w": 57,
+    "h": 39
+   },
+   "anchor": {
+    "x": 0.52632,
+    "y": 0.46154
+   }
+  },
+  "rare/tailor-moon/footR": {
+   "frame": {
+    "x": 115,
+    "y": 113,
+    "w": 54,
+    "h": 42
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 54,
+    "h": 42
+   },
+   "sourceSize": {
+    "w": 54,
+    "h": 42
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.5
+   }
+  },
+  "rare/tailor-moon/body": {
+   "frame": {
+    "x": 95,
+    "y": 0,
+    "w": 120,
+    "h": 102
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 120,
+    "h": 102
+   },
+   "sourceSize": {
+    "w": 120,
+    "h": 102
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.86765
+   }
+  },
+  "rare/tailor-moon/earL": {
+   "frame": {
+    "x": 0,
+    "y": 113,
+    "w": 57,
+    "h": 57
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 57,
+    "h": 57
+   },
+   "sourceSize": {
+    "w": 57,
+    "h": 57
+   },
+   "anchor": {
+    "x": 0.47368,
+    "y": 0.57895
+   }
+  },
+  "rare/tailor-moon/earR": {
+   "frame": {
+    "x": 59,
+    "y": 113,
+    "w": 54,
+    "h": 57
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 54,
+    "h": 57
+   },
+   "sourceSize": {
+    "w": 54,
+    "h": 57
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.57895
+   }
+  },
+  "rare/tailor-moon/head": {
+   "frame": {
+    "x": 217,
+    "y": 0,
+    "w": 141,
+    "h": 99
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 141,
+    "h": 99
+   },
+   "sourceSize": {
+    "w": 141,
+    "h": 99
+   },
+   "anchor": {
+    "x": 0.48936,
+    "y": 0.84848
+   }
+  },
+  "rare/tailor-moon/blink": {
+   "frame": {
+    "x": 230,
+    "y": 113,
+    "w": 66,
+    "h": 27
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 66,
+    "h": 27
+   },
+   "sourceSize": {
+    "w": 66,
+    "h": 27
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 1.77778
+   }
+  },
+  "rare/tailor-moon/armR": {
+   "frame": {
+    "x": 416,
+    "y": 0,
+    "w": 51,
+    "h": 69
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 51,
+    "h": 69
+   },
+   "sourceSize": {
+    "w": 51,
+    "h": 69
+   },
+   "anchor": {
+    "x": 0.38235,
+    "y": 0.28261
+   }
+  },
+  "rare/tailor-moon/armL": {
+   "frame": {
+    "x": 360,
+    "y": 0,
+    "w": 54,
+    "h": 69
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 54,
+    "h": 69
+   },
+   "sourceSize": {
+    "w": 54,
+    "h": 69
+   },
+   "anchor": {
+    "x": 0.63889,
+    "y": 0.28261
+   }
+  }
+ },
+ "meta": {
+  "app": "little-by-little tools/bake.cjs",
+  "image": "tailor-moon-0.webp",
+  "format": "RGBA8888",
+  "size": {
+   "w": 472,
+   "h": 172
+  },
+  "scale": "3"
+ }
+}

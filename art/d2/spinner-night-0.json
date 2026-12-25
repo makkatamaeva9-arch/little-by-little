@@ -1,0 +1,230 @@
+{
+ "frames": {
+  "rare/spinner-night/footL": {
+   "frame": {
+    "x": 332,
+    "y": 0,
+    "w": 38,
+    "h": 26
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 38,
+    "h": 26
+   },
+   "sourceSize": {
+    "w": 38,
+    "h": 26
+   },
+   "anchor": {
+    "x": 0.52632,
+    "y": 0.46154
+   }
+  },
+  "rare/spinner-night/footR": {
+   "frame": {
+    "x": 372,
+    "y": 0,
+    "w": 38,
+    "h": 26
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 38,
+    "h": 26
+   },
+   "sourceSize": {
+    "w": 38,
+    "h": 26
+   },
+   "anchor": {
+    "x": 0.52632,
+    "y": 0.46154
+   }
+  },
+  "rare/spinner-night/body": {
+   "frame": {
+    "x": 102,
+    "y": 0,
+    "w": 84,
+    "h": 70
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 84,
+    "h": 70
+   },
+   "sourceSize": {
+    "w": 84,
+    "h": 70
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.88571
+   }
+  },
+  "rare/spinner-night/earL": {
+   "frame": {
+    "x": 292,
+    "y": 0,
+    "w": 38,
+    "h": 36
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 38,
+    "h": 36
+   },
+   "sourceSize": {
+    "w": 38,
+    "h": 36
+   },
+   "anchor": {
+    "x": 0.52632,
+    "y": 0.61111
+   }
+  },
+  "rare/spinner-night/earR": {
+   "frame": {
+    "x": 252,
+    "y": 0,
+    "w": 38,
+    "h": 38
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 38,
+    "h": 38
+   },
+   "sourceSize": {
+    "w": 38,
+    "h": 38
+   },
+   "anchor": {
+    "x": 0.42105,
+    "y": 0.57895
+   }
+  },
+  "rare/spinner-night/head": {
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 78
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 78
+   },
+   "sourceSize": {
+    "w": 100,
+    "h": 78
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.87179
+   }
+  },
+  "rare/spinner-night/blink": {
+   "frame": {
+    "x": 412,
+    "y": 0,
+    "w": 46,
+    "h": 16
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 46,
+    "h": 16
+   },
+   "sourceSize": {
+    "w": 46,
+    "h": 16
+   },
+   "anchor": {
+    "x": 0.47826,
+    "y": 2.125
+   }
+  },
+  "rare/spinner-night/armL": {
+   "frame": {
+    "x": 222,
+    "y": 0,
+    "w": 28,
+    "h": 40
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 28,
+    "h": 40
+   },
+   "sourceSize": {
+    "w": 28,
+    "h": 40
+   },
+   "anchor": {
+    "x": 0.67857,
+    "y": 0.175
+   }
+  },
+  "rare/spinner-night/armR": {
+   "frame": {
+    "x": 188,
+    "y": 0,
+    "w": 32,
+    "h": 46
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 32,
+    "h": 46
+   },
+   "sourceSize": {
+    "w": 32,
+    "h": 46
+   },
+   "anchor": {
+    "x": 0.32813,
+    "y": 0.23913
+   }
+  }
+ },
+ "meta": {
+  "app": "little-by-little tools/bake.cjs",
+  "image": "spinner-night-0.webp",
+  "format": "RGBA8888",
+  "size": {
+   "w": 460,
+   "h": 80
+  },
+  "scale": "2"
+ }
+}

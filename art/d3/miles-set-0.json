@@ -1,0 +1,134 @@
+{
+ "frames": {
+  "miles/stake": {
+   "frame": {
+    "x": 593,
+    "y": 0,
+    "w": 114,
+    "h": 120
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 114,
+    "h": 120
+   },
+   "sourceSize": {
+    "w": 114,
+    "h": 120
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.85
+   }
+  },
+  "miles/lamp": {
+   "frame": {
+    "x": 128,
+    "y": 0,
+    "w": 105,
+    "h": 195
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 105,
+    "h": 195
+   },
+   "sourceSize": {
+    "w": 105,
+    "h": 195
+   },
+   "anchor": {
+    "x": 0.48571,
+    "y": 0.92308
+   }
+  },
+  "miles/sign": {
+   "frame": {
+    "x": 235,
+    "y": 0,
+    "w": 195,
+    "h": 192
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 195,
+    "h": 192
+   },
+   "sourceSize": {
+    "w": 195,
+    "h": 192
+   },
+   "anchor": {
+    "x": 0.49231,
+    "y": 0.89063
+   }
+  },
+  "miles/pennant": {
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 228
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 228
+   },
+   "sourceSize": {
+    "w": 126,
+    "h": 228
+   },
+   "anchor": {
+    "x": -0.64286,
+    "y": 1.61842
+   }
+  },
+  "miles/vane": {
+   "frame": {
+    "x": 432,
+    "y": 0,
+    "w": 159,
+    "h": 150
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 159,
+    "h": 150
+   },
+   "sourceSize": {
+    "w": 159,
+    "h": 150
+   },
+   "anchor": {
+    "x": 0.50943,
+    "y": 2.24
+   }
+  }
+ },
+ "meta": {
+  "app": "little-by-little tools/bake.cjs",
+  "image": "miles-set-0.webp",
+  "format": "RGBA8888",
+  "size": {
+   "w": 712,
+   "h": 232
+  },
+  "scale": "3"
+ }
+}

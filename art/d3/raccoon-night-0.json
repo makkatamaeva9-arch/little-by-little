@@ -1,0 +1,278 @@
+{
+ "frames": {
+  "rare/raccoon-night/tail": {
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 93,
+    "h": 111
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 93,
+    "h": 111
+   },
+   "sourceSize": {
+    "w": 93,
+    "h": 111
+   },
+   "anchor": {
+    "x": 0.22581,
+    "y": 0.81081
+   }
+  },
+  "rare/raccoon-night/footL": {
+   "frame": {
+    "x": 198,
+    "y": 113,
+    "w": 57,
+    "h": 39
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 57,
+    "h": 39
+   },
+   "sourceSize": {
+    "w": 57,
+    "h": 39
+   },
+   "anchor": {
+    "x": 0.52632,
+    "y": 0.46154
+   }
+  },
+  "rare/raccoon-night/footR": {
+   "frame": {
+    "x": 142,
+    "y": 113,
+    "w": 54,
+    "h": 42
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 54,
+    "h": 42
+   },
+   "sourceSize": {
+    "w": 54,
+    "h": 42
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.5
+   }
+  },
+  "rare/raccoon-night/body": {
+   "frame": {
+    "x": 95,
+    "y": 0,
+    "w": 120,
+    "h": 102
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 120,
+    "h": 102
+   },
+   "sourceSize": {
+    "w": 120,
+    "h": 102
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.86765
+   }
+  },
+  "rare/raccoon-night/earL": {
+   "frame": {
+    "x": 0,
+    "y": 113,
+    "w": 57,
+    "h": 57
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 57,
+    "h": 57
+   },
+   "sourceSize": {
+    "w": 57,
+    "h": 57
+   },
+   "anchor": {
+    "x": 0.47368,
+    "y": 0.57895
+   }
+  },
+  "rare/raccoon-night/earR": {
+   "frame": {
+    "x": 454,
+    "y": 0,
+    "w": 54,
+    "h": 57
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 54,
+    "h": 57
+   },
+   "sourceSize": {
+    "w": 54,
+    "h": 57
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.57895
+   }
+  },
+  "rare/raccoon-night/head": {
+   "frame": {
+    "x": 217,
+    "y": 0,
+    "w": 141,
+    "h": 99
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 141,
+    "h": 99
+   },
+   "sourceSize": {
+    "w": 141,
+    "h": 99
+   },
+   "anchor": {
+    "x": 0.48936,
+    "y": 0.84848
+   }
+  },
+  "rare/raccoon-night/blink": {
+   "frame": {
+    "x": 257,
+    "y": 113,
+    "w": 66,
+    "h": 27
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 66,
+    "h": 27
+   },
+   "sourceSize": {
+    "w": 66,
+    "h": 27
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 1.77778
+   }
+  },
+  "rare/raccoon-night/armR": {
+   "frame": {
+    "x": 360,
+    "y": 0,
+    "w": 45,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 45,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 45,
+    "h": 60
+   },
+   "anchor": {
+    "x": 0.26667,
+    "y": 0.2
+   }
+  },
+  "rare/raccoon-night/armL": {
+   "frame": {
+    "x": 407,
+    "y": 0,
+    "w": 45,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 45,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 45,
+    "h": 60
+   },
+   "anchor": {
+    "x": 0.73333,
+    "y": 0.15
+   }
+  },
+  "rare/raccoon-night/cloth": {
+   "frame": {
+    "x": 59,
+    "y": 113,
+    "w": 81,
+    "h": 54
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 81,
+    "h": 54
+   },
+   "sourceSize": {
+    "w": 81,
+    "h": 54
+   },
+   "anchor": {
+    "x": 0.2037,
+    "y": 0.47222
+   }
+  }
+ },
+ "meta": {
+  "app": "little-by-little tools/bake.cjs",
+  "image": "raccoon-night-0.webp",
+  "format": "RGBA8888",
+  "size": {
+   "w": 512,
+   "h": 172
+  },
+  "scale": "3"
+ }
+}

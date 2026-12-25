@@ -1,0 +1,206 @@
+{
+ "frames": {
+  "rare/picker-night/footL": {
+   "frame": {
+    "x": 256,
+    "y": 0,
+    "w": 38,
+    "h": 24
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 38,
+    "h": 24
+   },
+   "sourceSize": {
+    "w": 38,
+    "h": 24
+   },
+   "anchor": {
+    "x": 0.52632,
+    "y": 0.5
+   }
+  },
+  "rare/picker-night/footR": {
+   "frame": {
+    "x": 296,
+    "y": 0,
+    "w": 38,
+    "h": 24
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 38,
+    "h": 24
+   },
+   "sourceSize": {
+    "w": 38,
+    "h": 24
+   },
+   "anchor": {
+    "x": 0.52632,
+    "y": 0.5
+   }
+  },
+  "rare/picker-night/earL": {
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 38,
+    "h": 76
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 38,
+    "h": 76
+   },
+   "sourceSize": {
+    "w": 38,
+    "h": 76
+   },
+   "anchor": {
+    "x": 0.63158,
+    "y": 0.86842
+   }
+  },
+  "rare/picker-night/earR": {
+   "frame": {
+    "x": 40,
+    "y": 0,
+    "w": 56,
+    "h": 70
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 56,
+    "h": 70
+   },
+   "sourceSize": {
+    "w": 56,
+    "h": 70
+   },
+   "anchor": {
+    "x": 0.21429,
+    "y": 0.85714
+   }
+  },
+  "rare/picker-night/head": {
+   "frame": {
+    "x": 98,
+    "y": 0,
+    "w": 80,
+    "h": 66
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 80,
+    "h": 66
+   },
+   "sourceSize": {
+    "w": 80,
+    "h": 66
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.81818
+   }
+  },
+  "rare/picker-night/blink": {
+   "frame": {
+    "x": 336,
+    "y": 0,
+    "w": 44,
+    "h": 16
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 44,
+    "h": 16
+   },
+   "sourceSize": {
+    "w": 44,
+    "h": 16
+   },
+   "anchor": {
+    "x": 0.45455,
+    "y": 1.875
+   }
+  },
+  "rare/picker-night/armL": {
+   "frame": {
+    "x": 180,
+    "y": 0,
+    "w": 34,
+    "h": 36
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 34,
+    "h": 36
+   },
+   "sourceSize": {
+    "w": 34,
+    "h": 36
+   },
+   "anchor": {
+    "x": 0.76471,
+    "y": 0.16667
+   }
+  },
+  "rare/picker-night/armR": {
+   "frame": {
+    "x": 216,
+    "y": 0,
+    "w": 38,
+    "h": 34
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 38,
+    "h": 34
+   },
+   "sourceSize": {
+    "w": 38,
+    "h": 34
+   },
+   "anchor": {
+    "x": 0.26316,
+    "y": 0.29412
+   }
+  }
+ },
+ "meta": {
+  "app": "little-by-little tools/bake.cjs",
+  "image": "picker-night-0.webp",
+  "format": "RGBA8888",
+  "size": {
+   "w": 384,
+   "h": 80
+  },
+  "scale": "2"
+ }
+}

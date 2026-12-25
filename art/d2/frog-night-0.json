@@ -1,0 +1,182 @@
+{
+ "frames": {
+  "rare/frog-night/legL": {
+   "frame": {
+    "x": 226,
+    "y": 0,
+    "w": 40,
+    "h": 44
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 40,
+    "h": 44
+   },
+   "sourceSize": {
+    "w": 40,
+    "h": 44
+   },
+   "anchor": {
+    "x": 0.575,
+    "y": 0.54545
+   }
+  },
+  "rare/frog-night/legR": {
+   "frame": {
+    "x": 182,
+    "y": 0,
+    "w": 42,
+    "h": 44
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 42,
+    "h": 44
+   },
+   "sourceSize": {
+    "w": 42,
+    "h": 44
+   },
+   "anchor": {
+    "x": 0.45238,
+    "y": 0.54545
+   }
+  },
+  "rare/frog-night/body": {
+   "frame": {
+    "x": 108,
+    "y": 0,
+    "w": 72,
+    "h": 70
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 72,
+    "h": 70
+   },
+   "sourceSize": {
+    "w": 72,
+    "h": 70
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.87143
+   }
+  },
+  "rare/frog-night/head": {
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 106,
+    "h": 74
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 106,
+    "h": 74
+   },
+   "sourceSize": {
+    "w": 106,
+    "h": 74
+   },
+   "anchor": {
+    "x": 0.49057,
+    "y": 0.86486
+   }
+  },
+  "rare/frog-night/blink": {
+   "frame": {
+    "x": 334,
+    "y": 0,
+    "w": 62,
+    "h": 16
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 62,
+    "h": 16
+   },
+   "sourceSize": {
+    "w": 62,
+    "h": 16
+   },
+   "anchor": {
+    "x": 0.48387,
+    "y": 3.125
+   }
+  },
+  "rare/frog-night/armL": {
+   "frame": {
+    "x": 268,
+    "y": 0,
+    "w": 32,
+    "h": 40
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 32,
+    "h": 40
+   },
+   "sourceSize": {
+    "w": 32,
+    "h": 40
+   },
+   "anchor": {
+    "x": 0.725,
+    "y": 0.1375
+   }
+  },
+  "rare/frog-night/armR": {
+   "frame": {
+    "x": 302,
+    "y": 0,
+    "w": 30,
+    "h": 40
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 30,
+    "h": 40
+   },
+   "sourceSize": {
+    "w": 30,
+    "h": 40
+   },
+   "anchor": {
+    "x": 0.23333,
+    "y": 0.15
+   }
+  }
+ },
+ "meta": {
+  "app": "little-by-little tools/bake.cjs",
+  "image": "frog-night-0.webp",
+  "format": "RGBA8888",
+  "size": {
+   "w": 400,
+   "h": 76
+  },
+  "scale": "2"
+ }
+}

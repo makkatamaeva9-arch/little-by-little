@@ -1,0 +1,254 @@
+{
+ "frames": {
+  "rare/cat-moon/tail": {
+   "frame": {
+    "x": 280,
+    "y": 0,
+    "w": 81,
+    "h": 87
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 81,
+    "h": 87
+   },
+   "sourceSize": {
+    "w": 81,
+    "h": 87
+   },
+   "anchor": {
+    "x": 0.25926,
+    "y": 0.67241
+   }
+  },
+  "rare/cat-moon/footL": {
+   "frame": {
+    "x": 91,
+    "y": 161,
+    "w": 54,
+    "h": 42
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 54,
+    "h": 42
+   },
+   "sourceSize": {
+    "w": 54,
+    "h": 42
+   },
+   "anchor": {
+    "x": 0.52778,
+    "y": 0.46429
+   }
+  },
+  "rare/cat-moon/footR": {
+   "frame": {
+    "x": 147,
+    "y": 161,
+    "w": 54,
+    "h": 42
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 54,
+    "h": 42
+   },
+   "sourceSize": {
+    "w": 54,
+    "h": 42
+   },
+   "anchor": {
+    "x": 0.52778,
+    "y": 0.46429
+   }
+  },
+  "rare/cat-moon/body": {
+   "frame": {
+    "x": 167,
+    "y": 0,
+    "w": 111,
+    "h": 105
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 111,
+    "h": 105
+   },
+   "sourceSize": {
+    "w": 111,
+    "h": 105
+   },
+   "anchor": {
+    "x": 0.51351,
+    "y": 0.87143
+   }
+  },
+  "rare/cat-moon/earL": {
+   "frame": {
+    "x": 363,
+    "y": 0,
+    "w": 72,
+    "h": 75
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 72,
+    "h": 75
+   },
+   "sourceSize": {
+    "w": 72,
+    "h": 75
+   },
+   "anchor": {
+    "x": 0.54167,
+    "y": 0.72
+   }
+  },
+  "rare/cat-moon/earR": {
+   "frame": {
+    "x": 437,
+    "y": 0,
+    "w": 69,
+    "h": 72
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 69,
+    "h": 72
+   },
+   "sourceSize": {
+    "w": 69,
+    "h": 72
+   },
+   "anchor": {
+    "x": 0.43478,
+    "y": 0.70833
+   }
+  },
+  "rare/cat-moon/head": {
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 165,
+    "h": 159
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 165,
+    "h": 159
+   },
+   "sourceSize": {
+    "w": 165,
+    "h": 159
+   },
+   "anchor": {
+    "x": 0.49091,
+    "y": 0.88679
+   }
+  },
+  "rare/cat-moon/blink": {
+   "frame": {
+    "x": 203,
+    "y": 161,
+    "w": 78,
+    "h": 27
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 78,
+    "h": 27
+   },
+   "sourceSize": {
+    "w": 78,
+    "h": 27
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 1.66667
+   }
+  },
+  "rare/cat-moon/armL": {
+   "frame": {
+    "x": 0,
+    "y": 161,
+    "w": 45,
+    "h": 57
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 45,
+    "h": 57
+   },
+   "sourceSize": {
+    "w": 45,
+    "h": 57
+   },
+   "anchor": {
+    "x": 0.56667,
+    "y": 0.18421
+   }
+  },
+  "rare/cat-moon/armR": {
+   "frame": {
+    "x": 47,
+    "y": 161,
+    "w": 42,
+    "h": 57
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 42,
+    "h": 57
+   },
+   "sourceSize": {
+    "w": 42,
+    "h": 57
+   },
+   "anchor": {
+    "x": 0.39286,
+    "y": 0.18421
+   }
+  }
+ },
+ "meta": {
+  "app": "little-by-little tools/bake.cjs",
+  "image": "cat-moon-0.webp",
+  "format": "RGBA8888",
+  "size": {
+   "w": 508,
+   "h": 220
+  },
+  "scale": "3"
+ }
+}

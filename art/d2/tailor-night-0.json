@@ -1,0 +1,254 @@
+{
+ "frames": {
+  "rare/tailor-night/tail": {
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 62,
+    "h": 74
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 62,
+    "h": 74
+   },
+   "sourceSize": {
+    "w": 62,
+    "h": 74
+   },
+   "anchor": {
+    "x": 0.22581,
+    "y": 0.81081
+   }
+  },
+  "rare/tailor-night/footL": {
+   "frame": {
+    "x": 390,
+    "y": 0,
+    "w": 36,
+    "h": 26
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 36,
+    "h": 26
+   },
+   "sourceSize": {
+    "w": 36,
+    "h": 26
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.46154
+   }
+  },
+  "rare/tailor-night/footR": {
+   "frame": {
+    "x": 428,
+    "y": 0,
+    "w": 36,
+    "h": 26
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 36,
+    "h": 26
+   },
+   "sourceSize": {
+    "w": 36,
+    "h": 26
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.46154
+   }
+  },
+  "rare/tailor-night/body": {
+   "frame": {
+    "x": 64,
+    "y": 0,
+    "w": 78,
+    "h": 68
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 78,
+    "h": 68
+   },
+   "sourceSize": {
+    "w": 78,
+    "h": 68
+   },
+   "anchor": {
+    "x": 0.51282,
+    "y": 0.86765
+   }
+  },
+  "rare/tailor-night/earL": {
+   "frame": {
+    "x": 314,
+    "y": 0,
+    "w": 36,
+    "h": 38
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 36,
+    "h": 38
+   },
+   "sourceSize": {
+    "w": 36,
+    "h": 38
+   },
+   "anchor": {
+    "x": 0.44444,
+    "y": 0.57895
+   }
+  },
+  "rare/tailor-night/earR": {
+   "frame": {
+    "x": 352,
+    "y": 0,
+    "w": 36,
+    "h": 38
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 36,
+    "h": 38
+   },
+   "sourceSize": {
+    "w": 36,
+    "h": 38
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.57895
+   }
+  },
+  "rare/tailor-night/head": {
+   "frame": {
+    "x": 144,
+    "y": 0,
+    "w": 92,
+    "h": 66
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 92,
+    "h": 66
+   },
+   "sourceSize": {
+    "w": 92,
+    "h": 66
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.84848
+   }
+  },
+  "rare/tailor-night/blink": {
+   "frame": {
+    "x": 466,
+    "y": 0,
+    "w": 42,
+    "h": 18
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 42,
+    "h": 18
+   },
+   "sourceSize": {
+    "w": 42,
+    "h": 18
+   },
+   "anchor": {
+    "x": 0.47619,
+    "y": 1.77778
+   }
+  },
+  "rare/tailor-night/armR": {
+   "frame": {
+    "x": 238,
+    "y": 0,
+    "w": 36,
+    "h": 46
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 36,
+    "h": 46
+   },
+   "sourceSize": {
+    "w": 36,
+    "h": 46
+   },
+   "anchor": {
+    "x": 0.36111,
+    "y": 0.28261
+   }
+  },
+  "rare/tailor-night/armL": {
+   "frame": {
+    "x": 276,
+    "y": 0,
+    "w": 36,
+    "h": 46
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 36,
+    "h": 46
+   },
+   "sourceSize": {
+    "w": 36,
+    "h": 46
+   },
+   "anchor": {
+    "x": 0.63889,
+    "y": 0.23913
+   }
+  }
+ },
+ "meta": {
+  "app": "little-by-little tools/bake.cjs",
+  "image": "tailor-night-0.webp",
+  "format": "RGBA8888",
+  "size": {
+   "w": 512,
+   "h": 76
+  },
+  "scale": "2"
+ }
+}
