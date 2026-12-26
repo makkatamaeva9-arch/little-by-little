@@ -1,0 +1,86 @@
+{
+ "frames": {
+  "tailor/shadow": {
+   "frame": {
+    "x": 289,
+    "y": 0,
+    "w": 153,
+    "h": 30
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 153,
+    "h": 30
+   },
+   "sourceSize": {
+    "w": 153,
+    "h": 30
+   },
+   "anchor": {
+    "x": 0.4902,
+    "y": 0.475
+   }
+  },
+  "tailor/hat": {
+   "frame": {
+    "x": 194,
+    "y": 0,
+    "w": 93,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 93,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 93,
+    "h": 60
+   },
+   "anchor": {
+    "x": 0.41935,
+    "y": 1.85
+   }
+  },
+  "tailor/cloth": {
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 192,
+    "h": 66
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 192,
+    "h": 66
+   },
+   "sourceSize": {
+    "w": 192,
+    "h": 66
+   },
+   "anchor": {
+    "x": 0.625,
+    "y": 0.31818
+   }
+  }
+ },
+ "meta": {
+  "app": "little-by-little tools/bake.cjs",
+  "image": "grown-sewing-1.webp",
+  "format": "RGBA8888",
+  "size": {
+   "w": 444,
+   "h": 68
+  },
+  "scale": "3"
+ }
+}

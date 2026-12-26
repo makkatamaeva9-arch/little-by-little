@@ -1,0 +1,230 @@
+{
+ "frames": {
+  "garden2/sign": {
+   "frame": {
+    "x": 161,
+    "y": 0,
+    "w": 240,
+    "h": 87
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 240,
+    "h": 87
+   },
+   "sourceSize": {
+    "w": 240,
+    "h": 87
+   },
+   "anchor": {
+    "x": 1.525,
+    "y": 7
+   }
+  },
+  "garden2/crates": {
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 159,
+    "h": 102
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 159,
+    "h": 102
+   },
+   "sourceSize": {
+    "w": 159,
+    "h": 102
+   },
+   "anchor": {
+    "x": -1.09434,
+    "y": 0.5
+   }
+  },
+  "garden2/marigolds": {
+   "frame": {
+    "x": 498,
+    "y": 0,
+    "w": 162,
+    "h": 78
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 162,
+    "h": 78
+   },
+   "sourceSize": {
+    "w": 162,
+    "h": 78
+   },
+   "anchor": {
+    "x": -1.98148,
+    "y": 0.69231
+   }
+  },
+  "garden2/place-hat": {
+   "frame": {
+    "x": 662,
+    "y": 0,
+    "w": 102,
+    "h": 69
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 102,
+    "h": 69
+   },
+   "sourceSize": {
+    "w": 102,
+    "h": 69
+   },
+   "anchor": {
+    "x": 2.61765,
+    "y": 2.08696
+   }
+  },
+  "picker/shadow": {
+   "frame": {
+    "x": 134,
+    "y": 104,
+    "w": 141,
+    "h": 30
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 141,
+    "h": 30
+   },
+   "sourceSize": {
+    "w": 141,
+    "h": 30
+   },
+   "anchor": {
+    "x": 0.48936,
+    "y": 0.475
+   }
+  },
+  "picker/hat": {
+   "frame": {
+    "x": 0,
+    "y": 104,
+    "w": 132,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 132,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 132,
+    "h": 60
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 1.65
+   }
+  },
+  "picker/basket": {
+   "frame": {
+    "x": 403,
+    "y": 0,
+    "w": 93,
+    "h": 84
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 93,
+    "h": 84
+   },
+   "sourceSize": {
+    "w": 93,
+    "h": 84
+   },
+   "anchor": {
+    "x": 0.54839,
+    "y": 0.33929
+   }
+  },
+  "picker/rad2": {
+   "frame": {
+    "x": 766,
+    "y": 0,
+    "w": 54,
+    "h": 66
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 54,
+    "h": 66
+   },
+   "sourceSize": {
+    "w": 54,
+    "h": 66
+   },
+   "anchor": {
+    "x": 0.41667,
+    "y": 0.54545
+   }
+  },
+  "picker/rad3": {
+   "frame": {
+    "x": 822,
+    "y": 0,
+    "w": 54,
+    "h": 66
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 54,
+    "h": 66
+   },
+   "sourceSize": {
+    "w": 54,
+    "h": 66
+   },
+   "anchor": {
+    "x": 0.38889,
+    "y": 0.59091
+   }
+  }
+ },
+ "meta": {
+  "app": "little-by-little tools/bake.cjs",
+  "image": "grown-garden-1.webp",
+  "format": "RGBA8888",
+  "size": {
+   "w": 880,
+   "h": 168
+  },
+  "scale": "3"
+ }
+}

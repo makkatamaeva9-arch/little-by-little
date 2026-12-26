@@ -1,0 +1,806 @@
+{
+ "frames": {
+  "sewing2/ground": {
+   "frame": {
+    "x": 0,
+    "y": 829,
+    "w": 960,
+    "h": 321
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 960,
+    "h": 321
+   },
+   "sourceSize": {
+    "w": 960,
+    "h": 321
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.71963
+   }
+  },
+  "sewing2/rope": {
+   "frame": {
+    "x": 545,
+    "y": 0,
+    "w": 456,
+    "h": 375
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 456,
+    "h": 375
+   },
+   "sourceSize": {
+    "w": 456,
+    "h": 375
+   },
+   "anchor": {
+    "x": 1.03947,
+    "y": 1.4
+   }
+  },
+  "sewing2/flags": {
+   "frame": {
+    "x": 305,
+    "y": 1928,
+    "w": 495,
+    "h": 87
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 495,
+    "h": 87
+   },
+   "sourceSize": {
+    "w": 495,
+    "h": 87
+   },
+   "anchor": {
+    "x": 0.90909,
+    "y": 6.06897
+   }
+  },
+  "sewing2/room": {
+   "frame": {
+    "x": 0,
+    "y": 482,
+    "w": 522,
+    "h": 345
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 522,
+    "h": 345
+   },
+   "sourceSize": {
+    "w": 522,
+    "h": 345
+   },
+   "anchor": {
+    "x": 0.0977,
+    "y": 1.28696
+   }
+  },
+  "sewing2/shelves": {
+   "frame": {
+    "x": 0,
+    "y": 1624,
+    "w": 357,
+    "h": 159
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 357,
+    "h": 159
+   },
+   "sourceSize": {
+    "w": 357,
+    "h": 159
+   },
+   "anchor": {
+    "x": 0.02521,
+    "y": 2.4717
+   }
+  },
+  "sewing2/ribbons": {
+   "frame": {
+    "x": 633,
+    "y": 1785,
+    "w": 147,
+    "h": 105
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 147,
+    "h": 105
+   },
+   "sourceSize": {
+    "w": 147,
+    "h": 105
+   },
+   "anchor": {
+    "x": -0.83673,
+    "y": 3.71429
+   }
+  },
+  "sewing2/cutdesk": {
+   "frame": {
+    "x": 813,
+    "y": 1624,
+    "w": 204,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 204,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 204,
+    "h": 144
+   },
+   "anchor": {
+    "x": -0.75,
+    "y": 1.875
+   }
+  },
+  "sewing2/dummy": {
+   "frame": {
+    "x": 688,
+    "y": 1152,
+    "w": 126,
+    "h": 204
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 204
+   },
+   "sourceSize": {
+    "w": 126,
+    "h": 204
+   },
+   "anchor": {
+    "x": -2.54762,
+    "y": 1.58824
+   }
+  },
+  "sewing2/posts": {
+   "frame": {
+    "x": 524,
+    "y": 482,
+    "w": 522,
+    "h": 324
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 522,
+    "h": 324
+   },
+   "sourceSize": {
+    "w": 522,
+    "h": 324
+   },
+   "anchor": {
+    "x": 0.0977,
+    "y": 1.33333
+   }
+  },
+  "sewing2/roof": {
+   "frame": {
+    "x": 353,
+    "y": 1448,
+    "w": 552,
+    "h": 168
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 552,
+    "h": 168
+   },
+   "sourceSize": {
+    "w": 552,
+    "h": 168
+   },
+   "anchor": {
+    "x": 0.11957,
+    "y": 3.25
+   }
+  },
+  "sewing2/topknot": {
+   "frame": {
+    "x": 424,
+    "y": 1785,
+    "w": 207,
+    "h": 126
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 207,
+    "h": 126
+   },
+   "sourceSize": {
+    "w": 207,
+    "h": 126
+   },
+   "anchor": {
+    "x": -0.68116,
+    "y": 4.83333
+   }
+  },
+  "sewing2/machine": {
+   "frame": {
+    "x": 434,
+    "y": 1152,
+    "w": 252,
+    "h": 204
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 252,
+    "h": 204
+   },
+   "sourceSize": {
+    "w": 252,
+    "h": 204
+   },
+   "anchor": {
+    "x": 1.88095,
+    "y": 1.48529
+   }
+  },
+  "sewing2/rolls": {
+   "frame": {
+    "x": 359,
+    "y": 1624,
+    "w": 210,
+    "h": 153
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 210,
+    "h": 153
+   },
+   "sourceSize": {
+    "w": 210,
+    "h": 153
+   },
+   "anchor": {
+    "x": 2.2,
+    "y": 0.64706
+   }
+  },
+  "sewing2/clock": {
+   "frame": {
+    "x": 962,
+    "y": 829,
+    "w": 117,
+    "h": 117
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 117,
+    "h": 117
+   },
+   "sourceSize": {
+    "w": 117,
+    "h": 117
+   },
+   "anchor": {
+    "x": -1.30769,
+    "y": 4.4359
+   }
+  },
+  "sewing2/tubs": {
+   "frame": {
+    "x": 0,
+    "y": 1785,
+    "w": 219,
+    "h": 141
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 219,
+    "h": 141
+   },
+   "sourceSize": {
+    "w": 219,
+    "h": 141
+   },
+   "anchor": {
+    "x": 0.0274,
+    "y": 0.87234
+   }
+  },
+  "sewing2/whirl": {
+   "frame": {
+    "x": 816,
+    "y": 1152,
+    "w": 195,
+    "h": 192
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 195,
+    "h": 192
+   },
+   "sourceSize": {
+    "w": 195,
+    "h": 192
+   },
+   "anchor": {
+    "x": 1.29231,
+    "y": 0.59375
+   }
+  },
+  "sewing2/yarncart": {
+   "frame": {
+    "x": 571,
+    "y": 1624,
+    "w": 240,
+    "h": 150
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 240,
+    "h": 150
+   },
+   "sourceSize": {
+    "w": 240,
+    "h": 150
+   },
+   "anchor": {
+    "x": -0.9,
+    "y": 0.8
+   }
+  },
+  "sewing2/scaffold": {
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 543,
+    "h": 480
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 543,
+    "h": 480
+   },
+   "sourceSize": {
+    "w": 543,
+    "h": 480
+   },
+   "anchor": {
+    "x": 0.1105,
+    "y": 1.20625
+   }
+  },
+  "sewing2/stack": {
+   "frame": {
+    "x": 0,
+    "y": 1928,
+    "w": 303,
+    "h": 102
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 303,
+    "h": 102
+   },
+   "sourceSize": {
+    "w": 303,
+    "h": 102
+   },
+   "anchor": {
+    "x": -0.53465,
+    "y": -0.47059
+   }
+  },
+  "sewing2/spools": {
+   "frame": {
+    "x": 907,
+    "y": 1448,
+    "w": 171,
+    "h": 150
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 171,
+    "h": 150
+   },
+   "sourceSize": {
+    "w": 171,
+    "h": 150
+   },
+   "anchor": {
+    "x": 2,
+    "y": 0.26
+   }
+  },
+  "sewing2/quilt": {
+   "frame": {
+    "x": 221,
+    "y": 1785,
+    "w": 201,
+    "h": 132
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 201,
+    "h": 132
+   },
+   "sourceSize": {
+    "w": 201,
+    "h": 132
+   },
+   "anchor": {
+    "x": 0.53731,
+    "y": 0.15909
+   }
+  },
+  "sewing2/wash-0": {
+   "frame": {
+    "x": 782,
+    "y": 1785,
+    "w": 90,
+    "h": 105
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 90,
+    "h": 105
+   },
+   "sourceSize": {
+    "w": 90,
+    "h": 105
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.15314
+   }
+  },
+  "sewing2/wash-1": {
+   "frame": {
+    "x": 874,
+    "y": 1785,
+    "w": 75,
+    "h": 99
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 75,
+    "h": 99
+   },
+   "sourceSize": {
+    "w": 75,
+    "h": 99
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.19545
+   }
+  },
+  "sewing2/wash-2": {
+   "frame": {
+    "x": 1013,
+    "y": 1152,
+    "w": 69,
+    "h": 78
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 69,
+    "h": 78
+   },
+   "sourceSize": {
+    "w": 69,
+    "h": 78
+   },
+   "anchor": {
+    "x": 0.45652,
+    "y": 0.22385
+   }
+  },
+  "sewing2/wash-3": {
+   "frame": {
+    "x": 951,
+    "y": 1785,
+    "w": 84,
+    "h": 96
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 84,
+    "h": 96
+   },
+   "sourceSize": {
+    "w": 84,
+    "h": 96
+   },
+   "anchor": {
+    "x": 0.48214,
+    "y": 0.20313
+   }
+  },
+  "sewing2/wash-4": {
+   "frame": {
+    "x": 1003,
+    "y": 0,
+    "w": 81,
+    "h": 108
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 81,
+    "h": 108
+   },
+   "sourceSize": {
+    "w": 81,
+    "h": 108
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.17333
+   }
+  },
+  "sewing2/place-back": {
+   "frame": {
+    "x": 0,
+    "y": 1152,
+    "w": 432,
+    "h": 294
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 432,
+    "h": 294
+   },
+   "sourceSize": {
+    "w": 432,
+    "h": 294
+   },
+   "anchor": {
+    "x": 0.55556,
+    "y": 0.88776
+   }
+  },
+  "sewing2/place-front": {
+   "frame": {
+    "x": 0,
+    "y": 1448,
+    "w": 351,
+    "h": 174
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 351,
+    "h": 174
+   },
+   "sourceSize": {
+    "w": 351,
+    "h": 174
+   },
+   "anchor": {
+    "x": 0.52137,
+    "y": 0.91379
+   }
+  },
+  "sewing2/place-hat": {
+   "frame": {
+    "x": 930,
+    "y": 1928,
+    "w": 90,
+    "h": 63
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 90,
+    "h": 63
+   },
+   "sourceSize": {
+    "w": 90,
+    "h": 63
+   },
+   "anchor": {
+    "x": 2.66667,
+    "y": 4.57143
+   }
+  },
+  "tailor/shirt": {
+   "frame": {
+    "x": 802,
+    "y": 1928,
+    "w": 126,
+    "h": 78
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 78
+   },
+   "sourceSize": {
+    "w": 126,
+    "h": 78
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.23077
+   }
+  },
+  "tailor/long": {
+   "frame": {
+    "x": 1019,
+    "y": 1624,
+    "w": 66,
+    "h": 63
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 66,
+    "h": 63
+   },
+   "sourceSize": {
+    "w": 66,
+    "h": 63
+   },
+   "anchor": {
+    "x": 0.53636,
+    "y": 0.04762
+   }
+  },
+  "tailor/short": {
+   "frame": {
+    "x": 1048,
+    "y": 482,
+    "w": 36,
+    "h": 78
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 36,
+    "h": 78
+   },
+   "sourceSize": {
+    "w": 36,
+    "h": 78
+   },
+   "anchor": {
+    "x": 0.56667,
+    "y": 0.03846
+   }
+  },
+  "tailor/button": {
+   "frame": {
+    "x": 1022,
+    "y": 1928,
+    "w": 57,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 57,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 57,
+    "h": 60
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.5
+   }
+  }
+ },
+ "meta": {
+  "app": "little-by-little tools/bake.cjs",
+  "image": "grown-sewing-0.webp",
+  "format": "RGBA8888",
+  "size": {
+   "w": 1088,
+   "h": 2032
+  },
+  "scale": "3"
+ }
+}

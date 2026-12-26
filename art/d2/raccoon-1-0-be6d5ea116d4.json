@@ -1,0 +1,422 @@
+{
+ "frames": {
+  "sewing/place-back": {
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 270,
+    "h": 98
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 270,
+    "h": 98
+   },
+   "sourceSize": {
+    "w": 270,
+    "h": 98
+   },
+   "anchor": {
+    "x": 0.46667,
+    "y": 0.7551
+   }
+  },
+  "sewing/place-front": {
+   "frame": {
+    "x": 272,
+    "y": 0,
+    "w": 284,
+    "h": 88
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 284,
+    "h": 88
+   },
+   "sourceSize": {
+    "w": 284,
+    "h": 88
+   },
+   "anchor": {
+    "x": 0.42254,
+    "y": 0.88636
+   }
+  },
+  "raccoon/shadow": {
+   "frame": {
+    "x": 62,
+    "y": 176,
+    "w": 102,
+    "h": 20
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 102,
+    "h": 20
+   },
+   "sourceSize": {
+    "w": 102,
+    "h": 20
+   },
+   "anchor": {
+    "x": 0.4902,
+    "y": 0.475
+   }
+  },
+  "raccoon/1/tail": {
+   "frame": {
+    "x": 0,
+    "y": 100,
+    "w": 62,
+    "h": 74
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 62,
+    "h": 74
+   },
+   "sourceSize": {
+    "w": 62,
+    "h": 74
+   },
+   "anchor": {
+    "x": 0.22581,
+    "y": 0.81081
+   }
+  },
+  "raccoon/1/footL": {
+   "frame": {
+    "x": 524,
+    "y": 100,
+    "w": 36,
+    "h": 26
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 36,
+    "h": 26
+   },
+   "sourceSize": {
+    "w": 36,
+    "h": 26
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.46154
+   }
+  },
+  "raccoon/1/footR": {
+   "frame": {
+    "x": 0,
+    "y": 176,
+    "w": 36,
+    "h": 26
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 36,
+    "h": 26
+   },
+   "sourceSize": {
+    "w": 36,
+    "h": 26
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.46154
+   }
+  },
+  "raccoon/1/body": {
+   "frame": {
+    "x": 64,
+    "y": 100,
+    "w": 78,
+    "h": 68
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 78,
+    "h": 68
+   },
+   "sourceSize": {
+    "w": 78,
+    "h": 68
+   },
+   "anchor": {
+    "x": 0.51282,
+    "y": 0.86765
+   }
+  },
+  "raccoon/1/earL": {
+   "frame": {
+    "x": 370,
+    "y": 100,
+    "w": 36,
+    "h": 38
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 36,
+    "h": 38
+   },
+   "sourceSize": {
+    "w": 36,
+    "h": 38
+   },
+   "anchor": {
+    "x": 0.44444,
+    "y": 0.57895
+   }
+  },
+  "raccoon/1/earR": {
+   "frame": {
+    "x": 408,
+    "y": 100,
+    "w": 36,
+    "h": 38
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 36,
+    "h": 38
+   },
+   "sourceSize": {
+    "w": 36,
+    "h": 38
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.57895
+   }
+  },
+  "raccoon/1/head": {
+   "frame": {
+    "x": 144,
+    "y": 100,
+    "w": 92,
+    "h": 66
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 92,
+    "h": 66
+   },
+   "sourceSize": {
+    "w": 92,
+    "h": 66
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.84848
+   }
+  },
+  "raccoon/1/blink": {
+   "frame": {
+    "x": 166,
+    "y": 176,
+    "w": 42,
+    "h": 18
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 42,
+    "h": 18
+   },
+   "sourceSize": {
+    "w": 42,
+    "h": 18
+   },
+   "anchor": {
+    "x": 0.47619,
+    "y": 1.77778
+   }
+  },
+  "raccoon/needle": {
+   "frame": {
+    "x": 446,
+    "y": 100,
+    "w": 20,
+    "h": 38
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 20,
+    "h": 38
+   },
+   "sourceSize": {
+    "w": 20,
+    "h": 38
+   },
+   "anchor": {
+    "x": 0.1,
+    "y": 0.60526
+   }
+  },
+  "raccoon/berry": {
+   "frame": {
+    "x": 38,
+    "y": 176,
+    "w": 22,
+    "h": 24
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 22,
+    "h": 24
+   },
+   "sourceSize": {
+    "w": 22,
+    "h": 24
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.45833
+   }
+  },
+  "raccoon/1/armR": {
+   "frame": {
+    "x": 306,
+    "y": 100,
+    "w": 30,
+    "h": 42
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 30,
+    "h": 42
+   },
+   "sourceSize": {
+    "w": 30,
+    "h": 42
+   },
+   "anchor": {
+    "x": 0.26667,
+    "y": 0.19048
+   }
+  },
+  "raccoon/1/armL": {
+   "frame": {
+    "x": 338,
+    "y": 100,
+    "w": 30,
+    "h": 40
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 30,
+    "h": 40
+   },
+   "sourceSize": {
+    "w": 30,
+    "h": 40
+   },
+   "anchor": {
+    "x": 0.73333,
+    "y": 0.15
+   }
+  },
+  "raccoon/1/cloth": {
+   "frame": {
+    "x": 468,
+    "y": 100,
+    "w": 54,
+    "h": 36
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 54,
+    "h": 36
+   },
+   "sourceSize": {
+    "w": 54,
+    "h": 36
+   },
+   "anchor": {
+    "x": 0.2037,
+    "y": 0.47222
+   }
+  },
+  "raccoon/tub": {
+   "frame": {
+    "x": 238,
+    "y": 100,
+    "w": 66,
+    "h": 56
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 66,
+    "h": 56
+   },
+   "sourceSize": {
+    "w": 66,
+    "h": 56
+   },
+   "anchor": {
+    "x": 0.48485,
+    "y": 0.85714
+   }
+  }
+ },
+ "meta": {
+  "app": "little-by-little tools/bake.cjs",
+  "image": "raccoon-1-0.webp",
+  "format": "RGBA8888",
+  "size": {
+   "w": 564,
+   "h": 204
+  },
+  "scale": "2"
+ }
+}

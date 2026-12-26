@@ -1,0 +1,86 @@
+{
+ "frames": {
+  "pottery2/wares": {
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 285,
+    "h": 66
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 285,
+    "h": 66
+   },
+   "sourceSize": {
+    "w": 285,
+    "h": 66
+   },
+   "anchor": {
+    "x": 1.27368,
+    "y": 6.13636
+   }
+  },
+  "stoker/shadow": {
+   "frame": {
+    "x": 538,
+    "y": 0,
+    "w": 159,
+    "h": 33
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 159,
+    "h": 33
+   },
+   "sourceSize": {
+    "w": 159,
+    "h": 33
+   },
+   "anchor": {
+    "x": 0.49057,
+    "y": 0.43182
+   }
+  },
+  "stoker/peel": {
+   "frame": {
+    "x": 287,
+    "y": 0,
+    "w": 249,
+    "h": 66
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 249,
+    "h": 66
+   },
+   "sourceSize": {
+    "w": 249,
+    "h": 66
+   },
+   "anchor": {
+    "x": 0.45783,
+    "y": 0.54545
+   }
+  }
+ },
+ "meta": {
+  "app": "little-by-little tools/bake.cjs",
+  "image": "grown-pottery-1.webp",
+  "format": "RGBA8888",
+  "size": {
+   "w": 700,
+   "h": 68
+  },
+  "scale": "3"
+ }
+}

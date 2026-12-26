@@ -1,0 +1,758 @@
+{
+ "frames": {
+  "pottery2/ground": {
+   "frame": {
+    "x": 0,
+    "y": 774,
+    "w": 634,
+    "h": 188
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 634,
+    "h": 188
+   },
+   "sourceSize": {
+    "w": 634,
+    "h": 188
+   },
+   "anchor": {
+    "x": 0.50158,
+    "y": 0.85106
+   }
+  },
+  "pottery2/logpile": {
+   "frame": {
+    "x": 338,
+    "y": 550,
+    "w": 118,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 118,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 118,
+    "h": 176
+   },
+   "anchor": {
+    "x": 0,
+    "y": 1.63636
+   }
+  },
+  "pottery2/room": {
+   "frame": {
+    "x": 0,
+    "y": 318,
+    "w": 334,
+    "h": 230
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 334,
+    "h": 230
+   },
+   "sourceSize": {
+    "w": 334,
+    "h": 230
+   },
+   "anchor": {
+    "x": 0.94012,
+    "y": 1.28696
+   }
+  },
+  "pottery2/racks": {
+   "frame": {
+    "x": 0,
+    "y": 964,
+    "w": 288,
+    "h": 114
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 288,
+    "h": 114
+   },
+   "sourceSize": {
+    "w": 288,
+    "h": 114
+   },
+   "anchor": {
+    "x": 1.01389,
+    "y": 2.38596
+   }
+  },
+  "pottery2/wares": {
+   "frame": {
+    "x": 0,
+    "y": 1340,
+    "w": 190,
+    "h": 44
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 190,
+    "h": 44
+   },
+   "sourceSize": {
+    "w": 190,
+    "h": 44
+   },
+   "anchor": {
+    "x": 1.27368,
+    "y": 6.13636
+   }
+  },
+  "pottery2/bench": {
+   "frame": {
+    "x": 290,
+    "y": 964,
+    "w": 138,
+    "h": 102
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 138,
+    "h": 102
+   },
+   "sourceSize": {
+    "w": 138,
+    "h": 102
+   },
+   "anchor": {
+    "x": 2.15942,
+    "y": 1.86275
+   }
+  },
+  "pottery2/turntable": {
+   "frame": {
+    "x": 332,
+    "y": 1272,
+    "w": 112,
+    "h": 58
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 58
+   },
+   "sourceSize": {
+    "w": 112,
+    "h": 58
+   },
+   "anchor": {
+    "x": 1.05357,
+    "y": 2.44828
+   }
+  },
+  "pottery2/posts": {
+   "frame": {
+    "x": 0,
+    "y": 550,
+    "w": 336,
+    "h": 222
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 336,
+    "h": 222
+   },
+   "sourceSize": {
+    "w": 336,
+    "h": 222
+   },
+   "anchor": {
+    "x": 0.94048,
+    "y": 1.32432
+   }
+  },
+  "pottery2/roof": {
+   "frame": {
+    "x": 0,
+    "y": 1080,
+    "w": 352,
+    "h": 98
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 352,
+    "h": 98
+   },
+   "sourceSize": {
+    "w": 352,
+    "h": 98
+   },
+   "anchor": {
+    "x": 0.92045,
+    "y": 3.69388
+   }
+  },
+  "pottery2/sign": {
+   "frame": {
+    "x": 562,
+    "y": 964,
+    "w": 62,
+    "h": 62
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 62,
+    "h": 62
+   },
+   "sourceSize": {
+    "w": 62,
+    "h": 62
+   },
+   "anchor": {
+    "x": 2.90323,
+    "y": 6.51613
+   }
+  },
+  "pottery2/oven": {
+   "frame": {
+    "x": 356,
+    "y": 0,
+    "w": 238,
+    "h": 286
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 238,
+    "h": 286
+   },
+   "sourceSize": {
+    "w": 238,
+    "h": 286
+   },
+   "anchor": {
+    "x": -0.36134,
+    "y": 1.27273
+   }
+  },
+  "pottery2/mosaic": {
+   "frame": {
+    "x": 144,
+    "y": 1180,
+    "w": 88,
+    "h": 86
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 88,
+    "h": 86
+   },
+   "sourceSize": {
+    "w": 88,
+    "h": 86
+   },
+   "anchor": {
+    "x": -1.81818,
+    "y": 3.32558
+   }
+  },
+  "pottery2/claybin": {
+   "frame": {
+    "x": 430,
+    "y": 964,
+    "w": 130,
+    "h": 102
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 130,
+    "h": 102
+   },
+   "sourceSize": {
+    "w": 130,
+    "h": 102
+   },
+   "anchor": {
+    "x": 2.36923,
+    "y": 1
+   }
+  },
+  "pottery2/paintdesk": {
+   "frame": {
+    "x": 0,
+    "y": 1180,
+    "w": 142,
+    "h": 90
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 142,
+    "h": 90
+   },
+   "sourceSize": {
+    "w": 142,
+    "h": 90
+   },
+   "anchor": {
+    "x": 1.14085,
+    "y": 0.97778
+   }
+  },
+  "pottery2/blooms": {
+   "frame": {
+    "x": 534,
+    "y": 1180,
+    "w": 84,
+    "h": 72
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 84,
+    "h": 72
+   },
+   "sourceSize": {
+    "w": 84,
+    "h": 72
+   },
+   "anchor": {
+    "x": 0.2619,
+    "y": 0.88889
+   }
+  },
+  "pottery2/rawboard": {
+   "frame": {
+    "x": 234,
+    "y": 1180,
+    "w": 158,
+    "h": 84
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 158,
+    "h": 84
+   },
+   "sourceSize": {
+    "w": 158,
+    "h": 84
+   },
+   "anchor": {
+    "x": -0.39241,
+    "y": 0.90476
+   }
+  },
+  "pottery2/cascade": {
+   "frame": {
+    "x": 458,
+    "y": 550,
+    "w": 110,
+    "h": 106
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 110,
+    "h": 106
+   },
+   "sourceSize": {
+    "w": 110,
+    "h": 106
+   },
+   "anchor": {
+    "x": -1.90909,
+    "y": 0.73585
+   }
+  },
+  "pottery2/scaffold": {
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 354,
+    "h": 316
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 354,
+    "h": 316
+   },
+   "sourceSize": {
+    "w": 354,
+    "h": 316
+   },
+   "anchor": {
+    "x": 0.91525,
+    "y": 1.22152
+   }
+  },
+  "pottery2/stack": {
+   "frame": {
+    "x": 0,
+    "y": 1272,
+    "w": 202,
+    "h": 66
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 202,
+    "h": 66
+   },
+   "sourceSize": {
+    "w": 202,
+    "h": 66
+   },
+   "anchor": {
+    "x": -0.53465,
+    "y": -0.51515
+   }
+  },
+  "pottery2/bricks": {
+   "frame": {
+    "x": 204,
+    "y": 1272,
+    "w": 126,
+    "h": 66
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 126,
+    "h": 66
+   },
+   "sourceSize": {
+    "w": 126,
+    "h": 66
+   },
+   "anchor": {
+    "x": -0.38095,
+    "y": 0.39394
+   }
+  },
+  "pottery2/tiles": {
+   "frame": {
+    "x": 394,
+    "y": 1180,
+    "w": 138,
+    "h": 80
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 138,
+    "h": 80
+   },
+   "sourceSize": {
+    "w": 138,
+    "h": 80
+   },
+   "anchor": {
+    "x": -1.23188,
+    "y": 0.5
+   }
+  },
+  "pottery2/place-back": {
+   "frame": {
+    "x": 336,
+    "y": 318,
+    "w": 288,
+    "h": 214
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 288,
+    "h": 214
+   },
+   "sourceSize": {
+    "w": 288,
+    "h": 214
+   },
+   "anchor": {
+    "x": 0.56944,
+    "y": 0.8972
+   }
+  },
+  "pottery2/place-front": {
+   "frame": {
+    "x": 354,
+    "y": 1080,
+    "w": 234,
+    "h": 90
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 234,
+    "h": 90
+   },
+   "sourceSize": {
+    "w": 234,
+    "h": 90
+   },
+   "anchor": {
+    "x": 0.53846,
+    "y": 0.88889
+   }
+  },
+  "pottery2/place-hat": {
+   "frame": {
+    "x": 514,
+    "y": 1272,
+    "w": 56,
+    "h": 48
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 56,
+    "h": 48
+   },
+   "sourceSize": {
+    "w": 56,
+    "h": 48
+   },
+   "anchor": {
+    "x": 2.85714,
+    "y": 3.29167
+   }
+  },
+  "stoker/shadow": {
+   "frame": {
+    "x": 358,
+    "y": 1340,
+    "w": 106,
+    "h": 22
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 106,
+    "h": 22
+   },
+   "sourceSize": {
+    "w": 106,
+    "h": 22
+   },
+   "anchor": {
+    "x": 0.49057,
+    "y": 0.43182
+   }
+  },
+  "stoker/hat": {
+   "frame": {
+    "x": 446,
+    "y": 1272,
+    "w": 66,
+    "h": 50
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 66,
+    "h": 50
+   },
+   "sourceSize": {
+    "w": 66,
+    "h": 50
+   },
+   "anchor": {
+    "x": 0.48485,
+    "y": 1.64
+   }
+  },
+  "stoker/tower": {
+   "frame": {
+    "x": 570,
+    "y": 550,
+    "w": 54,
+    "h": 72
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 54,
+    "h": 72
+   },
+   "sourceSize": {
+    "w": 54,
+    "h": 72
+   },
+   "anchor": {
+    "x": 0.40741,
+    "y": 0.88889
+   }
+  },
+  "stoker/peel": {
+   "frame": {
+    "x": 192,
+    "y": 1340,
+    "w": 164,
+    "h": 44
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 164,
+    "h": 44
+   },
+   "sourceSize": {
+    "w": 164,
+    "h": 44
+   },
+   "anchor": {
+    "x": 0.46341,
+    "y": 0.54545
+   }
+  },
+  "stoker/raw": {
+   "frame": {
+    "x": 596,
+    "y": 0,
+    "w": 36,
+    "h": 38
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 36,
+    "h": 38
+   },
+   "sourceSize": {
+    "w": 36,
+    "h": 38
+   },
+   "anchor": {
+    "x": 0.52778,
+    "y": 0.81579
+   }
+  },
+  "stoker/done": {
+   "frame": {
+    "x": 590,
+    "y": 1080,
+    "w": 36,
+    "h": 38
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 36,
+    "h": 38
+   },
+   "sourceSize": {
+    "w": 36,
+    "h": 38
+   },
+   "anchor": {
+    "x": 0.52778,
+    "y": 0.81579
+   }
+  },
+  "stoker/cup": {
+   "frame": {
+    "x": 572,
+    "y": 1272,
+    "w": 40,
+    "h": 28
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 40,
+    "h": 28
+   },
+   "sourceSize": {
+    "w": 40,
+    "h": 28
+   },
+   "anchor": {
+    "x": 0.4,
+    "y": 0.71429
+   }
+  }
+ },
+ "meta": {
+  "app": "little-by-little tools/bake.cjs",
+  "image": "grown-pottery-0.webp",
+  "format": "RGBA8888",
+  "size": {
+   "w": 636,
+   "h": 1388
+  },
+  "scale": "2"
+ }
+}
