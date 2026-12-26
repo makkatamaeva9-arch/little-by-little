@@ -20,22 +20,15 @@ try{if(localStorage.getItem('lbl:calm')==='1')document.documentElement.dataset.c
 function ldSay(t){document.querySelector('.ld-say').textContent=t}
 ldSlow=setTimeout(ldSay,6000,'Интернет слабый — карта ещё едет');
 // перезагрузка — только когда сервер отвечает
-function ldGo(){fetch('version.json',{cache:'no-store'}).then(function(r){r.ok&&location.reload()}).catch(function(){ldSay('Связи пока нет. Попробуйте чуть позже.')})}
+function ldGo(){fetch('version.json',{cache:'no-store'}).then(function(r){if(!r.ok)throw r;location.reload()}).catch(function(){ldSay('Связи пока нет. Попробуйте чуть позже.')})}
 function ldStop(t){clearTimeout(ldSlow);ldSay(t);document.querySelector('.ld-go').hidden=false}
 function ldFail(){ldStop('Нет связи. Игра откроется, когда появится интернет.');addEventListener('online',ldGo);addEventListener('visibilitychange',function(){document.hidden||ldGo()})}
 addEventListener('error',function(e){if(e.target.tagName==='SCRIPT')ldFail();else if(e.target===window&&/\/assets\//.test(e.filename)&&!document.getElementById('root').firstChild)ldStop('Игра не открылась. Попробуйте ещё раз или обновите браузер.')},true);
 </script>
-  <script type="module" crossorigin src="/little-by-little/assets/index-ScPim3bc.js"></script>
-  <link rel="modulepreload" crossorigin href="/little-by-little/assets/CanvasPool-DzuCm1vb.js">
-  <link rel="modulepreload" crossorigin href="/little-by-little/assets/Filter-Df5X-QNT.js">
-  <link rel="modulepreload" crossorigin href="/little-by-little/assets/canvasUtils-U4WZZEj-.js">
-  <link rel="modulepreload" crossorigin href="/little-by-little/assets/Cache-CTROkX_m.js">
-  <link rel="modulepreload" crossorigin href="/little-by-little/assets/GCManagedHash-Bo4PzOgF.js">
-  <link rel="modulepreload" crossorigin href="/little-by-little/assets/RenderTargetSystem-CNY34ah4.js">
-  <link rel="modulepreload" crossorigin href="/little-by-little/assets/getTextureBatchBindGroup-CEQHRttu.js">
-  <link rel="modulepreload" crossorigin href="/little-by-little/assets/GraphicsContext-B4Vuf2rj.js">
-  <link rel="modulepreload" crossorigin href="/little-by-little/assets/getTexelRangeRects-IEiH1ojj.js">
-<meta name="lbl-build" content="52dad16a0027"></head>
+  <script type="module" crossorigin src="/little-by-little/assets/index-QFRbb5H9.js"></script>
+  <link rel="modulepreload" crossorigin href="/little-by-little/assets/index-QFRbb5H9.js">
+  <link rel="modulepreload" crossorigin href="/little-by-little/assets/libs-C9D8aAog.js">
+<meta name="lbl-build" content="af995f800031"></head>
 <body>
 <div id="loading"><div class="ld">
 <div aria-hidden="true">

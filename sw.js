@@ -1,9 +1,9 @@
-// Сборка 52dad16a0027. Файл создан при сборке, руками не правится.
-const BUILD = "52dad16a0027";
-const CACHE = "lbl-52dad16a0027";
+// Сборка af995f800031. Файл создан при сборке, руками не правится.
+const BUILD = "af995f800031";
+const CACHE = "lbl-af995f800031";
 const PREFIX = "lbl-";
 const SCOPE = "/little-by-little/";
-const FILES = ["/little-by-little/art/d2/ui/board.webp?v=8c1e0b40ae84","/little-by-little/art/d2/ui/dl-board.webp?v=c619a2f4aaa4","/little-by-little/art/d2/ui/dl-done.webp?v=c619a2f4aaa4","/little-by-little/art/d2/ui/dl-glade.webp?v=c619a2f4aaa4","/little-by-little/art/d2/ui/dl-medal.webp?v=c619a2f4aaa4","/little-by-little/art/d2/ui/dl-paper.webp?v=c619a2f4aaa4","/little-by-little/art/d2/ui/dl-pin.webp?v=c619a2f4aaa4","/little-by-little/art/d2/ui/dl-plank.webp?v=c619a2f4aaa4","/little-by-little/art/d2/ui/dl-star.webp?v=c619a2f4aaa4","/little-by-little/art/d2/ui/dl-star0.webp?v=c619a2f4aaa4","/little-by-little/art/d2/ui/dl-swap.webp?v=c619a2f4aaa4","/little-by-little/art/d2/ui/dl-todo.webp?v=c619a2f4aaa4","/little-by-little/art/d2/ui/fab.webp?v=8c1e0b40ae84","/little-by-little/art/d2/ui/ico-book.webp?v=8c1e0b40ae84","/little-by-little/art/d2/ui/ico-bread.webp?v=8c1e0b40ae84","/little-by-little/art/d2/ui/ico-clay.webp?v=8c1e0b40ae84","/little-by-little/art/d2/ui/ico-cloth.webp?v=8c1e0b40ae84","/little-by-little/art/d2/ui/ico-coin.webp?v=8c1e0b40ae84","/little-by-little/art/d2/ui/ico-down.webp?v=8c1e0b40ae84","/little-by-little/art/d2/ui/ico-fish.webp?v=8c1e0b40ae84","/little-by-little/art/d2/ui/ico-folk.webp?v=8c1e0b40ae84","/little-by-little/art/d2/ui/ico-home.webp?v=8c1e0b40ae84","/little-by-little/art/d2/ui/ico-honey.webp?v=8c1e0b40ae84","/little-by-little/art/d2/ui/ico-more.webp?v=8c1e0b40ae84","/little-by-little/art/d2/ui/ico-today.webp?v=8c1e0b40ae84","/little-by-little/art/d2/ui/ico-tool.webp?v=8c1e0b40ae84","/little-by-little/art/d2/ui/ico-up.webp?v=8c1e0b40ae84","/little-by-little/art/d2/ui/ico-veg.webp?v=8c1e0b40ae84","/little-by-little/art/d2/ui/ico-wood.webp?v=8c1e0b40ae84","/little-by-little/art/d2/ui/ico-zoom.webp?v=8c1e0b40ae84","/little-by-little/art/d2/ui/note.webp?v=8c1e0b40ae84","/little-by-little/art/d2/ui/plaque.webp?v=8c1e0b40ae84","/little-by-little/art/d2/ui/stamp.webp?v=8c1e0b40ae84","/little-by-little/art/d3/ui/board.webp?v=8c1e0b40ae84","/little-by-little/art/d3/ui/dl-board.webp?v=c619a2f4aaa4","/little-by-little/art/d3/ui/dl-done.webp?v=c619a2f4aaa4","/little-by-little/art/d3/ui/dl-glade.webp?v=c619a2f4aaa4","/little-by-little/art/d3/ui/dl-medal.webp?v=c619a2f4aaa4","/little-by-little/art/d3/ui/dl-paper.webp?v=c619a2f4aaa4","/little-by-little/art/d3/ui/dl-pin.webp?v=c619a2f4aaa4","/little-by-little/art/d3/ui/dl-plank.webp?v=c619a2f4aaa4","/little-by-little/art/d3/ui/dl-star.webp?v=c619a2f4aaa4","/little-by-little/art/d3/ui/dl-star0.webp?v=c619a2f4aaa4","/little-by-little/art/d3/ui/dl-swap.webp?v=c619a2f4aaa4","/little-by-little/art/d3/ui/dl-todo.webp?v=c619a2f4aaa4","/little-by-little/art/d3/ui/fab.webp?v=8c1e0b40ae84","/little-by-little/art/d3/ui/ico-book.webp?v=8c1e0b40ae84","/little-by-little/art/d3/ui/ico-bread.webp?v=8c1e0b40ae84","/little-by-little/art/d3/ui/ico-clay.webp?v=8c1e0b40ae84","/little-by-little/art/d3/ui/ico-cloth.webp?v=8c1e0b40ae84","/little-by-little/art/d3/ui/ico-coin.webp?v=8c1e0b40ae84","/little-by-little/art/d3/ui/ico-down.webp?v=8c1e0b40ae84","/little-by-little/art/d3/ui/ico-fish.webp?v=8c1e0b40ae84","/little-by-little/art/d3/ui/ico-folk.webp?v=8c1e0b40ae84","/little-by-little/art/d3/ui/ico-home.webp?v=8c1e0b40ae84","/little-by-little/art/d3/ui/ico-honey.webp?v=8c1e0b40ae84","/little-by-little/art/d3/ui/ico-more.webp?v=8c1e0b40ae84","/little-by-little/art/d3/ui/ico-today.webp?v=8c1e0b40ae84","/little-by-little/art/d3/ui/ico-tool.webp?v=8c1e0b40ae84","/little-by-little/art/d3/ui/ico-up.webp?v=8c1e0b40ae84","/little-by-little/art/d3/ui/ico-veg.webp?v=8c1e0b40ae84","/little-by-little/art/d3/ui/ico-wood.webp?v=8c1e0b40ae84","/little-by-little/art/d3/ui/ico-zoom.webp?v=8c1e0b40ae84","/little-by-little/art/d3/ui/note.webp?v=8c1e0b40ae84","/little-by-little/art/d3/ui/plaque.webp?v=8c1e0b40ae84","/little-by-little/art/d3/ui/stamp.webp?v=8c1e0b40ae84","/little-by-little/art/opis-5e03b5c7d87a.json?v=5e03b5c7d87a","/little-by-little/assets/Cache-CTROkX_m.js","/little-by-little/assets/CanvasPool-DzuCm1vb.js","/little-by-little/assets/Filter-Df5X-QNT.js","/little-by-little/assets/GCManagedHash-Bo4PzOgF.js","/little-by-little/assets/GraphicsContext-B4Vuf2rj.js","/little-by-little/assets/RenderTargetSystem-CNY34ah4.js","/little-by-little/assets/browserAll-rtUW_Fvp.js","/little-by-little/assets/canvasUtils-U4WZZEj-.js","/little-by-little/assets/getTexelRangeRects-IEiH1ojj.js","/little-by-little/assets/getTextureBatchBindGroup-CEQHRttu.js","/little-by-little/assets/index-CWrngtRX.css","/little-by-little/assets/index-ScPim3bc.js","/little-by-little/assets/init-C8aL04aT.js","/little-by-little/assets/nunito-cyrillic-700-normal-DP36NgGt.woff2","/little-by-little/assets/nunito-cyrillic-800-normal-D3igD7Kl.woff2","/little-by-little/assets/nunito-cyrillic-ext-700-normal-BuR0mlCG.woff2","/little-by-little/assets/nunito-cyrillic-ext-800-normal-B-cvGohL.woff2","/little-by-little/assets/nunito-latin-700-normal-Dort48En.woff2","/little-by-little/assets/nunito-latin-800-normal-Dz8SOQK_.woff2","/little-by-little/assets/nunito-latin-ext-700-normal-BWeMsAzO.woff2","/little-by-little/assets/nunito-latin-ext-800-normal-CtU8tJOV.woff2","/little-by-little/assets/pangolin-cyrillic-400-normal-DQR7Q4gq.woff","/little-by-little/assets/pangolin-cyrillic-ext-400-normal-D-HiFlXD.woff","/little-by-little/assets/pangolin-latin-400-normal-R5QT9dzq.woff","/little-by-little/assets/pangolin-latin-ext-400-normal-Dru1Wqc1.woff","/little-by-little/assets/webworkerAll-CItZrwH0.js","/little-by-little/icons/apple-touch-icon.png","/little-by-little/icons/icon-192.png","/little-by-little/icons/icon-48.png","/little-by-little/manifest.webmanifest"];
+const FILES = ["/little-by-little/art/d2/ui/board.webp?v=8c1e0b40ae84","/little-by-little/art/d2/ui/dl-board.webp?v=c619a2f4aaa4","/little-by-little/art/d2/ui/dl-done.webp?v=c619a2f4aaa4","/little-by-little/art/d2/ui/dl-glade.webp?v=c619a2f4aaa4","/little-by-little/art/d2/ui/dl-medal.webp?v=c619a2f4aaa4","/little-by-little/art/d2/ui/dl-paper.webp?v=c619a2f4aaa4","/little-by-little/art/d2/ui/dl-pin.webp?v=c619a2f4aaa4","/little-by-little/art/d2/ui/dl-plank.webp?v=c619a2f4aaa4","/little-by-little/art/d2/ui/dl-star.webp?v=c619a2f4aaa4","/little-by-little/art/d2/ui/dl-star0.webp?v=c619a2f4aaa4","/little-by-little/art/d2/ui/dl-swap.webp?v=c619a2f4aaa4","/little-by-little/art/d2/ui/dl-todo.webp?v=c619a2f4aaa4","/little-by-little/art/d2/ui/fab.webp?v=8c1e0b40ae84","/little-by-little/art/d2/ui/ico-book.webp?v=8c1e0b40ae84","/little-by-little/art/d2/ui/ico-bread.webp?v=8c1e0b40ae84","/little-by-little/art/d2/ui/ico-clay.webp?v=8c1e0b40ae84","/little-by-little/art/d2/ui/ico-cloth.webp?v=8c1e0b40ae84","/little-by-little/art/d2/ui/ico-coin.webp?v=8c1e0b40ae84","/little-by-little/art/d2/ui/ico-down.webp?v=8c1e0b40ae84","/little-by-little/art/d2/ui/ico-fish.webp?v=8c1e0b40ae84","/little-by-little/art/d2/ui/ico-folk.webp?v=8c1e0b40ae84","/little-by-little/art/d2/ui/ico-home.webp?v=8c1e0b40ae84","/little-by-little/art/d2/ui/ico-honey.webp?v=8c1e0b40ae84","/little-by-little/art/d2/ui/ico-more.webp?v=8c1e0b40ae84","/little-by-little/art/d2/ui/ico-today.webp?v=8c1e0b40ae84","/little-by-little/art/d2/ui/ico-tool.webp?v=8c1e0b40ae84","/little-by-little/art/d2/ui/ico-up.webp?v=8c1e0b40ae84","/little-by-little/art/d2/ui/ico-veg.webp?v=8c1e0b40ae84","/little-by-little/art/d2/ui/ico-wood.webp?v=8c1e0b40ae84","/little-by-little/art/d2/ui/ico-zoom.webp?v=8c1e0b40ae84","/little-by-little/art/d2/ui/note.webp?v=8c1e0b40ae84","/little-by-little/art/d2/ui/plaque.webp?v=8c1e0b40ae84","/little-by-little/art/d2/ui/stamp.webp?v=8c1e0b40ae84","/little-by-little/art/d3/ui/board.webp?v=8c1e0b40ae84","/little-by-little/art/d3/ui/dl-board.webp?v=c619a2f4aaa4","/little-by-little/art/d3/ui/dl-done.webp?v=c619a2f4aaa4","/little-by-little/art/d3/ui/dl-glade.webp?v=c619a2f4aaa4","/little-by-little/art/d3/ui/dl-medal.webp?v=c619a2f4aaa4","/little-by-little/art/d3/ui/dl-paper.webp?v=c619a2f4aaa4","/little-by-little/art/d3/ui/dl-pin.webp?v=c619a2f4aaa4","/little-by-little/art/d3/ui/dl-plank.webp?v=c619a2f4aaa4","/little-by-little/art/d3/ui/dl-star.webp?v=c619a2f4aaa4","/little-by-little/art/d3/ui/dl-star0.webp?v=c619a2f4aaa4","/little-by-little/art/d3/ui/dl-swap.webp?v=c619a2f4aaa4","/little-by-little/art/d3/ui/dl-todo.webp?v=c619a2f4aaa4","/little-by-little/art/d3/ui/fab.webp?v=8c1e0b40ae84","/little-by-little/art/d3/ui/ico-book.webp?v=8c1e0b40ae84","/little-by-little/art/d3/ui/ico-bread.webp?v=8c1e0b40ae84","/little-by-little/art/d3/ui/ico-clay.webp?v=8c1e0b40ae84","/little-by-little/art/d3/ui/ico-cloth.webp?v=8c1e0b40ae84","/little-by-little/art/d3/ui/ico-coin.webp?v=8c1e0b40ae84","/little-by-little/art/d3/ui/ico-down.webp?v=8c1e0b40ae84","/little-by-little/art/d3/ui/ico-fish.webp?v=8c1e0b40ae84","/little-by-little/art/d3/ui/ico-folk.webp?v=8c1e0b40ae84","/little-by-little/art/d3/ui/ico-home.webp?v=8c1e0b40ae84","/little-by-little/art/d3/ui/ico-honey.webp?v=8c1e0b40ae84","/little-by-little/art/d3/ui/ico-more.webp?v=8c1e0b40ae84","/little-by-little/art/d3/ui/ico-today.webp?v=8c1e0b40ae84","/little-by-little/art/d3/ui/ico-tool.webp?v=8c1e0b40ae84","/little-by-little/art/d3/ui/ico-up.webp?v=8c1e0b40ae84","/little-by-little/art/d3/ui/ico-veg.webp?v=8c1e0b40ae84","/little-by-little/art/d3/ui/ico-wood.webp?v=8c1e0b40ae84","/little-by-little/art/d3/ui/ico-zoom.webp?v=8c1e0b40ae84","/little-by-little/art/d3/ui/note.webp?v=8c1e0b40ae84","/little-by-little/art/d3/ui/plaque.webp?v=8c1e0b40ae84","/little-by-little/art/d3/ui/stamp.webp?v=8c1e0b40ae84","/little-by-little/art/opis-4a377b784c1c.json?v=4a377b784c1c","/little-by-little/assets/browserAll-XMLZ04g2.js","/little-by-little/assets/index-CWrngtRX.css","/little-by-little/assets/index-QFRbb5H9.js","/little-by-little/assets/init-wQwEarBa.js","/little-by-little/assets/libs-C9D8aAog.js","/little-by-little/assets/nunito-cyrillic-700-normal-DP36NgGt.woff2","/little-by-little/assets/nunito-cyrillic-800-normal-D3igD7Kl.woff2","/little-by-little/assets/nunito-cyrillic-ext-700-normal-BuR0mlCG.woff2","/little-by-little/assets/nunito-cyrillic-ext-800-normal-B-cvGohL.woff2","/little-by-little/assets/nunito-latin-700-normal-Dort48En.woff2","/little-by-little/assets/nunito-latin-800-normal-Dz8SOQK_.woff2","/little-by-little/assets/nunito-latin-ext-700-normal-BWeMsAzO.woff2","/little-by-little/assets/nunito-latin-ext-800-normal-CtU8tJOV.woff2","/little-by-little/assets/pangolin-cyrillic-400-normal-DQR7Q4gq.woff","/little-by-little/assets/pangolin-cyrillic-ext-400-normal-D-HiFlXD.woff","/little-by-little/assets/pangolin-latin-400-normal-R5QT9dzq.woff","/little-by-little/assets/pangolin-latin-ext-400-normal-Dru1Wqc1.woff","/little-by-little/assets/webworkerAll-BURq4dwQ.js","/little-by-little/icons/apple-touch-icon.png","/little-by-little/icons/icon-192.png","/little-by-little/icons/icon-48.png","/little-by-little/manifest.webmanifest"];
 const NAV_WAIT = 3000;
 // адрес с версией: содержимое по нему не меняется, его можно взять из кеша прежней сборки
 const versioned = u => { u = new URL(u, location.href); return u.pathname.startsWith(SCOPE + 'assets/') || (u.pathname.startsWith(SCOPE + 'art/') && u.searchParams.has('v')); };
@@ -38,6 +38,33 @@ async function stock(cache) {
     await cache.put(SCOPE, page);
     for (let i = 0; i < FILES.length; i += 6) await Promise.all(FILES.slice(i, i + 6).map(u => fill(cache, u)));
 }
+// скачать список: одна сорвавшаяся картинка не останавливает остальные и пробуется ещё раз; сорвалась вся четвёрка — сети, видно, нет. Ответ — что не пришло
+async function gather(cache, paths) {
+  // сначала неизменившееся — копиями, без сети: обрыв на новых картинках не оставит прежние только в прежнем кеше
+  for (let i = 0; i < paths.length; i += 4) await Promise.all(paths.slice(i, i + 4).map(p => keep(cache, p).catch(() => false)));
+  const round = async list => {
+    const bad = [];
+    for (let i = 0; i < list.length; i += 4) {
+      const four = list.slice(i, i + 4), miss = [];
+      await Promise.all(four.map(p => fill(cache, p).catch(() => miss.push(p))));
+      bad.push(...miss);
+      if (miss.length === four.length) return bad.concat(list.slice(i + 4));
+    }
+    return bad;
+  };
+  const left = await round(paths);
+  return left.length ? round(left) : left;
+}
+// Игра открыта на прежней сборке, а эта уже стоит (sw/offline.ts, fetchUpdate): всё, что на телефоне лежало, скачать заранее в новом виде — тогда «обновить»
+// открывает новую сборку с диска. renew.json — адреса всех картинок этой сборки
+const bare = u => { u = new URL(u, location.href); const v = u.searchParams.get('v'); return v ? u.pathname.replace('-' + v + '.', '.') : u.pathname; };
+async function renew(cache) {
+  const res = await fetch(SCOPE + 'renew.json?check=' + BUILD, { cache: 'no-store' }), { build, art } = await res.json();
+  if (build !== BUILD) throw Error('renew.json другой сборки');
+  const have = new Set();
+  for (const k of await prior()) for (const r of await (await caches.open(k)).keys()) have.add(bare(r.url));
+  return gather(cache, art.map(f => SCOPE + f).filter(u => have.has(bare(u))));
+}
 self.addEventListener('install', e => { e.waitUntil((async () => { await stock(await caches.open(CACHE)); await self.skipWaiting(); })()); });
 self.addEventListener('activate', e => {
   e.waitUntil((async () => {
@@ -47,28 +74,24 @@ self.addEventListener('activate', e => {
   })());
 });
 self.addEventListener('message', e => {
+  if (e.data?.type === 'renew') {
+    // спросила страница этой же сборки — новой на сервере ещё нет
+    e.waitUntil((async () => {
+      let ok = e.data.build !== BUILD;
+      if (ok) { const cache = await caches.open(CACHE); ok = !!await cache.match(SCOPE) && await renew(cache).then(left => !left.length, () => false); }
+      e.ports[0]?.postMessage({ ok });
+    })());
+    return;
+  }
   if (e.data?.type !== 'cache-art' || !Array.isArray(e.data.urls)) return;
   e.waitUntil((async () => {
     const cache = await caches.open(CACHE);
     const paths = e.data.urls.filter(p => typeof p === 'string' && new URL(p, location.origin).origin === location.origin
       && new URL(p, location.origin).pathname.startsWith(SCOPE + 'art/'));
-    // сначала неизменившееся — копиями, без сети: обрыв на новых картинках не оставит прежние только в прежнем кеше
-    for (let i = 0; i < paths.length; i += 4) await Promise.all(paths.slice(i, i + 4).map(p => keep(cache, p).catch(() => false)));
-    // просит страница другой сборки: её картинки качает воркер её сборки (он ставится или уже ждёт, пока этот освободится)
+    // просит страница другой сборки: её картинки ждут её в прежнем кеше, он живёт, пока новый не полон. Копии в этот кеш легли бы под прежними адресами и остались бы в
+    // нём навсегда: сменись все листы, телефон держал бы их дважды (ревью исправлений, 26.12)
     if (typeof e.data.build === 'string' && e.data.build !== BUILD) { e.ports[0]?.postMessage({ ok: false }); return; }
-    // одна сорвавшаяся картинка не останавливает остальные и пробуется ещё раз; сорвалась вся четвёрка — сети, видно, нет
-    const round = async list => {
-      const bad = [];
-      for (let i = 0; i < list.length; i += 4) {
-        const four = list.slice(i, i + 4), miss = [];
-        await Promise.all(four.map(p => fill(cache, p).catch(() => miss.push(p))));
-        bad.push(...miss);
-        if (miss.length === four.length) return bad.concat(list.slice(i + 4));
-      }
-      return bad;
-    };
-    let left = await round(paths);
-    if (left.length) left = await round(left);
+    const left = await gather(cache, paths);
     // «готово» — только со страницей: её мог стереть воркер прежней сборки, пока этот ставился
     if (!await cache.match(SCOPE) && !await stock(cache).then(() => true, () => false)) left.push(SCOPE);
     // всё на месте: прежние кеши больше не нужны, если открыта только эта страница, и она — этой сборки
@@ -92,7 +115,7 @@ self.addEventListener('notificationclick', e => {
 self.addEventListener('fetch', e => {
   const r = e.request, u = new URL(r.url);
   if (r.method !== 'GET' || u.origin !== location.origin || !u.pathname.startsWith(SCOPE) || u.pathname.startsWith(SCOPE + 'probe/')) return;
-  if (u.pathname === SCOPE + 'version.json') {
+  if (u.pathname === SCOPE + 'version.json' || u.pathname === SCOPE + 'renew.json') {
     e.respondWith(fetch(r, {cache: 'no-store'}));
     return;
   }
