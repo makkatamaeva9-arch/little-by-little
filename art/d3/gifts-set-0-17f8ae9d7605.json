@@ -1,0 +1,350 @@
+{
+ "frames": {
+  "gifts/bakery-25": {
+   "frame": {
+    "x": 92,
+    "y": 182,
+    "w": 108,
+    "h": 141
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 108,
+    "h": 141
+   },
+   "sourceSize": {
+    "w": 108,
+    "h": 141
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.89362
+   }
+  },
+  "gifts/bakery-100": {
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 117,
+    "h": 180
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 117,
+    "h": 180
+   },
+   "sourceSize": {
+    "w": 117,
+    "h": 180
+   },
+   "anchor": {
+    "x": 0.48718,
+    "y": 0.9
+   }
+  },
+  "gifts/pond-25": {
+   "frame": {
+    "x": 639,
+    "y": 182,
+    "w": 114,
+    "h": 102
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 114,
+    "h": 102
+   },
+   "sourceSize": {
+    "w": 114,
+    "h": 102
+   },
+   "anchor": {
+    "x": 0.47368,
+    "y": 0.85294
+   }
+  },
+  "gifts/pond-100": {
+   "frame": {
+    "x": 238,
+    "y": 0,
+    "w": 117,
+    "h": 174
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 117,
+    "h": 174
+   },
+   "sourceSize": {
+    "w": 117,
+    "h": 174
+   },
+   "anchor": {
+    "x": 0.48718,
+    "y": 0.89655
+   }
+  },
+  "gifts/joinery-25": {
+   "frame": {
+    "x": 526,
+    "y": 182,
+    "w": 111,
+    "h": 120
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 111,
+    "h": 120
+   },
+   "sourceSize": {
+    "w": 111,
+    "h": 120
+   },
+   "anchor": {
+    "x": 0.45946,
+    "y": 0.875
+   }
+  },
+  "gifts/joinery-100": {
+   "frame": {
+    "x": 357,
+    "y": 0,
+    "w": 117,
+    "h": 174
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 117,
+    "h": 174
+   },
+   "sourceSize": {
+    "w": 117,
+    "h": 174
+   },
+   "anchor": {
+    "x": 0.48718,
+    "y": 0.89655
+   }
+  },
+  "gifts/apiary-25": {
+   "frame": {
+    "x": 312,
+    "y": 182,
+    "w": 102,
+    "h": 141
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 102,
+    "h": 141
+   },
+   "sourceSize": {
+    "w": 102,
+    "h": 141
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.89362
+   }
+  },
+  "gifts/apiary-100": {
+   "frame": {
+    "x": 119,
+    "y": 0,
+    "w": 117,
+    "h": 177
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 117,
+    "h": 177
+   },
+   "sourceSize": {
+    "w": 117,
+    "h": 177
+   },
+   "anchor": {
+    "x": 0.48718,
+    "y": 0.89831
+   }
+  },
+  "gifts/garden-25": {
+   "frame": {
+    "x": 202,
+    "y": 182,
+    "w": 108,
+    "h": 141
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 108,
+    "h": 141
+   },
+   "sourceSize": {
+    "w": 108,
+    "h": 141
+   },
+   "anchor": {
+    "x": 0.47222,
+    "y": 0.89362
+   }
+  },
+  "gifts/garden-100": {
+   "frame": {
+    "x": 476,
+    "y": 0,
+    "w": 117,
+    "h": 174
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 117,
+    "h": 174
+   },
+   "sourceSize": {
+    "w": 117,
+    "h": 174
+   },
+   "anchor": {
+    "x": 0.48718,
+    "y": 0.89655
+   }
+  },
+  "gifts/pottery-25": {
+   "frame": {
+    "x": 0,
+    "y": 182,
+    "w": 90,
+    "h": 147
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 90,
+    "h": 147
+   },
+   "sourceSize": {
+    "w": 90,
+    "h": 147
+   },
+   "anchor": {
+    "x": 0.43333,
+    "y": 0.89796
+   }
+  },
+  "gifts/pottery-100": {
+   "frame": {
+    "x": 595,
+    "y": 0,
+    "w": 117,
+    "h": 174
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 117,
+    "h": 174
+   },
+   "sourceSize": {
+    "w": 117,
+    "h": 174
+   },
+   "anchor": {
+    "x": 0.48718,
+    "y": 0.89655
+   }
+  },
+  "gifts/sewing-25": {
+   "frame": {
+    "x": 416,
+    "y": 182,
+    "w": 108,
+    "h": 138
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 108,
+    "h": 138
+   },
+   "sourceSize": {
+    "w": 108,
+    "h": 138
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.91304
+   }
+  },
+  "gifts/sewing-100": {
+   "frame": {
+    "x": 714,
+    "y": 0,
+    "w": 117,
+    "h": 174
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 117,
+    "h": 174
+   },
+   "sourceSize": {
+    "w": 117,
+    "h": 174
+   },
+   "anchor": {
+    "x": 0.48718,
+    "y": 0.89655
+   }
+  }
+ },
+ "meta": {
+  "app": "little-by-little tools/bake.cjs",
+  "image": "gifts-set-0.webp",
+  "format": "RGBA8888",
+  "size": {
+   "w": 836,
+   "h": 332
+  },
+  "scale": "3"
+ }
+}
