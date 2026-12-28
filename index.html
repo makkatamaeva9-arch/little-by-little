@@ -25,10 +25,10 @@ function ldStop(t){clearTimeout(ldSlow);ldSay(t);document.querySelector('.ld-go'
 function ldFail(){ldStop('Нет связи. Игра откроется, когда появится интернет.');addEventListener('online',ldGo);addEventListener('visibilitychange',function(){document.hidden||ldGo()})}
 addEventListener('error',function(e){if(e.target.tagName==='SCRIPT')ldFail();else if(e.target===window&&/\/assets\//.test(e.filename)&&!document.getElementById('root').firstChild)ldStop('Игра не открылась. Попробуйте ещё раз или обновите браузер.')},true);
 </script>
-  <script type="module" crossorigin src="/little-by-little/assets/index-Bxr9Wvr8.js"></script>
-  <link rel="modulepreload" crossorigin href="/little-by-little/assets/index-Bxr9Wvr8.js">
-  <link rel="modulepreload" crossorigin href="/little-by-little/assets/libs-DUdUAR5J.js">
-<meta name="lbl-build" content="cf8efdb35742"></head>
+  <script type="module" crossorigin src="/little-by-little/assets/index-DUqbpqkh.js"></script>
+  <link rel="modulepreload" crossorigin href="/little-by-little/assets/index-DUqbpqkh.js">
+  <link rel="modulepreload" crossorigin href="/little-by-little/assets/libs-Cuau90qO.js">
+<meta name="lbl-build" content="de4259d216f8"></head>
 <body>
 <div id="loading"><div class="ld">
 <div aria-hidden="true">
@@ -90,7 +90,7 @@ addEventListener('error',function(e){if(e.target.tagName==='SCRIPT')ldFail();els
 <p class="ld-say" role="status">Открываем поляну…</p>
 <button class="ld-go" hidden onclick="ldGo()">Открыть заново</button>
 </div></div>
-<link rel="stylesheet" crossorigin href="/little-by-little/assets/index-nTculvb9.css">
+<link rel="stylesheet" crossorigin href="/little-by-little/assets/index-YACO2Yox.css">
 <div id="root"></div>
 </body>
 </html>
