@@ -1,0 +1,206 @@
+{
+ "frames": {
+  "lavka/m12": {
+   "frame": {
+    "x": 170,
+    "y": 0,
+    "w": 183,
+    "h": 237
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 183,
+    "h": 237
+   },
+   "sourceSize": {
+    "w": 183,
+    "h": 237
+   },
+   "anchor": {
+    "x": 0.5082,
+    "y": 0.92405
+   }
+  },
+  "lavka/m01": {
+   "frame": {
+    "x": 540,
+    "y": 245,
+    "w": 153,
+    "h": 222
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 153,
+    "h": 222
+   },
+   "sourceSize": {
+    "w": 153,
+    "h": 222
+   },
+   "anchor": {
+    "x": 0.47059,
+    "y": 0.91892
+   }
+  },
+  "lavka/m02": {
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 168,
+    "h": 243
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 168,
+    "h": 243
+   },
+   "sourceSize": {
+    "w": 168,
+    "h": 243
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.92593
+   }
+  },
+  "lavka/m03": {
+   "frame": {
+    "x": 537,
+    "y": 0,
+    "w": 174,
+    "h": 237
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 174,
+    "h": 237
+   },
+   "sourceSize": {
+    "w": 174,
+    "h": 237
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.92405
+   }
+  },
+  "lavka/m04": {
+   "frame": {
+    "x": 358,
+    "y": 245,
+    "w": 180,
+    "h": 228
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 180,
+    "h": 228
+   },
+   "sourceSize": {
+    "w": 180,
+    "h": 228
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.92105
+   }
+  },
+  "lavka/m05": {
+   "frame": {
+    "x": 0,
+    "y": 245,
+    "w": 177,
+    "h": 234
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 177,
+    "h": 234
+   },
+   "sourceSize": {
+    "w": 177,
+    "h": 234
+   },
+   "anchor": {
+    "x": 0.49153,
+    "y": 0.92308
+   }
+  },
+  "lavka/m06": {
+   "frame": {
+    "x": 355,
+    "y": 0,
+    "w": 180,
+    "h": 237
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 180,
+    "h": 237
+   },
+   "sourceSize": {
+    "w": 180,
+    "h": 237
+   },
+   "anchor": {
+    "x": 0.5,
+    "y": 0.92405
+   }
+  },
+  "lavka/m07": {
+   "frame": {
+    "x": 179,
+    "y": 245,
+    "w": 177,
+    "h": 231
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 177,
+    "h": 231
+   },
+   "sourceSize": {
+    "w": 177,
+    "h": 231
+   },
+   "anchor": {
+    "x": 0.49153,
+    "y": 0.92208
+   }
+  }
+ },
+ "meta": {
+  "app": "little-by-little tools/bake.cjs",
+  "image": "trees-set-0.webp",
+  "format": "RGBA8888",
+  "size": {
+   "w": 716,
+   "h": 484
+  },
+  "scale": "3"
+ }
+}
